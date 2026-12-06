@@ -581,3 +581,18 @@ h2 em { color: var(--gold-dark); }
 .loc .subway { color: #ced4ca; font-size: 13.5px; line-height: 1.5; margin-top: 8px; }
 .loc .subway b { color: var(--gold); font-weight: 600; letter-spacing: .04em; }
 .res-logos img[src*="afsh"] { height: 40px; }
+/* Insurance accepted */
+.appt .ins { max-width: 860px; margin: 44px auto 0; padding-top: 34px; border-top: 1px solid var(--line); }
+.appt .ins-h { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-dark, #86662c); margin: 0 0 18px; }
+.appt .ins-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.appt .ins-list li { display: flex; flex-direction: column; justify-content: center; min-height: 64px; padding: 12px 22px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--navy); font-size: 16px; font-weight: 600; letter-spacing: .01em; }
+.appt .ins-list small { display: block; font-size: 11.5px; font-weight: 400; color: var(--muted); margin-top: 2px; }
+.appt .ins-main { margin: 22px 0 6px; color: var(--ink, #173a2c); font-size: 17px; font-weight: 600; }
+.appt .ins-note { margin: 0 auto; max-width: 560px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.appt .ins-note a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--gold); }
+/* Outside imaging alert (Locations > Before your visit) */
+.imaging-alert { margin: 18px 0; padding: 16px 18px; border: 1px solid var(--gold); border-left-width: 4px; background: #fff; border-radius: 0 8px 8px 0; color: var(--navy); }
+.imaging-alert strong { display: block; font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+.imaging-alert p { margin: 0 0 8px; font-size: 15px; line-height: 1.6; }
+.imaging-alert p:last-child { margin-bottom: 0; }
+.imaging-alert b { font-weight: 700; }
