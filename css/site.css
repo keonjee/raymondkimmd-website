@@ -610,3 +610,12 @@ h2 em { color: var(--gold-dark); }
 .fact-logos img[src*="zucker"] { height: 44px; }
 .fact-logos img[src*="jbjs"], .fact-logos img[src*="jaaos"], .fact-logos img[src*="ajsm"] { height: 46px; }
 .fact-logos img[src*="zucker"] { height: 56px; }
+/* Home appointment: notice sits right under booking buttons; insurance on one row */
+.appt .appt-before { margin-top: 34px; }
+.appt .ins { max-width: 1120px; }
+.appt .ins-list li { padding: 10px 16px; font-size: 15px; min-height: 58px; }
+@media (min-width: 1000px) { .appt .ins-list { flex-wrap: nowrap; } .appt .ins-list li { flex: 0 1 auto; white-space: nowrap; } }
+/* Societies row: logos only, all on one line */
+.fact-logos.only { margin-top: 0; flex-wrap: nowrap; gap: 18px; }
+.fact-logos.only img[src*="aahs"] { height: 26px; }
+.fact-logos.only img { min-width: 0; flex-shrink: 1; }
