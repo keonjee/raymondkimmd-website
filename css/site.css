@@ -630,8 +630,6 @@ h2 em { color: var(--gold-dark); }
 @media (max-width: 980px) { .strip .logo-row { grid-template-columns: 1fr 1fr; } }
 .logo-item img[src*="penn-state-health-hershey"] { mix-blend-mode: multiply; }
 /* OITE */
-#honors .res-grid { grid-template-columns: repeat(2, 1fr); }
-@media (max-width: 620px) { #honors .res-grid { grid-template-columns: 1fr; } }
 img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .res-logos img[src*="aaos-oite"] { height: 40px; }
 .fact-logos img[src*="aaos-oite"] { height: 36px; }
