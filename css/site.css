@@ -596,3 +596,17 @@ h2 em { color: var(--gold-dark); }
 .imaging-alert p { margin: 0 0 8px; font-size: 15px; line-height: 1.6; }
 .imaging-alert p:last-child { margin-bottom: 0; }
 .imaging-alert b { font-weight: 700; }
+/* Logos inside home "About Dr. Kim" facts */
+.fact-logos { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 12px; }
+.fact-logos img { height: 34px; width: auto; max-width: 100%; }
+.fact-logos img[src*="northwell-lenox-hill"] { height: 44px; }
+.fact-logos img[src*="penn-state"] { height: 40px; }
+.fact-logos img[src*="aoa"], .fact-logos img[src*="gold-foundation"] { height: 50px; }
+.fact-logos img[src*="afsh"] { height: 30px; }
+.appt .appt-before { max-width: 760px; margin: 40px auto 0; padding-top: 30px; border-top: 1px solid var(--line); }
+.appt .appt-before .imaging-alert { text-align: left; margin: 0; }
+.appt .appt-bring { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
+.fact-logos img[src*="nyu-langone"] { height: 44px; }
+.fact-logos img[src*="zucker"] { height: 44px; }
+.fact-logos img[src*="jbjs"], .fact-logos img[src*="jaaos"], .fact-logos img[src*="ajsm"] { height: 46px; }
+.fact-logos img[src*="zucker"] { height: 56px; }
