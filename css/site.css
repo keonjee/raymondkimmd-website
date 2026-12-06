@@ -619,3 +619,8 @@ h2 em { color: var(--gold-dark); }
 .fact-logos.only { margin-top: 0; flex-wrap: nowrap; gap: 18px; }
 .fact-logos.only img[src*="aahs"] { height: 26px; }
 .fact-logos.only img { min-width: 0; flex-shrink: 1; }
+/* General-guideline notice at top of each patient guide */
+.guide-alert { margin: 0 0 32px; padding: 14px 18px; border: 1px solid var(--gold); border-left-width: 4px; background: #fff; border-radius: 0 8px 8px 0; }
+.guide-body .guide-alert p { margin: 0; font-size: 15.5px; line-height: 1.6; color: var(--navy); }
+.guide-alert strong { color: var(--navy); }
+.guide-alert a { color: var(--navy); font-weight: 600; white-space: nowrap; }

@@ -30,6 +30,8 @@ T = {
         "rec_hub": "After Surgery &amp; Self-Care", "surgery": "After Surgery", "selfcare": "Self-Care Handouts",
         "related": "Related", "questions": "Questions?",
         "q_text": "Call the office at <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>. For a medical emergency, call 911.",
+        "top_c": "<strong>General information only.</strong> Every patient is different. Your diagnosis and treatment plan depend on your own exam, history, and imaging, so not everything here may apply to you. If you have any questions or concerns, please call the office at <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
+        "top_r": "<strong>General guidelines only.</strong> Every surgery and recovery is different. Always follow the specific instructions Dr. Kim and your care team gave you, which may differ from what is written here. If you have any questions or concerns, please call the office at <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
         "disclaimer": "This guide is general information to help you understand your condition or recovery. It does not replace the specific instructions Dr. Kim and your care team give you.",
         "cond_intro": "Plain-language guides to the hand, wrist, and upper extremity conditions Dr. Kim treats most often: what they are, common symptoms, and treatment options.",
         "rec_intro": "What to expect after surgery and how to care for yourself at home. Always follow the specific instructions you received from Dr. Kim and your care team.",
@@ -44,6 +46,8 @@ T = {
         "rec_hub": "Después de la cirugía y cuidado en casa", "surgery": "Después de la cirugía", "selfcare": "Guías de cuidado en casa",
         "related": "Relacionado", "questions": "¿Preguntas?",
         "q_text": "Llame a la oficina al <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>. En caso de emergencia médica, llame al 911.",
+        "top_c": "<strong>Solo información general.</strong> Cada paciente es diferente. Su diagnóstico y su plan de tratamiento dependen de su propio examen, historial e imágenes, por lo que no todo lo que aparece aquí puede aplicarse a usted. Si tiene preguntas o inquietudes, llame a la oficina al <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
+        "top_r": "<strong>Solo pautas generales.</strong> Cada cirugía y cada recuperación son diferentes. Siga siempre las instrucciones específicas que le dieron el Dr. Kim y su equipo médico, que pueden ser distintas de lo que aparece aquí. Si tiene preguntas o inquietudes, llame a la oficina al <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
         "disclaimer": "Esta guía ofrece información general para ayudarle a entender su afección o su recuperación. No reemplaza las instrucciones específicas que le den el Dr. Kim y su equipo médico.",
         "cond_intro": "Guías en lenguaje sencillo sobre las afecciones de la mano, la muñeca y la extremidad superior que el Dr. Kim trata con más frecuencia: qué son, síntomas comunes y opciones de tratamiento.",
         "rec_intro": "Qué esperar después de la cirugía y cómo cuidarse en casa. Siga siempre las instrucciones específicas que recibió del Dr. Kim y de su equipo médico.",
@@ -202,6 +206,7 @@ def build():
   <section class="block guide">
     <div class="wrap guide-wrap">
       <article class="guide-body">
+        <div class="guide-alert" role="note"><p>{L["top_c"] if sec == "conditions" else L["top_r"]}</p></div>
 {render_body(body, lang)}
         <p class="guide-note">{L["disclaimer"]}</p>
       </article>
