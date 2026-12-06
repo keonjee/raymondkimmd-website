@@ -1,0 +1,21 @@
+title: Distal Radius Fracture (Broken Wrist)
+summary: The most common broken bone in the arm, usually from a fall on an outstretched hand.
+group: Fractures
+related: r:distal-radius-orif, r:cast-splint-care, c:scaphoid-fracture
+---
+## What is a distal radius fracture?
+The radius is the larger of the two forearm bones. A distal radius fracture is a break near the wrist end of this bone. It is the most common fracture of the arm and can happen at any age, from a child falling off a scooter to an adult slipping on ice.
+## Common symptoms
+- Pain and swelling at the wrist right after a fall
+- A bump or bend in the wrist that was not there before
+- Trouble moving the wrist or turning the palm up and down
+- Bruising, and sometimes tingling in the fingers
+## Why does it happen?
+Most breaks happen when you catch yourself on an outstretched hand. Weaker bones from osteoporosis make a break more likely after a simple fall, while younger patients usually break the wrist with more force, such as in sports, biking, or car accidents.
+## Treatment options
+### Non-surgical treatment
+If the bone is in good position, or can be gently put back in place (a "closed reduction"), it can be treated with a splint and then a cast. Every fracture is different, but healing generally takes about 8 to 12 weeks. X-rays are repeated over the first few weeks to make sure the bone stays in position.
+### Surgical treatment
+If the bone is out of place, unstable, or involves the joint surface, surgery may give a better result. The most common operation uses a small plate and screws on the palm side of the wrist. Because the plate holds the bone securely, wrist motion can usually start within a couple of weeks.
+## What to expect at your visit
+Dr. Kim will examine your wrist, check the nerves and circulation in your hand, and review your X-rays. Sometimes a CT scan helps show the joint surface. Together you will decide on the treatment that fits your bone, your activities, and your goals.

@@ -17,6 +17,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0e2a20">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,7 +86,8 @@
       <div class="dd">
         <a class="dd-top" href="patients.html" aria-current="page">Patient Resources<span class="caret" aria-hidden="true"></span></a>
         <div class="dd-menu">
-          <a href="patients.html#post-op">Post-Operative Instructions</a>
+          <a href="patient-resources/conditions/">Condition Guides</a>
+          <a href="patient-resources/recovery/">After Surgery &amp; Self-Care</a>
           <a href="patients.html#therapy">Hand Therapy Protocols</a>
           <a href="patients.html#faq">Frequently Asked Questions</a>
         </div>
@@ -110,17 +116,22 @@
 
   <section class="block" id="post-op">
     <div class="wrap">
-      <p class="kicker"><b>01</b> / After Surgery</p>
-      <h2>Post-Operative Instructions</h2>
-      <p class="intro">Printable instructions by procedure. Your discharge paperwork from the hospital always takes priority.</p>
+      <p class="kicker"><b>01</b> / Patient Guides</p>
+      <h2>Guides in English and Spanish</h2>
+      <p class="intro">Plain-language guides to common conditions and to recovery after surgery. Your discharge paperwork and Dr. Kim&rsquo;s specific instructions always take priority.</p>
+      <div class="hub-cards">
+        <a class="hub-card" href="patient-resources/conditions/"><span class="num">15 guides</span><h3>Common Hand &amp; Wrist Conditions</h3><p>Fractures, sports injuries, carpal and cubital tunnel, arthritis, trigger finger, and more.</p><span class="more">English &rarr;</span></a>
+        <a class="hub-card" href="patient-resources/recovery/"><span class="num">16 guides</span><h3>After Surgery &amp; Self-Care</h3><p>Recovery timelines by procedure, cast and splint care, injections, and returning to work.</p><span class="more">English &rarr;</span></a>
+      </div>
+      <p class="es-line" lang="es"><a href="patient-resources/conditions/index-es.html">Guías de afecciones en español</a> &middot; <a href="patient-resources/recovery/index-es.html">Después de la cirugía y cuidado en casa</a></p>
+      <h3 class="hub-group">Popular after-surgery guides</h3>
       <div class="res-grid">
-        <!-- Link each to a PDF in /docs, e.g. href="docs/post-op-carpal-tunnel.pdf" -->
-        <a class="res" href="#"><span class="num">Nerve</span><h3>Carpal Tunnel Release</h3><p>Dressing, hand elevation, finger motion, and stitch removal.</p><span class="more">Coming soon</span></a>
-        <a class="res" href="#"><span class="num">Hand</span><h3>Trigger Finger Release</h3><p>Early motion, wound care, and return to activity.</p><span class="more">Coming soon</span></a>
-        <a class="res" href="#"><span class="num">Wrist</span><h3>Distal Radius Fracture Fixation</h3><p>Splint care, swelling control, and starting therapy.</p><span class="more">Coming soon</span></a>
-        <a class="res" href="#"><span class="num">Arthritis</span><h3>Thumb CMC Arthroplasty</h3><p>Cast and splint timeline and protecting the repair.</p><span class="more">Coming soon</span></a>
-        <a class="res" href="#"><span class="num">Hand</span><h3>Ganglion Cyst Excision</h3><p>Dressing, motion, and what to expect.</p><span class="more">Coming soon</span></a>
-        <a class="res" href="#"><span class="num">Nerve</span><h3>Cubital Tunnel Release</h3><p>Elbow motion, sleep positioning, and nerve recovery.</p><span class="more">Coming soon</span></a>
+        <a class="res" href="patient-resources/recovery/carpal-tunnel-release/"><span class="num">Nerve</span><h3>Carpal Tunnel Release</h3><p>Dressing, finger motion, and nerve recovery.</p><span class="more">English &rarr;</span></a>
+        <a class="res" href="patient-resources/recovery/trigger-finger-release/"><span class="num">Hand</span><h3>Trigger Finger Release</h3><p>Early motion, wound care, and return to activity.</p><span class="more">English &rarr;</span></a>
+        <a class="res" href="patient-resources/recovery/distal-radius-orif/"><span class="num">Wrist</span><h3>Wrist Fracture Surgery</h3><p>Splint care, therapy, and lifting milestones.</p><span class="more">English &rarr;</span></a>
+        <a class="res" href="patient-resources/recovery/thumb-cmc-arthroplasty/"><span class="num">Arthritis</span><h3>Thumb CMC Arthroplasty</h3><p>Splint timeline and pinch and grip milestones.</p><span class="more">English &rarr;</span></a>
+        <a class="res" href="patient-resources/recovery/ganglion-excision/"><span class="num">Hand</span><h3>Ganglion Cyst Removal</h3><p>Dressing, motion, and what to expect.</p><span class="more">English &rarr;</span></a>
+        <a class="res" href="patient-resources/recovery/cubital-tunnel-release/"><span class="num">Nerve</span><h3>Cubital Tunnel Release</h3><p>Elbow motion and nerve recovery.</p><span class="more">English &rarr;</span></a>
       </div>
     </div>
   </section>

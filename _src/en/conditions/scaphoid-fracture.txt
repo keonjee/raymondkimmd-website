@@ -1,0 +1,20 @@
+title: Scaphoid Fracture
+summary: A break in a small wrist bone that is easy to miss and important to treat early.
+group: Fractures
+related: r:scaphoid-fixation, r:cast-splint-care, c:distal-radius-fracture
+---
+## What is a scaphoid fracture?
+The scaphoid is a small, peanut-shaped bone on the thumb side of the wrist. It is the most commonly broken wrist bone after the radius. Its blood supply is delicate, so some scaphoid fractures heal slowly or not at all if they are not treated properly.
+## Common symptoms
+- Pain on the thumb side of the wrist, especially in the soft hollow at the base of the thumb
+- Swelling and pain when gripping or pinching
+- Pain that seems mild, so many people think it is just a sprain
+## Why does it happen?
+Most scaphoid fractures come from falling on an outstretched hand, often during sports, skating, or biking. Because the pain can be mild, people sometimes wait weeks before getting it checked.
+## Treatment options
+### Non-surgical treatment
+Some fractures that are not displaced can heal in a cast that includes the thumb. Healing can take 8 to 12 weeks or longer, and X-rays or a CT scan are used to confirm the bone has healed.
+### Surgical treatment
+Fractures that are displaced, in the part of the bone with poorer blood supply, or slow to heal are often treated with a single screw placed through a small incision. A screw can shorten the time in a cast and lowers the risk of the bone not healing.
+## What to expect at your visit
+Dr. Kim will examine your wrist and review special scaphoid X-ray views. If X-rays look normal but the exam is concerning, an MRI or CT scan can find a hidden fracture. Do not ignore a "wrist sprain" that is still painful after a week or two.

@@ -1,0 +1,20 @@
+title: Fractura del escafoides
+summary: Una fractura de un pequeño hueso de la muñeca que es fácil de pasar por alto y que conviene tratar a tiempo.
+group: Fractures
+related: r:scaphoid-fixation, r:cast-splint-care, c:distal-radius-fracture
+---
+## ¿Qué es una fractura del escafoides?
+El escafoides es un hueso pequeño, con forma de cacahuate, ubicado en el lado del pulgar de la muñeca. Después del radio, es el hueso de la muñeca que se fractura con más frecuencia. Su irrigación sanguínea es delicada, por lo que algunas fracturas sanan lentamente o no sanan si no se tratan bien.
+## Síntomas comunes
+- Dolor en el lado del pulgar de la muñeca, sobre todo en el hueco suave de la base del pulgar
+- Hinchazón y dolor al agarrar o pellizcar
+- Un dolor que parece leve, por lo que muchas personas creen que es solo una torcedura
+## ¿Por qué ocurre?
+La mayoría ocurre al caer sobre la mano extendida, con frecuencia durante deportes, patinaje o al andar en bicicleta. Como el dolor puede ser leve, algunas personas esperan semanas antes de consultar.
+## Opciones de tratamiento
+### Tratamiento sin cirugía
+Algunas fracturas sin desplazamiento pueden sanar con un yeso que incluye el pulgar. La consolidación puede tardar de 8 a 12 semanas o más, y se usan radiografías o una tomografía para confirmar que el hueso sanó.
+### Tratamiento con cirugía
+Las fracturas desplazadas, las que están en la parte del hueso con menos irrigación o las que tardan en sanar se suelen tratar con un tornillo colocado a través de una pequeña incisión. El tornillo puede acortar el tiempo con yeso y reduce el riesgo de que el hueso no sane.
+## Qué esperar en su visita
+El Dr. Kim examinará su muñeca y revisará radiografías especiales del escafoides. Si las radiografías se ven normales pero el examen es preocupante, una resonancia magnética o una tomografía pueden encontrar una fractura oculta. No ignore una "torcedura de muñeca" que sigue doliendo después de una o dos semanas.

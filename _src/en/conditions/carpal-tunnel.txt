@@ -1,0 +1,22 @@
+title: Carpal Tunnel Syndrome
+summary: Numbness and tingling in the thumb, index, and middle fingers from a pinched nerve at the wrist.
+group: Nerve Compression
+related: r:carpal-tunnel-release, c:cubital-tunnel, r:steroid-injection-aftercare
+---
+## What is carpal tunnel syndrome?
+The median nerve travels into the hand through a narrow passage at the wrist called the carpal tunnel. When pressure builds in this tunnel, the nerve is squeezed. This is the most common nerve compression problem in the arm.
+## Common symptoms
+- Numbness and tingling in the thumb, index, middle, and part of the ring finger
+- Symptoms that wake you up at night, often relieved by shaking the hand
+- Numbness while driving, holding a phone, or reading
+- Dropping things or trouble with buttons and small objects
+- In advanced cases, weakness and shrinking of the muscles at the base of the thumb
+## Why does it happen?
+Often there is no single cause. It is more common with age, pregnancy, diabetes, thyroid problems, arthritis, and certain repetitive hand activities. It can also follow a wrist fracture.
+## Treatment options
+### Non-surgical treatment
+Mild cases often improve with a wrist splint worn at night, changes to activities, and sometimes a steroid injection into the carpal tunnel.
+### Surgical treatment
+When symptoms are constant, getting worse, or causing weakness, carpal tunnel release relieves the pressure on the nerve. It is a short outpatient procedure, often done with local numbing medicine. Many patients notice better sleep and less tingling within days.
+## What to expect at your visit
+Dr. Kim will examine the sensation and strength of your hand. A nerve test (EMG and nerve conduction study) or an ultrasound may be ordered to confirm the diagnosis and show how severe it is.

@@ -17,6 +17,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0e2a20">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,7 +86,8 @@
       <div class="dd">
         <a class="dd-top" href="patients.html">Patient Resources<span class="caret" aria-hidden="true"></span></a>
         <div class="dd-menu">
-          <a href="patients.html#post-op">Post-Operative Instructions</a>
+          <a href="patient-resources/conditions/">Condition Guides</a>
+          <a href="patient-resources/recovery/">After Surgery &amp; Self-Care</a>
           <a href="patients.html#therapy">Hand Therapy Protocols</a>
           <a href="patients.html#faq">Frequently Asked Questions</a>
         </div>
@@ -119,16 +125,17 @@
         <button class="chip" data-region="tendon" aria-pressed="false">Tendonitis &amp; Cysts</button>
         <button class="chip" data-region="injuries" aria-pressed="false">Hand Injuries</button>
       </div>
+      <div class="guide-banner"><p><strong>Patient guides in English and Spanish.</strong> Plain-language guides to common conditions, plus what to expect after surgery.</p><div><a class="textlink" href="patient-resources/conditions/">Condition guides</a><a class="textlink" href="patient-resources/recovery/">After surgery &amp; self-care</a></div></div>
       <input class="search" id="cond-search" type="search" placeholder="Search a condition, e.g. wrist fracture" aria-label="Search conditions">
 
       <div id="library">
         <div class="region" data-region="fractures" id="fractures">
           <div class="region-head"><span class="num">01</span><h2>Hand &amp; Wrist Fractures</h2></div>
           <div class="cond-grid">
-            <div class="cond"><h4>Distal radius (wrist) fracture</h4><p>The most common broken bone in the arm, usually from a fall on an outstretched hand.</p></div>
-            <div class="cond"><h4>Scaphoid fracture</h4><p>A small wrist bone that is easy to miss on X-ray and can be slow to heal.</p></div>
-            <div class="cond"><h4>Metacarpal fracture</h4><p>A break in the hand bones, including the boxer's fracture of the small finger.</p></div>
-            <div class="cond"><h4>Phalanx (finger) fracture</h4><p>Breaks of the finger bones that can affect alignment and motion if not treated well.</p></div>
+            <div class="cond"><h4>Distal radius (wrist) fracture</h4><p>The most common broken bone in the arm, usually from a fall on an outstretched hand.</p><a class="cond-link" href="patient-resources/conditions/distal-radius-fracture/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/distal-radius-fracture/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Scaphoid fracture</h4><p>A small wrist bone that is easy to miss on X-ray and can be slow to heal.</p><a class="cond-link" href="patient-resources/conditions/scaphoid-fracture/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/scaphoid-fracture/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Metacarpal fracture</h4><p>A break in the hand bones, including the boxer's fracture of the small finger.</p><a class="cond-link" href="patient-resources/conditions/hand-finger-fractures/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/hand-finger-fractures/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Phalanx (finger) fracture</h4><p>Breaks of the finger bones that can affect alignment and motion if not treated well.</p><a class="cond-link" href="patient-resources/conditions/hand-finger-fractures/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/hand-finger-fractures/index-es.html" lang="es">Español</a></div>
             <div class="cond"><h4>Thumb fractures</h4><p>Breaks of the thumb metacarpal, including Bennett and Rolando fractures.</p></div>
             <div class="cond"><h4>Forearm fractures</h4><p>Breaks of the radius and ulna above the wrist.</p></div>
           </div>
@@ -143,11 +150,11 @@
         <div class="region" data-region="sports" id="sports">
           <div class="region-head"><span class="num">02</span><h2>Sports Injuries</h2></div>
           <div class="cond-grid">
-            <div class="cond"><h4>Skier's thumb (UCL tear)</h4><p>A torn ligament at the base of the thumb that weakens pinch and grip.</p></div>
-            <div class="cond"><h4>Wrist ligament tears</h4><p>Scapholunate and other ligament injuries from falls, sports, and cycling.</p></div>
-            <div class="cond"><h4>TFCC tear</h4><p>Pinky-side wrist pain from a torn cartilage and ligament complex.</p></div>
-            <div class="cond"><h4>Jammed and dislocated fingers</h4><p>Finger joint dislocations and volar plate injuries.</p></div>
-            <div class="cond"><h4>Mallet finger</h4><p>A fingertip that droops after a ball strikes the end of the finger.</p></div>
+            <div class="cond"><h4>Skier's thumb (UCL tear)</h4><p>A torn ligament at the base of the thumb that weakens pinch and grip.</p><a class="cond-link" href="patient-resources/conditions/thumb-ucl-injury/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/thumb-ucl-injury/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Wrist ligament tears</h4><p>Scapholunate and other ligament injuries from falls, sports, and cycling.</p><a class="cond-link" href="patient-resources/conditions/wrist-ligament-injury/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/wrist-ligament-injury/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>TFCC tear</h4><p>Pinky-side wrist pain from a torn cartilage and ligament complex.</p><a class="cond-link" href="patient-resources/conditions/tfcc-tear/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/tfcc-tear/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Jammed and dislocated fingers</h4><p>Finger joint dislocations and volar plate injuries.</p><a class="cond-link" href="patient-resources/conditions/finger-sprain/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/finger-sprain/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Mallet finger</h4><p>A fingertip that droops after a ball strikes the end of the finger.</p><a class="cond-link" href="patient-resources/conditions/mallet-finger/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/mallet-finger/index-es.html" lang="es">Español</a></div>
             <div class="cond"><h4>Wrist sprain</h4><p>Ligament injuries that do not heal as expected deserve a closer look.</p></div>
           </div>
         </div>
@@ -155,27 +162,27 @@
         <div class="region" data-region="nerve" id="nerve">
           <div class="region-head"><span class="num">03</span><h2>Carpal &amp; Cubital Tunnel</h2></div>
           <div class="cond-grid">
-            <div class="cond"><h4>Carpal tunnel syndrome</h4><p>Numbness and tingling in the thumb, index, and middle fingers, often worse at night.</p></div>
-            <div class="cond"><h4>Cubital tunnel syndrome</h4><p>Tingling of the pinky and half of the ring finger from a pinched ulnar nerve at the elbow.</p></div>
+            <div class="cond"><h4>Carpal tunnel syndrome</h4><p>Numbness and tingling in the thumb, index, and middle fingers, often worse at night.</p><a class="cond-link" href="patient-resources/conditions/carpal-tunnel/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/carpal-tunnel/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Cubital tunnel syndrome</h4><p>Tingling of the pinky and half of the ring finger from a pinched ulnar nerve at the elbow.</p><a class="cond-link" href="patient-resources/conditions/cubital-tunnel/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/cubital-tunnel/index-es.html" lang="es">Español</a></div>
           </div>
         </div>
 
         <div class="region" data-region="arthritis" id="arthritis">
           <div class="region-head"><span class="num">04</span><h2>Thumb &amp; Hand Arthritis</h2></div>
           <div class="cond-grid">
-            <div class="cond"><h4>Thumb base (CMC) arthritis</h4><p>Wear of the joint where the thumb meets the wrist, causing pain with pinching, writing, and twisting lids.</p></div>
-            <div class="cond"><h4>Finger joint arthritis</h4><p>Stiff, swollen, or crooked finger joints (PIP and DIP).</p></div>
-            <div class="cond"><h4>Osteoarthritis of the hand</h4><p>Wear-and-tear arthritis affecting multiple hand joints.</p></div>
-            <div class="cond"><h4>Wrist arthritis</h4><p>Arthritis of the wrist, often after an old injury.</p></div>
+            <div class="cond"><h4>Thumb base (CMC) arthritis</h4><p>Wear of the joint where the thumb meets the wrist, causing pain with pinching, writing, and twisting lids.</p><a class="cond-link" href="patient-resources/conditions/thumb-cmc-arthritis/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/thumb-cmc-arthritis/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Finger joint arthritis</h4><p>Stiff, swollen, or crooked finger joints (PIP and DIP).</p><a class="cond-link" href="patient-resources/conditions/hand-arthritis/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/hand-arthritis/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Osteoarthritis of the hand</h4><p>Wear-and-tear arthritis affecting multiple hand joints.</p><a class="cond-link" href="patient-resources/conditions/hand-arthritis/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/hand-arthritis/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Wrist arthritis</h4><p>Arthritis of the wrist, often after an old injury.</p><a class="cond-link" href="patient-resources/conditions/hand-arthritis/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/hand-arthritis/index-es.html" lang="es">Español</a></div>
           </div>
         </div>
 
         <div class="region" data-region="tendon" id="tendon">
           <div class="region-head"><span class="num">05</span><h2>Tendonitis &amp; Cysts</h2></div>
           <div class="cond-grid">
-            <div class="cond"><h4>De Quervain's tenosynovitis</h4><p>Pain on the thumb side of the wrist, common in new parents and with repetitive use.</p></div>
-            <div class="cond"><h4>Trigger finger</h4><p>Catching or locking of a finger when bending it.</p></div>
-            <div class="cond"><h4>Ganglion cyst</h4><p>A fluid-filled lump near the wrist or finger joints.</p></div>
+            <div class="cond"><h4>De Quervain's tenosynovitis</h4><p>Pain on the thumb side of the wrist, common in new parents and with repetitive use.</p><a class="cond-link" href="patient-resources/conditions/de-quervain/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/de-quervain/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Trigger finger</h4><p>Catching or locking of a finger when bending it.</p><a class="cond-link" href="patient-resources/conditions/trigger-finger/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/trigger-finger/index-es.html" lang="es">Español</a></div>
+            <div class="cond"><h4>Ganglion cyst</h4><p>A fluid-filled lump near the wrist or finger joints.</p><a class="cond-link" href="patient-resources/conditions/ganglion-cyst/">Patient guide &rarr;</a> <a class="cond-link es" href="patient-resources/conditions/ganglion-cyst/index-es.html" lang="es">Español</a></div>
           </div>
         </div>
 

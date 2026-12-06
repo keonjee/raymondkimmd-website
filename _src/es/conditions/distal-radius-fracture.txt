@@ -1,0 +1,21 @@
+title: Fractura distal del radio (muñeca fracturada)
+summary: La fractura más común del brazo, generalmente por una caída sobre la mano extendida.
+group: Fractures
+related: r:distal-radius-orif, r:cast-splint-care, c:scaphoid-fracture
+---
+## ¿Qué es una fractura distal del radio?
+El radio es el más grande de los dos huesos del antebrazo. Una fractura distal del radio es una ruptura cerca del extremo del hueso que forma la muñeca. Es la fractura más común del brazo y puede ocurrir a cualquier edad, desde un niño que se cae de un patín hasta un adulto que se resbala en el hielo.
+## Síntomas comunes
+- Dolor e hinchazón en la muñeca justo después de una caída
+- Un bulto o una curva en la muñeca que antes no estaba
+- Dificultad para mover la muñeca o para girar la palma hacia arriba y hacia abajo
+- Moretones y, a veces, hormigueo en los dedos
+## ¿Por qué ocurre?
+La mayoría de estas fracturas ocurren al apoyarse sobre la mano extendida durante una caída. Los huesos debilitados por la osteoporosis se rompen con más facilidad en una caída sencilla, mientras que en personas más jóvenes la fractura suele deberse a más fuerza, como en deportes, en bicicleta o en accidentes de auto.
+## Opciones de tratamiento
+### Tratamiento sin cirugía
+Si el hueso está en buena posición, o si se puede volver a acomodar con cuidado (una "reducción cerrada"), se puede tratar con una férula y luego un yeso. Cada fractura es diferente, pero la consolidación generalmente toma de 8 a 12 semanas. Se repiten las radiografías durante las primeras semanas para confirmar que el hueso se mantiene en su lugar.
+### Tratamiento con cirugía
+Si el hueso está desplazado, es inestable o afecta la superficie de la articulación, la cirugía puede dar un mejor resultado. La operación más común usa una pequeña placa y tornillos en el lado de la palma de la muñeca. Como la placa sostiene el hueso firmemente, por lo general se puede empezar a mover la muñeca en un par de semanas.
+## Qué esperar en su visita
+El Dr. Kim examinará su muñeca, revisará los nervios y la circulación de la mano y estudiará sus radiografías. A veces una tomografía ayuda a ver mejor la superficie de la articulación. Juntos decidirán el tratamiento adecuado para su hueso, sus actividades y sus metas.
