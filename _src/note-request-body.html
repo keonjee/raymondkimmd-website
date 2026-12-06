@@ -1,0 +1,236 @@
+  <section class="page-hero guide-hero">
+    <div class="wrap">
+      <p class="eyebrow">Patient Resources</p>
+      <h1>Patient Forms</h1>
+      <p>Forms provided by Dr. Kim&rsquo;s office. Enter the code you were given to continue.</p>
+    </div>
+  </section>
+  <section class="block guide" id="gate">
+    <div class="wrap nr-wrap">
+      <form class="nr-gate" id="gate-form" novalidate>
+        <label for="gate-code">Enter the code</label>
+        <div class="nr-gate-row"><input id="gate-code" inputmode="numeric" autocomplete="off" required><button type="submit" class="btn">Continue</button></div>
+        <p class="nr-err" id="gate-err" role="alert" hidden>That code is not correct. Please check with Dr. Kim&rsquo;s office at <a href="tel:+17182081440">(718) 208-1440</a>.</p>
+      </form>
+    </div>
+  </section>
+  <section class="block guide" id="forms-content" hidden>
+    <div class="wrap nr-wrap">
+      <h2 class="nr-title">Work &amp; School Note Request</h2>
+      <p class="nr-lede">Need a work note, school note, FMLA, disability, or other letter? Complete this worksheet so Dr. Kim has everything needed to write it correctly the first time.</p>
+      <div class="nr-steps">
+        <div><b>1</b><span>Fill out every section below. It takes about 10 minutes.</span></div>
+        <div><b>2</b><span>Tap <strong>Create my PDF</strong>. The worksheet saves to your phone or computer.</span></div>
+        <div><b>3</b><span>Send the PDF to us in a <strong>MyChart message</strong>, or bring it to your visit.</span></div>
+      </div>
+      <p class="nr-private"><strong>Your privacy:</strong> this worksheet runs only on your own device. Nothing you type is sent to, or saved by, this website. Once you close the page, your answers are gone, so please create your PDF before leaving. Use your own phone or computer, not a shared one.</p>
+
+      <form id="nr" novalidate autocomplete="on">
+
+        <fieldset>
+          <legend><span>1</span> About you</legend>
+          <div class="nr-grid">
+            <label>Full legal name<input name="name" required autocomplete="name"></label>
+            <label>Date of birth<input name="dob" type="date" required autocomplete="bday"></label>
+            <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+            <label>Email <em>(optional)</em><input name="email" type="email" autocomplete="email"></label>
+          </div>
+          <div class="nr-q">Which hand do you write with?
+            <div class="nr-opts"><label><input type="radio" name="hand" value="Right" required>Right</label><label><input type="radio" name="hand" value="Left">Left</label><label><input type="radio" name="hand" value="Both">Both</label></div>
+          </div>
+          <div class="nr-q">Best way to reach you
+            <div class="nr-opts"><label><input type="radio" name="contact" value="MyChart" required>MyChart</label><label><input type="radio" name="contact" value="Phone">Phone</label><label><input type="radio" name="contact" value="Email">Email</label></div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>2</span> What do you need?</legend>
+          <p class="nr-help">Check all that apply.</p>
+          <div class="nr-checks" data-group="need" data-label="What do you need">
+            <label><input type="checkbox" name="need" value="Work note: off work">Work note: off work</label>
+            <label><input type="checkbox" name="need" value="Work note: return to work / light duty">Work note: return to work or light duty</label>
+            <label><input type="checkbox" name="need" value="FMLA">FMLA (Family and Medical Leave Act)</label>
+            <label><input type="checkbox" name="need" value="Disability (short- or long-term)">Disability (short- or long-term)</label>
+            <label><input type="checkbox" name="need" value="School or college note / accommodations">School or college note / accommodations</label>
+            <label><input type="checkbox" name="need" value="Letter of medical necessity: therapy">Letter of medical necessity: therapy</label>
+            <label><input type="checkbox" name="need" value="Letter of medical necessity: equipment or brace">Letter of medical necessity: equipment or brace</label>
+            <label><input type="checkbox" name="need" value="Travel, gym, or activity letter">Travel, gym, or activity letter</label>
+            <label><input type="checkbox" name="need" value="Other">Other</label>
+          </div>
+          <label class="nr-if" data-if="need=Other">Describe what you need<input name="need_other" required></label>
+          <div class="nr-q">Do you have a form from your employer, school, insurance company, or agency?
+            <div class="nr-opts"><label><input type="radio" name="has_form" value="Yes" required>Yes</label><label><input type="radio" name="has_form" value="No">No</label></div>
+          </div>
+          <p class="nr-warn nr-if" data-if="has_form=Yes">Attach your form to the same MyChart message as this worksheet, with your section already filled out. Requests without the form will be delayed.</p>
+          <p class="nr-warn nr-if" data-if="need=FMLA|need=Disability (short- or long-term)">FMLA and disability requests almost always require the official form from your employer or insurer. A letter alone is usually not accepted.</p>
+          <div class="nr-q">Is this related to:
+            <div class="nr-opts"><label><input type="radio" name="related" value="A work injury (workers' comp)" required>A work injury (workers' comp)</label><label><input type="radio" name="related" value="A car accident (no-fault)">A car accident (no-fault)</label><label><input type="radio" name="related" value="Neither">Neither</label></div>
+          </div>
+          <label class="nr-if" data-if="related=A work injury (workers' comp)|related=A car accident (no-fault)">Claim number<input name="claim" required></label>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>3</span> About your injury or surgery</legend>
+          <div class="nr-q">Which side?
+            <div class="nr-opts"><label><input type="radio" name="side" value="Right" required>Right</label><label><input type="radio" name="side" value="Left">Left</label><label><input type="radio" name="side" value="Both">Both</label></div>
+          </div>
+          <div class="nr-grid">
+            <label>Body part (for example: wrist, thumb, ring finger, elbow)<input name="body_part" required></label>
+            <label>Date of injury or when symptoms started<input name="injury_date" type="date" required></label>
+          </div>
+          <label>Diagnosis, as you understand it (for example: broken wrist, carpal tunnel)<input name="diagnosis" required></label>
+          <div class="nr-q">Did you have surgery for this?
+            <div class="nr-opts"><label><input type="radio" name="had_surgery" value="Yes" required>Yes</label><label><input type="radio" name="had_surgery" value="No">No</label><label><input type="radio" name="had_surgery" value="Scheduled">Surgery is scheduled</label></div>
+          </div>
+          <div class="nr-grid nr-if" data-if="had_surgery=Yes|had_surgery=Scheduled">
+            <label>Name of surgery, as you understand it<input name="surgery" required></label>
+            <label>Date of surgery<input name="surgery_date" type="date" required></label>
+          </div>
+          <label>How did it happen? <em>(a few sentences)</em><textarea name="how" rows="3" required data-min="25"></textarea></label>
+          <div class="nr-q">What are you using right now? <em>(check all that apply)</em>
+            <div class="nr-checks" data-group="current" data-label="Current treatment">
+              <label><input type="checkbox" name="current" value="Cast">Cast</label>
+              <label><input type="checkbox" name="current" value="Splint or brace">Splint or brace</label>
+              <label><input type="checkbox" name="current" value="Hand or physical therapy">Hand or physical therapy</label>
+              <label><input type="checkbox" name="current" value="Pins or stitches in place">Pins or stitches in place</label>
+              <label><input type="checkbox" name="current" value="None of these">None of these</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="nr-if" data-if="need=Work note: off work|need=Work note: return to work / light duty|need=FMLA|need=Disability (short- or long-term)">
+          <legend><span>4</span> About your job</legend>
+          <div class="nr-grid">
+            <label>Employer<input name="employer" required></label>
+            <label>Job title<input name="job_title" required></label>
+            <label>Hours per week<input name="hours" type="number" min="1" max="100" required></label>
+            <label>Typical shift length (hours)<input name="shift" type="number" min="1" max="24" required></label>
+          </div>
+          <label>Describe a typical workday and the main tasks you do with your hands and arms <em>(be specific)</em><textarea name="workday" rows="4" required data-min="60"></textarea></label>
+          <div class="nr-q">How often does your job require each of these?</div>
+          <div class="nr-demands">
+            <div class="nr-dh"><span></span><span>Never</span><span>Sometimes</span><span>Often</span><span>Constantly</span></div>
+          </div>
+          <div class="nr-grid">
+            <label>Heaviest weight you must lift (pounds)<input name="max_lift" type="number" min="0" max="300" required></label>
+            <label>Can you do your job using only your other hand?<select name="one_hand" required><option value="">Choose one</option><option>Yes</option><option>Partly</option><option>No</option></select></label>
+          </div>
+          <div class="nr-q">Is light duty or modified work available at your job?
+            <div class="nr-opts"><label><input type="radio" name="light_duty" value="Yes" required>Yes</label><label><input type="radio" name="light_duty" value="No">No</label><label><input type="radio" name="light_duty" value="Not sure">Not sure</label></div>
+          </div>
+          <label class="nr-if" data-if="light_duty=Yes">What light-duty tasks could you do?<textarea name="light_tasks" rows="2" required data-min="15"></textarea></label>
+          <div class="nr-q">Restrictions you are asking about <em>(check all that apply; Dr. Kim decides the final restrictions)</em>
+            <div class="nr-checks" data-group="restrict" data-label="Restrictions requested">
+              <label><input type="checkbox" name="restrict" value="No use of the injured hand/arm">No use of the injured hand or arm</label>
+              <label><input type="checkbox" name="restrict" value="Lifting limit">Lifting limit</label>
+              <label><input type="checkbox" name="restrict" value="No pushing or pulling">No pushing or pulling</label>
+              <label><input type="checkbox" name="restrict" value="No repetitive gripping">No repetitive gripping</label>
+              <label><input type="checkbox" name="restrict" value="Limited typing or writing">Limited typing or writing</label>
+              <label><input type="checkbox" name="restrict" value="Frequent breaks">Frequent breaks</label>
+              <label><input type="checkbox" name="restrict" value="No ladders or heights">No ladders or heights</label>
+              <label><input type="checkbox" name="restrict" value="No driving or machinery">No driving or operating machinery</label>
+              <label><input type="checkbox" name="restrict" value="Keep cast/splint dry and clean">Keep cast or splint dry and clean</label>
+              <label><input type="checkbox" name="restrict" value="Time off for appointments/therapy">Time off for appointments or therapy</label>
+              <label><input type="checkbox" name="restrict" value="None, full duty">None, I can return to full duty</label>
+            </div>
+          </div>
+          <div class="nr-grid">
+            <label>Last day you worked<input name="last_worked" type="date" required></label>
+            <label>Have you returned to work?<select name="returned" required><option value="">Choose one</option><option>No</option><option>Yes, full duty</option><option>Yes, light duty</option></select></label>
+            <label>Dates requested: from<input name="work_from" type="date" required></label>
+            <label>through <em>(best estimate)</em><input name="work_to" type="date" required></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="nr-if" data-if="need=School or college note / accommodations">
+          <legend><span>5</span> About school</legend>
+          <div class="nr-grid">
+            <label>School or college<input name="school" required></label>
+            <label>Grade, year, or program<input name="grade" required></label>
+          </div>
+          <div class="nr-q">Which school activities use your hands or arms? <em>(check all that apply)</em>
+            <div class="nr-checks" data-group="school_act" data-label="School activities">
+              <label><input type="checkbox" name="school_act" value="Handwriting / note-taking">Handwriting or note-taking</label>
+              <label><input type="checkbox" name="school_act" value="Typing / computer">Typing or computer</label>
+              <label><input type="checkbox" name="school_act" value="Gym / sports">Gym or sports</label>
+              <label><input type="checkbox" name="school_act" value="Labs / shop / art">Labs, shop, or art</label>
+              <label><input type="checkbox" name="school_act" value="Musical instrument">Musical instrument</label>
+              <label><input type="checkbox" name="school_act" value="Carrying books / backpack">Carrying books or a backpack</label>
+              <label><input type="checkbox" name="school_act" value="Clinical rotations / hands-on training">Clinical rotations or hands-on training</label>
+            </div>
+          </div>
+          <div class="nr-q">Accommodations you are asking about <em>(Dr. Kim decides the final recommendations)</em>
+            <div class="nr-checks" data-group="accom" data-label="Accommodations requested">
+              <label><input type="checkbox" name="accom" value="Excused absence">Excused absence</label>
+              <label><input type="checkbox" name="accom" value="Extra time on tests and assignments">Extra time on tests and assignments</label>
+              <label><input type="checkbox" name="accom" value="Note-taker or scribe">Note-taker or scribe</label>
+              <label><input type="checkbox" name="accom" value="Typing instead of handwriting">Typing instead of handwriting</label>
+              <label><input type="checkbox" name="accom" value="Excused from gym/sports">Excused from gym or sports</label>
+              <label><input type="checkbox" name="accom" value="Elevator pass / extra passing time">Elevator pass or extra passing time</label>
+              <label><input type="checkbox" name="accom" value="Second set of books / no heavy backpack">Second set of books or no heavy backpack</label>
+            </div>
+          </div>
+          <div class="nr-grid">
+            <label>Out of school or accommodations: from<input name="school_from" type="date" required></label>
+            <label>through <em>(best estimate)</em><input name="school_to" type="date" required></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="nr-if" data-if="need=Letter of medical necessity: therapy|need=Letter of medical necessity: equipment or brace|need=Travel, gym, or activity letter|need=Other">
+          <legend><span>6</span> Other letter details</legend>
+          <label>What exactly does the letter need to say or support? <em>(for example: number of therapy visits, the brace or equipment, the activity or trip)</em><textarea name="other_details" rows="3" required data-min="25"></textarea></label>
+          <label>Who is asking for this letter? (insurance, gym, airline, therapy clinic)<input name="other_who" required></label>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>7</span> Where should the letter go?</legend>
+          <div class="nr-grid">
+            <label>Address the letter to (name and title, or "To Whom It May Concern")<input name="to" required></label>
+            <label>Company, school, or organization<input name="org" required></label>
+            <label>Reference, policy, or employee ID # <em>(if any)</em><input name="ref"></label>
+            <label>Recipient fax <em>(if any)</em><input name="fax" type="tel"></label>
+          </div>
+          <label>Recipient email or mailing address <em>(if any)</em><input name="addr"></label>
+          <div class="nr-q">How should we send it?
+            <div class="nr-opts"><label><input type="radio" name="send" value="MyChart to me" required>MyChart to me</label><label><input type="radio" name="send" value="Fax to the recipient">Fax to the recipient</label><label><input type="radio" name="send" value="I will pick it up">I will pick it up</label></div>
+          </div>
+          <div class="nr-grid">
+            <label>I need the letter by<input name="need_by" type="date" required></label>
+            <label>May we include your diagnosis in the letter?<select name="dx_ok" required><option value="">Choose one</option><option>Yes</option><option>No, restrictions only</option></select></label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span>8</span> Please read and confirm</legend>
+          <div class="nr-checks nr-ack">
+            <label><input type="checkbox" name="ack1" required>The information I entered is true and complete to the best of my knowledge.</label>
+            <label><input type="checkbox" name="ack2" required>I understand Dr. Kim decides what the letter says, based on my exam and medical judgment, and may not approve every date or restriction I requested.</label>
+            <label><input type="checkbox" name="ack3" required>I understand letters and forms can take up to 7 business days, and an office visit may be needed first.</label>
+            <label><input type="checkbox" name="ack4" required>I authorize Dr. Kim's office to prepare this letter or form and to release it, with the health information needed to complete it, to the person or organization listed above.</label>
+          </div>
+          <label>Type your full name as your signature<input name="sig" required></label>
+        </fieldset>
+
+        <div class="nr-actions">
+          <button type="submit" class="btn">Create my PDF</button>
+          <button type="button" class="btn btn-outline" id="nr-clear">Clear the form</button>
+        </div>
+        <p class="nr-err" id="nr-err" role="alert" hidden></p>
+      </form>
+
+      <div class="nr-done" id="nr-done" hidden>
+        <h2>Your PDF is ready</h2>
+        <p>If it did not download automatically, <a href="#" id="nr-again">tap here to download it again</a>.</p>
+        <h3>Send it to us through MyChart</h3>
+        <ol>
+          <li>Open the MyChart app or website and sign in.</li>
+          <li>Go to <strong>Messages</strong> and start a new message to Dr. Kim's office.</li>
+          <li>Use the subject <strong>"Letter request"</strong>.</li>
+          <li>Attach the PDF, plus any form from your employer, school, or insurer.</li>
+          <li>Send. Please allow up to 7 business days.</li>
+        </ol>
+        <p>No MyChart? Bring the PDF or a printout to your visit, or call <a href="tel:+17182081440">(718) 208-1440</a>.</p>
+        <p class="nr-private">When you are done, close this page. Your answers are not saved anywhere on this website.</p>
+      </div>
+    </div>
+  </section>
