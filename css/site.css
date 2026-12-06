@@ -624,3 +624,15 @@ h2 em { color: var(--gold-dark); }
 .guide-body .guide-alert p { margin: 0; font-size: 15.5px; line-height: 1.6; color: var(--navy); }
 .guide-alert strong { color: var(--navy); }
 .guide-alert a { color: var(--navy); font-weight: 600; white-space: nowrap; }
+/* Home training strip: 4 items */
+.strip .logo-row { grid-template-columns: repeat(4, 1fr); }
+.logo-item img[src*="penn-state-health-hershey"] { max-width: 200px; max-height: 56px; }
+@media (max-width: 980px) { .strip .logo-row { grid-template-columns: 1fr 1fr; } }
+.logo-item img[src*="penn-state-health-hershey"] { mix-blend-mode: multiply; }
+/* OITE */
+#honors .res-grid { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 620px) { #honors .res-grid { grid-template-columns: 1fr; } }
+img[src*="aaos-oite"] { mix-blend-mode: multiply; }
+.res-logos img[src*="aaos-oite"] { height: 40px; }
+.fact-logos img[src*="aaos-oite"] { height: 36px; }
+.fact-2 { display: block; margin-top: 16px; }
