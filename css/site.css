@@ -634,3 +634,11 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .res-logos img[src*="aaos-oite"] { height: 40px; }
 .fact-logos img[src*="aaos-oite"] { height: 36px; }
 .fact-2 { display: block; margin-top: 16px; }
+/* Home exercise photo steps */
+.ex-steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; margin: 18px 0 28px; }
+.ex-step { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.ex-step img { display: block; width: 100%; height: auto; aspect-ratio: 360 / 440; object-fit: cover; }
+.ex-step figcaption { padding: 12px 14px 14px; font-size: 14.5px; line-height: 1.5; color: var(--ink); }
+.ex-step figcaption b { display: block; font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
+.ex-print { margin: 6px 0 10px; }
+@media (min-width: 900px) { .hub-cards { grid-template-columns: repeat(3, 1fr); } .hub-card { padding: 28px 26px; } }

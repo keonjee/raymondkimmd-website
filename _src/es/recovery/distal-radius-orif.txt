@@ -1,7 +1,7 @@
 title: Después de la cirugía de fractura de muñeca (placa en el radio distal)
 summary: Cuidado de la férula, control de la hinchazón, terapia y etapas para volver a levantar peso.
 group: surgery
-related: c:distal-radius-fracture, r:cast-splint-care, r:home-hand-care
+related: c:distal-radius-fracture, r:cast-splint-care, r:home-hand-care, e:tendon-gliding
 ---
 ## Qué se hizo
 El radio fracturado se volvió a colocar en posición y se fijó con una placa y tornillos en el lado de la palma de la muñeca. Por lo general, la placa se queda de por vida y rara vez hay que quitarla.

@@ -1,7 +1,7 @@
 title: After Carpal Tunnel Release
 summary: Dressing care, early finger motion, and what to expect as the nerve recovers.
 group: surgery
-related: c:carpal-tunnel, r:returning-to-work, r:home-hand-care
+related: c:carpal-tunnel, r:returning-to-work, r:home-hand-care, e:tendon-gliding
 ---
 ## What was done
 The ligament forming the roof of the carpal tunnel was released to take pressure off the median nerve. This gives the nerve more room so it can recover.

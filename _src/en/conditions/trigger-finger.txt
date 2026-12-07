@@ -1,7 +1,7 @@
 title: Trigger Finger
 summary: A finger or thumb that catches, locks, or snaps when you bend it.
 group: Tendons & Cysts
-related: r:trigger-finger-release, r:steroid-injection-aftercare, c:de-quervain
+related: r:trigger-finger-release, r:steroid-injection-aftercare, c:de-quervain, e:tendon-gliding
 ---
 ## What is trigger finger?
 The tendons that bend your fingers glide through a tunnel of tissue in the palm. In trigger finger, the tendon or the opening of this tunnel becomes thickened, so the tendon catches as it slides. The finger may lock in a bent position and then snap straight.

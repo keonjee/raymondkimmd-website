@@ -1,7 +1,7 @@
 title: Carpal Tunnel Syndrome
 summary: Numbness and tingling in the thumb, index, and middle fingers from a pinched nerve at the wrist.
 group: Nerve Compression
-related: r:carpal-tunnel-release, c:cubital-tunnel, r:steroid-injection-aftercare
+related: r:carpal-tunnel-release, c:cubital-tunnel, r:steroid-injection-aftercare, e:tendon-gliding
 ---
 ## What is carpal tunnel syndrome?
 The median nerve travels into the hand through a narrow passage at the wrist called the carpal tunnel. When pressure builds in this tunnel, the nerve is squeezed. This is the most common nerve compression problem in the arm.

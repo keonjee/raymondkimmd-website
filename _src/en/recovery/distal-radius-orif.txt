@@ -1,7 +1,7 @@
 title: After Wrist Fracture Surgery (Distal Radius Plate)
 summary: Splint care, swelling control, therapy, and lifting milestones after a plated wrist fracture.
 group: surgery
-related: c:distal-radius-fracture, r:cast-splint-care, r:home-hand-care
+related: c:distal-radius-fracture, r:cast-splint-care, r:home-hand-care, e:tendon-gliding
 ---
 ## What was done
 Your broken radius was put back into position and held with a plate and screws on the palm side of the wrist. The plate usually stays in for life and rarely needs to be removed.

@@ -1,7 +1,7 @@
 title: Después de la liberación del túnel carpiano
 summary: Cuidado del vendaje, movimiento temprano de los dedos y qué esperar mientras el nervio se recupera.
 group: surgery
-related: c:carpal-tunnel, r:returning-to-work, r:home-hand-care
+related: c:carpal-tunnel, r:returning-to-work, r:home-hand-care, e:tendon-gliding
 ---
 ## Qué se hizo
 Se liberó el ligamento que forma el techo del túnel carpiano para quitar la presión sobre el nervio mediano. Esto le da más espacio al nervio para que pueda recuperarse.

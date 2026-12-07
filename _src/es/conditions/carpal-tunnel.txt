@@ -1,7 +1,7 @@
 title: Síndrome del túnel carpiano
 summary: Adormecimiento y hormigueo en el pulgar, el índice y el dedo medio por un nervio comprimido en la muñeca.
 group: Nerve Compression
-related: r:carpal-tunnel-release, c:cubital-tunnel, r:steroid-injection-aftercare
+related: r:carpal-tunnel-release, c:cubital-tunnel, r:steroid-injection-aftercare, e:tendon-gliding
 ---
 ## ¿Qué es el síndrome del túnel carpiano?
 El nervio mediano entra en la mano a través de un paso estrecho en la muñeca llamado túnel carpiano. Cuando aumenta la presión dentro de este túnel, el nervio se comprime. Es el problema de compresión nerviosa más común del brazo.

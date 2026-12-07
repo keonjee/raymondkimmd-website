@@ -1,7 +1,7 @@
 title: Swelling, Stiffness, and Home Exercises
 summary: Simple daily habits that help your hand recover faster.
 group: selfcare
-related: r:cast-splint-care, r:returning-to-work
+related: r:cast-splint-care, r:returning-to-work, e:tendon-gliding
 ---
 ## Why motion matters
 After an injury or surgery, the hand swells and the tendons and joints can stiffen quickly. Gentle, frequent movement and swelling control are often the most important part of a good recovery. Always follow the specific instructions you were given, since some repairs must be protected from certain motions.

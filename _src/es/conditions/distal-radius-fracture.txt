@@ -1,7 +1,7 @@
 title: Fractura distal del radio (muñeca fracturada)
 summary: La fractura más común del brazo, generalmente por una caída sobre la mano extendida.
 group: Fractures
-related: r:distal-radius-orif, r:cast-splint-care, c:scaphoid-fracture
+related: r:distal-radius-orif, r:cast-splint-care, c:scaphoid-fracture, e:tendon-gliding
 ---
 ## ¿Qué es una fractura distal del radio?
 El radio es el más grande de los dos huesos del antebrazo. Una fractura distal del radio es una ruptura cerca del extremo del hueso que forma la muñeca. Es la fractura más común del brazo y puede ocurrir a cualquier edad, desde un niño que se cae de un patín hasta un adulto que se resbala en el hielo.

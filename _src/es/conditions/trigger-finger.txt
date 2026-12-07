@@ -1,7 +1,7 @@
 title: Dedo en gatillo
 summary: Un dedo o pulgar que se traba, se bloquea o salta al doblarlo.
 group: Tendons & Cysts
-related: r:trigger-finger-release, r:steroid-injection-aftercare, c:de-quervain
+related: r:trigger-finger-release, r:steroid-injection-aftercare, c:de-quervain, e:tendon-gliding
 ---
 ## ¿Qué es el dedo en gatillo?
 Los tendones que doblan los dedos se deslizan por un túnel de tejido en la palma. En el dedo en gatillo, el tendón o la entrada de este túnel se engrosa, de modo que el tendón se traba al deslizarse. El dedo puede quedar bloqueado en posición doblada y luego saltar al enderezarse.

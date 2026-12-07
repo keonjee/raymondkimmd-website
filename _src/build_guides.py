@@ -39,6 +39,10 @@ T = {
         "groups": {"Fractures": "Fractures", "Sports Injuries & Ligaments": "Sports Injuries &amp; Ligaments",
                    "Nerve Compression": "Nerve Compression", "Arthritis": "Arthritis", "Tendons & Cysts": "Tendons &amp; Cysts"},
         "back_cond": "All condition guides", "back_rec": "All recovery guides",
+        "ex_hub": "Home Exercises", "ex_eyebrow": "Home Exercise", "back_ex": "All home exercises",
+        "ex_intro": "Simple exercises you can do at home to keep your hand and wrist moving. Only do them if Dr. Kim has instructed you to.",
+        "top_e": "<strong>Only do these exercises if Dr. Kim has instructed you to.</strong> This is a general guideline, and Dr. Kim may change it for your specific injury or surgery. Some injuries and repairs need certain motions avoided for a period of time. If you have pain, numbness, or any questions or concerns, please call the office at <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
+        "print": "Printable handout (PDF)",
     },
     "es": {
         "lang": "es", "other": "en", "switch": "English", "switch_label": "Read in English",
@@ -55,8 +59,37 @@ T = {
         "groups": {"Fractures": "Fracturas", "Sports Injuries & Ligaments": "Lesiones deportivas y de ligamentos",
                    "Nerve Compression": "Compresión de nervios", "Arthritis": "Artritis", "Tendons & Cysts": "Tendones y quistes"},
         "back_cond": "Todas las guías de afecciones", "back_rec": "Todas las guías de recuperación",
+        "ex_hub": "Ejercicios en casa", "ex_eyebrow": "Ejercicio en casa", "back_ex": "Todos los ejercicios en casa",
+        "ex_intro": "Ejercicios sencillos que puede hacer en casa para mantener la movilidad de la mano y la muñeca. Hágalos solo si el Dr. Kim se lo ha indicado.",
+        "top_e": "<strong>Haga estos ejercicios solo si el Dr. Kim se lo ha indicado.</strong> Esta es una pauta general, y el Dr. Kim puede cambiarla según su lesión o cirugía específica. Algunas lesiones y reparaciones requieren evitar ciertos movimientos durante un tiempo. Si tiene dolor, adormecimiento, o cualquier pregunta o inquietud, llame a la oficina al <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
+        "print": "Hoja para imprimir (PDF, en inglés)",
     },
 }
+PHOTOS = {
+    "tendon-glides": [
+        ("tendon-glide-1-straight.jpg", {"en": ("Straight", "Point your fingers straight up, held together."),
+                                         "es": ("Recto", "Estire los dedos hacia arriba, juntos.")}),
+        ("tendon-glide-2-hook.jpg", {"en": ("Hook", "Keep the big knuckles straight and curl the middle and end joints down, like a hook."),
+                                     "es": ("Gancho", "Mantenga rectos los nudillos grandes y doble las articulaciones media y de la punta, como un gancho.")}),
+        ("tendon-glide-3-shelf.jpg", {"en": ("Shelf", "Bend only at the big knuckles, keeping the fingers straight, like a tabletop."),
+                                      "es": ("Mesa", "Doble solo los nudillos grandes, con los dedos rectos, como una mesa.")}),
+        ("tendon-glide-4-straight-fist.jpg", {"en": ("Straight fist", "Bend the big knuckles and middle joints so the fingertips touch the base of the palm. Keep the end joints straight."),
+                                              "es": ("Puño recto", "Doble los nudillos grandes y las articulaciones medias para que las puntas toquen la base de la palma. Mantenga rectas las articulaciones de la punta.")}),
+        ("tendon-glide-5-full-fist.jpg", {"en": ("Full fist", "Curl all the joints into a full, comfortable fist."),
+                                          "es": ("Puño completo", "Doble todas las articulaciones y cierre la mano en un puño completo y cómodo.")}),
+    ],
+}
+
+
+def photos(name, lang):
+    cards = []
+    for i, (f, txt) in enumerate(PHOTOS[name]):
+        t, d = txt[lang]
+        cards.append(f'<figure class="ex-step"><img src="/images/exercises/{f}" alt="{html.escape(t)}" loading="lazy" width="360" height="440">'
+                     f'<figcaption><b>{i + 1}. {t}</b>{html.escape(d)}</figcaption></figure>')
+    return f'<div class="ex-steps">{"".join(cards)}</div>'
+
+
 GROUP_ORDER = ["Fractures", "Sports Injuries & Ligaments", "Nerve Compression", "Arthritis", "Tendons & Cysts"]
 
 
@@ -108,6 +141,12 @@ def render_body(body, lang="en"):
         m = re.fullmatch(r"\[\[fig:([a-z-]+)\]\]", line.strip())
         if m:
             out.append(figures.render(m.group(1), lang)); continue
+        m = re.fullmatch(r"\[\[photos:([a-z-]+)\]\]", line.strip())
+        if m:
+            out.append(photos(m.group(1), lang)); continue
+        m = re.fullmatch(r"\[\[pdf:([a-z0-9-]+\.pdf)\]\]", line.strip())
+        if m:
+            out.append(f'<p class="ex-print"><a class="textlink" href="/images/exercises/{m.group(1)}" target="_blank" rel="noopener">{T[lang]["print"]} &rarr;</a></p>'); continue
         if line.startswith("### "):
             out.append(f"<h3>{inline(line[4:])}</h3>")
         elif line.startswith("## "):
@@ -178,11 +217,11 @@ def load(lang, section):
 
 def build():
     header, footer, plaus = shell()
-    data = {lang: {sec: load(lang, sec) for sec in ("conditions", "recovery")} for lang in T}
+    data = {lang: {sec: load(lang, sec) for sec in ("conditions", "recovery", "exercises")} for lang in T}
     written = []
     for lang, L in T.items():
         other = L["other"]
-        for sec in ("conditions", "recovery"):
+        for sec in ("conditions", "recovery", "exercises"):
             items = data[lang][sec]
             # guide pages
             for slug, (meta, body) in items.items():
@@ -191,11 +230,14 @@ def build():
                 rel_links = []
                 for r in [x.strip() for x in meta.get("related", "").split(",") if x.strip()]:
                     kind, rslug = r.split(":")
-                    rsec = "conditions" if kind == "c" else "recovery"
+                    rsec = {"c": "conditions", "r": "recovery", "e": "exercises"}[kind]
                     if rslug in data[lang][rsec]:
                         rel_links.append(f'<li><a href="{url(rsec, rslug, lang)}">{inline(data[lang][rsec][rslug][0]["title"])}</a></li>')
-                hub_label = L["back_cond"] if sec == "conditions" else L["back_rec"]
-                eyebrow = L["cond_eyebrow"] if sec == "conditions" else (L["surgery"] if meta.get("group") == "surgery" else L["selfcare"])
+                hub_label = {"conditions": L["back_cond"], "recovery": L["back_rec"], "exercises": L["back_ex"]}[sec]
+                if sec == "exercises":
+                    eyebrow = L["ex_eyebrow"]
+                else:
+                    eyebrow = L["cond_eyebrow"] if sec == "conditions" else (L["surgery"] if meta.get("group") == "surgery" else L["selfcare"])
                 body_html = f"""  <section class="page-hero guide-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{eyebrow}</p>{lang_switch(lang, alt)}</div>
@@ -206,7 +248,7 @@ def build():
   <section class="block guide">
     <div class="wrap guide-wrap">
       <article class="guide-body">
-        <div class="guide-alert" role="note"><p>{L["top_c"] if sec == "conditions" else L["top_r"]}</p></div>
+        <div class="guide-alert" role="note"><p>{ {"conditions": L["top_c"], "recovery": L["top_r"], "exercises": L["top_e"]}[sec] }</p></div>
 {render_body(body, lang)}
         <p class="guide-note">{L["disclaimer"]}</p>
       </article>
@@ -234,6 +276,9 @@ def build():
                     cards = [card(s, m) for s, (m, _) in items.items() if m.get("group") == g]
                     if cards:
                         blocks.append(f'<h2 class="hub-group">{L["groups"][g]}</h2>\n<div class="res-grid">{"".join(cards)}</div>')
+            elif sec == "exercises":
+                title, intro = L["ex_hub"], L["ex_intro"]
+                blocks.append(f'<div class="res-grid">{"".join(card(s_, m) for s_, (m, _) in items.items())}</div>')
             else:
                 title, intro = L["rec_hub"], L["rec_intro"]
                 for g, label in (("surgery", L["surgery"]), ("selfcare", L["selfcare"])):

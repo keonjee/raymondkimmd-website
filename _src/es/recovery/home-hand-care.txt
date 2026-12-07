@@ -1,7 +1,7 @@
 title: Hinchazón, rigidez y ejercicios en casa
 summary: Hábitos sencillos de cada día que ayudan a que su mano se recupere más rápido.
 group: selfcare
-related: r:cast-splint-care, r:returning-to-work
+related: r:cast-splint-care, r:returning-to-work, e:tendon-gliding
 ---
 ## Por qué importa el movimiento
 Después de una lesión o cirugía, la mano se hincha y los tendones y las articulaciones pueden ponerse rígidos rápidamente. El movimiento suave y frecuente, junto con el control de la hinchazón, suelen ser lo más importante para una buena recuperación. Siga siempre las instrucciones específicas que le dieron, ya que algunas reparaciones deben protegerse de ciertos movimientos.
