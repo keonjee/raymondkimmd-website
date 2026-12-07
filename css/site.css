@@ -649,3 +649,9 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .about-photos img.wide{grid-column:1/-1;aspect-ratio:2.2/1;object-position:center 45%}
 .about-photos img.or{object-position:center 45%}
 .about-photos img.bv{object-position:center 50%}
+
+/* Professional societies logo grid (about) */
+.soc-logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.soc-logos li{display:flex;align-items:center;justify-content:center;height:104px;padding:18px 22px;border:1px solid var(--line,#e2dfd3);background:#fff}
+.soc-logos img{display:block;max-width:100%;max-height:56px;width:auto;height:auto;object-fit:contain}
+.soc-logos img[src*="aoa"],.soc-logos img[src*="gold-foundation"]{max-height:64px}
