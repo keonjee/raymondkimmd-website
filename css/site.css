@@ -642,3 +642,10 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .ex-step figcaption b { display: block; font-family: var(--serif); font-size: 19px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
 .ex-print { margin: 6px 0 10px; }
 @media (min-width: 900px) { .hub-cards { grid-template-columns: repeat(3, 1fr); } .hub-card { padding: 28px 26px; } }
+
+/* About section photos (home) */
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+.about-photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.about-photos img.wide{grid-column:1/-1;aspect-ratio:2.2/1;object-position:center 45%}
+.about-photos img.or{object-position:center 45%}
+.about-photos img.bv{object-position:center 50%}
