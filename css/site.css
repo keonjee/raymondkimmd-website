@@ -655,3 +655,35 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .soc-logos li{display:flex;align-items:center;justify-content:center;height:104px;padding:18px 22px;border:1px solid var(--line,#e2dfd3);background:#fff}
 .soc-logos img{display:block;max-width:100%;max-height:56px;width:auto;height:auto;object-fit:contain}
 .soc-logos img[src*="aoa"],.soc-logos img[src*="gold-foundation"]{max-height:64px}
+
+/* Mobile: keep training logo strip inside the screen */
+@media (max-width: 620px) {
+  .strip .logo-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .logo-item { padding: 8px 10px; min-width: 0; }
+  .logo-item img, .logo-item img[src*="penn-state-health-hershey"] { max-width: 100%; }
+  .logo-item strong { font-size: 16px; }
+}
+@media (max-width: 620px) {
+  .rev-top { gap: 10px; }
+  .rev-top .src-logo { min-width: 0; flex-shrink: 1; max-width: 45%; object-fit: contain; }
+  .rev.feature .src-logo { height: 20px; padding: 5px 8px; }
+}
+/* Mobile: compact header brand and rating cards */
+@media (max-width: 620px) {
+  .brand .name { font-size: 17px; white-space: nowrap; letter-spacing: 0; }
+  .brand { margin-right: 12px; min-width: 0; }
+  .brand .sub { font-size: 8.5px; letter-spacing: .16em; white-space: nowrap; margin-top: 4px; }
+  .rating-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 32px; }
+  .rating { min-width: 0; padding: 12px 10px; gap: 6px; }
+  .rating img { height: 18px; max-width: 100%; object-fit: contain; object-position: left; }
+  .rating .r-score { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .rating .r-score b { font-size: 22px; }
+  .rating .stars { font-size: 10px; letter-spacing: 1px; }
+  .rating small { font-size: 11px; line-height: 1.3; }
+}
+@media (max-width: 620px) {
+  .rev-grid .rev { margin: 0; }
+  .rev.feature { padding: 28px 24px; }
+  .rev.feature blockquote { font-size: 20px; }
+  .rev.feature .src-logo { height: 22px; }
+}
