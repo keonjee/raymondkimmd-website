@@ -83,6 +83,36 @@ PHOTOS = {
 }
 
 
+XRAYS = {
+    "distal-radius": {
+        "en": ("Before and after surgery", "Before", "Injury X-rays", "After", "Volar plate and screws",
+               "Front view", "Side view",
+               ["X-ray of a broken wrist, front view", "X-ray of a broken wrist, side view showing the bone tilted backward",
+                "Wrist X-ray after surgery with a plate and screws, front view", "Wrist X-ray after surgery with a plate and screws, side view"],
+               "One of Dr. Kim&rsquo;s patients. De-identified images shown with the patient&rsquo;s permission. Individual results vary."),
+        "es": ("Antes y después de la cirugía", "Antes", "Radiografías de la lesión", "Después", "Placa palmar y tornillos",
+               "Vista de frente", "Vista lateral",
+               ["Radiografía de una muñeca fracturada, vista de frente", "Radiografía de una muñeca fracturada, vista lateral con el hueso inclinado hacia atrás",
+                "Radiografía de la muñeca después de la cirugía con placa y tornillos, vista de frente", "Radiografía de la muñeca después de la cirugía con placa y tornillos, vista lateral"],
+               "Un paciente del Dr. Kim. Imágenes sin datos de identificación, mostradas con el permiso del paciente. Los resultados pueden variar."),
+        "files": ["case-dr-pre-pa.jpg", "case-dr-pre-lat.jpg", "case-dr-post-pa.jpg", "case-dr-post-lat.jpg"],
+    },
+}
+
+
+def xray(name, lang):
+    c = XRAYS[name]
+    title, b, bs, a, as_, front, side, alts, note = c[lang]
+    f = c["files"]
+    def fig(i, cap):
+        return (f'<figure><img src="/images/{f[i]}" alt="{alts[i]}" loading="lazy" width="400" height="500">'
+                f'<figcaption>{cap}</figcaption></figure>')
+    return (f'<div class="guide-xray"><p class="gx-title">{title}</p><div class="gx-grid">'
+            f'<div class="gx-col"><h4>{b} <span>{bs}</span></h4><div class="gx-pair">{fig(0, front)}{fig(1, side)}</div></div>'
+            f'<div class="gx-col"><h4>{a} <span>{as_}</span></h4><div class="gx-pair">{fig(2, front)}{fig(3, side)}</div></div>'
+            f'</div><p class="gx-note">{note}</p></div>')
+
+
 def photos(name, lang):
     cards = []
     for i, (f, txt) in enumerate(PHOTOS[name]):
@@ -143,6 +173,9 @@ def render_body(body, lang="en"):
         m = re.fullmatch(r"\[\[fig:([a-z-]+)\]\]", line.strip())
         if m:
             out.append(figures.render(m.group(1), lang)); continue
+        m = re.fullmatch(r"\[\[xray:([a-z-]+)\]\]", line.strip())
+        if m:
+            out.append(xray(m.group(1), lang)); continue
         m = re.fullmatch(r"\[\[photos:([a-z-]+)\]\]", line.strip())
         if m:
             out.append(photos(m.group(1), lang)); continue

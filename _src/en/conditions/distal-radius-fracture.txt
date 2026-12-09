@@ -17,5 +17,6 @@ Most breaks happen when you catch yourself on an outstretched hand. Weaker bones
 If the bone is in good position, or can be gently put back in place (a "closed reduction"), it can be treated with a splint and then a cast. Every fracture is different, but healing generally takes about 8 to 12 weeks. X-rays are repeated over the first few weeks to make sure the bone stays in position.
 ### Surgical treatment
 If the bone is out of place, unstable, or involves the joint surface, surgery may give a better result. The most common operation uses a small plate and screws on the palm side of the wrist. Because the plate holds the bone securely, wrist motion can usually start within a couple of weeks.
+[[xray:distal-radius]]
 ## What to expect at your visit
 Dr. Kim will examine your wrist, check the nerves and circulation in your hand, and review your X-rays. Sometimes a CT scan helps show the joint surface. Together you will decide on the treatment that fits your bone, your activities, and your goals.
