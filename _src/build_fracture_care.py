@@ -54,8 +54,8 @@ C = {
         "why_k": "Why Dr. Kim",
         "why_h": "Fracture care from a hand specialist",
         "why": [
-            ("Fellowship-trained", "Hand and upper extremity fellowship at NYU Langone, including fracture care at Bellevue Hospital, a Level I trauma center."),
-            ("Northwell Health", "Attending surgeon at Lenox Hill Hospital, with surgery at three Northwell hospitals in Manhattan."),
+            ("Fellowship-trained in hand and wrist", "Many surgeons treat hand and wrist fractures. A fellowship-trained hand and wrist surgeon focuses on them every day. Dr. Kim has treated fractures at multiple Level I trauma centers, including Bellevue Hospital, Jamaica Hospital, and Penn State Milton S. Hershey Medical Center."),
+            ("Three Northwell hospitals", "Surgical privileges at three Northwell hospitals in Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear & Throat Hospital, and Lenox Health Greenwich Village."),
             ("Two convenient offices", "Columbus Circle in Manhattan and Downtown Brooklyn, both at one number: (718) 208-1440."),
         ],
         "loc_k": "Locations",
@@ -124,8 +124,8 @@ C = {
         "why_k": "Por qué el Dr. Kim",
         "why_h": "Atención de fracturas por un especialista en mano",
         "why": [
-            ("Formación de subespecialidad", "Subespecialidad en cirugía de mano y extremidad superior en NYU Langone, incluida la atención de fracturas en el Hospital Bellevue, un centro de trauma de Nivel I."),
-            ("Northwell Health", "Cirujano de planta en Lenox Hill Hospital, con cirugías en tres hospitales de Northwell en Manhattan."),
+            ("Subespecialista en mano y muñeca", "Muchos cirujanos tratan fracturas de mano y muñeca. Un cirujano con subespecialidad en mano y muñeca se dedica a ellas todos los días. El Dr. Kim ha tratado fracturas en varios centros de trauma de Nivel I, entre ellos el Hospital Bellevue, el Jamaica Hospital y el Penn State Milton S. Hershey Medical Center."),
+            ("Tres hospitales de Northwell", "Privilegios quirúrgicos en tres hospitales de Northwell en Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear & Throat Hospital y Lenox Health Greenwich Village."),
             ("Dos oficinas convenientes", "Columbus Circle en Manhattan y el centro de Brooklyn, ambas con el mismo número: (718) 208-1440."),
         ],
         "loc_k": "Ubicaciones",
