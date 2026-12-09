@@ -1,7 +1,7 @@
 title: Hand and Finger Fractures
 summary: Breaks of the metacarpals and finger bones, including boxer's fractures.
 group: Fractures
-related: r:hand-fracture-fixation, r:cast-splint-care, c:finger-sprain
+related: c:metacarpal-fracture, c:boxers-fracture, r:hand-fracture-fixation, r:cast-splint-care, c:finger-sprain
 ---
 ## What are hand and finger fractures?
 The hand has five long bones in the palm (metacarpals) and fourteen small finger bones (phalanges). Breaks in these bones are among the most common injuries we see. A "boxer's fracture" is a break near the knuckle of the small finger.

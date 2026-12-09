@@ -43,6 +43,7 @@ T = {
         "ex_intro": "Simple exercises you can do at home to keep your hand and wrist moving. Only do them if Dr. Kim has instructed you to.",
         "top_e": "<strong>Only do these exercises if Dr. Kim has instructed you to.</strong> This is a general guideline, and Dr. Kim may change it for your specific injury or surgery. Some injuries and repairs need certain motions avoided for a period of time. If you have pain, numbness, or any questions or concerns, please call the office at <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
         "print": "Printable handout (PDF)",
+        "fx_h": "New fracture?", "fx_p": "See how to get a fracture seen quickly, what to bring, and when to go to the ER.", "fx_a": "Fracture care",
     },
     "es": {
         "lang": "es", "other": "en", "switch": "English", "switch_label": "Read in English",
@@ -63,6 +64,7 @@ T = {
         "ex_intro": "Ejercicios sencillos que puede hacer en casa para mantener la movilidad de la mano y la muñeca. Hágalos solo si el Dr. Kim se lo ha indicado.",
         "top_e": "<strong>Haga estos ejercicios solo si el Dr. Kim se lo ha indicado.</strong> Esta es una pauta general, y el Dr. Kim puede cambiarla según su lesión o cirugía específica. Algunas lesiones y reparaciones requieren evitar ciertos movimientos durante un tiempo. Si tiene dolor, adormecimiento, o cualquier pregunta o inquietud, llame a la oficina al <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>.",
         "print": "Hoja para imprimir (PDF, en inglés)",
+        "fx_h": "¿Fractura nueva?", "fx_p": "Cómo conseguir una cita rápida para una fractura, qué traer y cuándo ir a emergencias.", "fx_a": "Atención de fracturas",
     },
 }
 PHOTOS = {
@@ -238,6 +240,10 @@ def build():
                     eyebrow = L["ex_eyebrow"]
                 else:
                     eyebrow = L["cond_eyebrow"] if sec == "conditions" else (L["surgery"] if meta.get("group") == "surgery" else L["selfcare"])
+                fx_box = ""
+                if meta.get("group") == "Fractures" or slug in ("distal-radius-orif", "hand-fracture-fixation", "scaphoid-fixation", "cast-splint-care"):
+                    fx_path = "/fracture-care/" + ("index-es.html" if lang == "es" else "")
+                    fx_box = f'<div class="side-box fx-side"><h4>{L["fx_h"]}</h4><p>{L["fx_p"]}</p><a class="textlink" href="{fx_path}">{L["fx_a"]} &rarr;</a></div>\n        '
                 body_html = f"""  <section class="page-hero guide-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{eyebrow}</p>{lang_switch(lang, alt)}</div>
@@ -254,7 +260,7 @@ def build():
       </article>
       <aside class="guide-side">
         {"<div class='side-box'><h4>" + L["related"] + "</h4><ul>" + "".join(rel_links) + "</ul></div>" if rel_links else ""}
-        <div class="side-box"><h4>{L["questions"]}</h4><p>{L["q_text"]}</p></div>
+        {fx_box}<div class="side-box"><h4>{L["questions"]}</h4><p>{L["q_text"]}</p></div>
         <a class="textlink" href="{url(sec, "", lang)}">&larr; {hub_label}</a>
       </aside>
     </div>
@@ -304,6 +310,8 @@ def build():
             os.makedirs(os.path.dirname(out), exist_ok=True)
             open(out, "w", encoding="utf-8").write(page(lang, html.unescape(title), intro, canon, alt, body_html, header, footer, plaus))
             written.append(canon)
+    import build_fracture_care
+    written += build_fracture_care.build(header, footer, plaus)
     # sitemap
     today = datetime.date.today().isoformat()
     core = ["/", "/about.html", "/conditions.html", "/patients.html", "/contact.html"]

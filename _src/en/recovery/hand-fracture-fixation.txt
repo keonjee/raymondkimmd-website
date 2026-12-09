@@ -1,7 +1,7 @@
 title: After Hand or Finger Fracture Surgery
 summary: Splint care, early motion, and therapy after pins, screws, or a plate in the hand.
 group: surgery
-related: c:hand-finger-fractures, r:cast-splint-care, r:home-hand-care
+related: c:metacarpal-fracture, c:boxers-fracture, c:hand-finger-fractures, r:cast-splint-care, r:home-hand-care
 ---
 ## What was done
 Your broken metacarpal or finger bone was lined up and held with pins, screws, or a small plate.

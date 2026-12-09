@@ -1,7 +1,7 @@
 title: Fracturas de la mano y de los dedos
 summary: Fracturas de los metacarpianos y de los huesos de los dedos, incluida la "fractura del boxeador".
 group: Fractures
-related: r:hand-fracture-fixation, r:cast-splint-care, c:finger-sprain
+related: c:metacarpal-fracture, c:boxers-fracture, r:hand-fracture-fixation, r:cast-splint-care, c:finger-sprain
 ---
 ## ¿Qué son las fracturas de la mano y de los dedos?
 La mano tiene cinco huesos largos en la palma (metacarpianos) y catorce huesos pequeños en los dedos (falanges). Las fracturas de estos huesos están entre las lesiones más comunes que vemos. La "fractura del boxeador" es una fractura cerca del nudillo del dedo meñique.
