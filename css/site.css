@@ -734,3 +734,7 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .gx-pair figcaption { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #99a292; padding: 7px 9px; }
 .guide-xray .gx-note { font-size: 12.5px; color: #aab3a3; margin: 14px 0 0; }
 @media (max-width: 620px) { .gx-grid { grid-template-columns: 1fr; } }
+/* Honors: 4 cards in a 2x2 grid; AAOS logo kept understated */
+#honors .res-grid { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 620px) { #honors .res-grid { grid-template-columns: 1fr; } }
+.res-logos img.quiet { height: 38px; opacity: .85; }
