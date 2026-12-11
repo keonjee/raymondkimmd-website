@@ -21,7 +21,7 @@ C = {
         "steps": [
             ("Call the office", "Call (718) 208-1440 and tell the scheduler you have a <strong>new fracture</strong> so we can see you as soon as possible. Many fractures are easiest to treat in the first one to two weeks, so it is best not to wait."),
             ("Bring your records", "Bring your X-ray disc or report, your ER or urgent care discharge papers, a list of your medications, and your insurance card. Keep the splint you were given on until you are seen."),
-            ("Leave with a plan", "Dr. Kim will examine your hand, review or repeat X-rays, and explain whether a cast or surgery is best for your fracture, your hand, and your work."),
+            ("Leave with a plan", "Dr. Kim will examine your hand, review your X-rays or take new ones in the office (both of his offices have X-ray on site), and explain whether a cast or surgery is best for your fracture, your hand, and your work."),
         ],
         "er_h": "Go to the emergency room instead if",
         "er": [
@@ -91,7 +91,7 @@ C = {
         "steps": [
             ("Llame a la oficina", "Llame al (718) 208-1440 y dígale a la persona que programa las citas que tiene una <strong>fractura nueva</strong> para que podamos verlo lo antes posible. Muchas fracturas son más fáciles de tratar en las primeras una o dos semanas, así que es mejor no esperar."),
             ("Traiga sus documentos", "Traiga el disco o el informe de sus radiografías, los papeles de alta de emergencias o de atención urgente, una lista de sus medicamentos y su tarjeta del seguro. No se quite la férula que le pusieron hasta que lo vean."),
-            ("Salga con un plan", "El Dr. Kim examinará su mano, revisará o repetirá las radiografías y le explicará si un yeso o la cirugía es lo mejor para su fractura, su mano y su trabajo."),
+            ("Salga con un plan", "El Dr. Kim examinará su mano, revisará sus radiografías o tomará nuevas en la oficina (sus dos oficinas tienen rayos X) y le explicará si un yeso o la cirugía es lo mejor para su fractura, su mano y su trabajo."),
         ],
         "er_h": "Vaya a la sala de emergencias si",
         "er": [

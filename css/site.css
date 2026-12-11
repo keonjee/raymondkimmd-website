@@ -964,3 +964,10 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 /* Fully centered First Visit banner (all sizes) */
 .fv-cta, .notice .fv-cta { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 12px; padding: 22px 22px 24px; }
 .fv-cta-t { max-width: 620px; }
+
+/* In-office X-ray callout (imaging page) */
+.im-office { display: grid; grid-template-columns: 56px minmax(0,1fr); gap: 16px; align-items: center; margin: 0 0 30px; padding: 18px 22px; background: #eef3ef; border: 1px solid #cfdcd3; border-left: 6px solid var(--navy); border-radius: 10px; }
+.im-office .im-mod-i { width: 48px; height: 48px; color: var(--navy); }
+.im-office h3 { margin: 0 0 4px; font-size: 22px; }
+.im-office p { margin: 0; font-size: 15.5px; }
+@media (max-width: 560px) { .im-office { grid-template-columns: 1fr; } }

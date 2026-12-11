@@ -78,6 +78,7 @@ C = {
         "eyebrow": "Patient Resources",
         "h1": "X-Ray, MRI &amp;<br>Imaging Locations",
         "lede": "If Dr. Kim orders an X-ray, MRI, CT scan, or ultrasound, he recommends Lenox Hill Radiology or Northwell Health Imaging. Here are the centers closest to his Manhattan and Brooklyn offices.",
+        "office_h": "X-rays in Dr. Kim's offices", "office_x": "Both of Dr. Kim's offices, at Columbus Circle and in Downtown Brooklyn, have X-ray on site, so X-rays can be taken or repeated right at your visit. The centers below are for MRI, CT, ultrasound, and any imaging Dr. Kim orders outside your visit.",
         "how_k": "Getting your scan",
         "how_h": "How to get your imaging done",
         "steps": [
@@ -121,6 +122,7 @@ C = {
         "eyebrow": "Recursos para pacientes",
         "h1": "Radiografías, resonancias<br>e imágenes",
         "lede": "Si el Dr. Kim le ordena una radiografía, una resonancia magnética, una tomografía o una ecografía, le recomienda Lenox Hill Radiology o Northwell Health Imaging. Estos son los centros más cercanos a sus oficinas de Manhattan y Brooklyn.",
+        "office_h": "Radiografías en las oficinas del Dr. Kim", "office_x": "Las dos oficinas del Dr. Kim, en Columbus Circle y en Downtown Brooklyn, tienen rayos X, así que las radiografías se pueden tomar o repetir en su misma visita. Los centros de abajo son para resonancia, tomografía, ecografía y cualquier estudio que el Dr. Kim ordene fuera de su visita.",
         "how_k": "Su estudio",
         "how_h": "Cómo hacerse sus estudios de imagen",
         "steps": [
@@ -200,6 +202,7 @@ def build(header, footer, plaus):
   </section>
   <section class="block" id="how">
     <div class="wrap">
+      <div class="im-office"><span class="im-mod-i">{MOD_ICON["xr"]}</span><div><h3>{html.escape(c["office_h"])}</h3><p>{html.escape(c["office_x"])}</p></div></div>
       <p class="kicker"><b>01</b> / {c["how_k"]}</p>
       <h2>{html.escape(c["how_h"])}</h2>
       <div class="fx-steps im-steps">{steps}</div>
