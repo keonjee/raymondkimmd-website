@@ -761,3 +761,84 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .im-links li { padding: 8px 0; border-bottom: 1px solid var(--line); }
 @media (max-width: 860px) { .im-steps { grid-template-columns: 1fr 1fr; } .im-grid, .im-more { grid-template-columns: 1fr; } }
 @media (max-width: 620px) { .im-steps { grid-template-columns: 1fr; } }
+
+/* Before Your Surgery page */
+.im-grid.three { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.bs-p { margin: 4px 0 12px; font-size: 15px; color: var(--muted); line-height: 1.55; }
+.bs-timing { margin-top: 26px; background: #fff; border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 18px 22px; }
+.bs-timing h3 { margin: 0 0 8px; font-size: 20px; }
+.bs-timing ul { margin: 0; padding-left: 20px; }
+.bs-timing li { margin: 4px 0; }
+.bs-th { font-size: 22px; margin: 26px 0 10px; }
+.bs-table { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.bs-table table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.bs-table th { text-align: left; font-family: var(--sans); font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--gold-dark); background: #faf8f3; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.bs-table td { padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.bs-table tr:last-child td { border-bottom: 0; }
+.bs-day { margin-bottom: 26px; }
+.bs-where h3 { font-size: 22px; margin: 0 0 10px; }
+.bs-where ul { list-style: none; padding: 0; margin: 0; }
+.bs-where li { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1.5fr) auto; gap: 6px 18px; padding: 12px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.bs-where li span { color: var(--muted); }
+.bs-forms { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin-bottom: 22px; }
+.bs-form { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; text-decoration: none; color: var(--ink); }
+.bs-form:hover { border-color: var(--accent); }
+.bs-form b { display: block; }
+.bs-form small { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+.bs-form .arr { margin-left: auto; color: var(--gold-dark); }
+.bs-pdf { flex: none; font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .08em; color: #fff; background: #a5332a; border-radius: 4px; padding: 4px 7px; }
+.bs-after { margin: 8px 0 18px; }
+@media (max-width: 860px) { .im-grid.three, .bs-forms { grid-template-columns: 1fr; } .bs-where li { grid-template-columns: 1fr; } }
+@media (max-width: 620px) {
+  .bs-table { overflow: visible; }
+  .bs-table thead { display: none; }
+  .bs-table tr { display: block; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  .bs-table tr:last-child { border-bottom: 0; }
+  .bs-table td { display: block; padding: 1px 0; border: 0; }
+  .bs-table td:first-child { font-weight: 600; }
+  .bs-table td:nth-child(2) { color: var(--muted); font-size: 14px; }
+  .bs-table td:last-child { color: var(--gold-dark); }
+}
+.bs-rec { border: 2px solid var(--accent); border-top-width: 3px; }
+.bs-badge { align-self: flex-start; font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 4px 10px; margin-bottom: 10px; }
+.im-card .loc-map { margin: -22px -22px 16px; border-radius: 8px 8px 0 0; border: 0; border-bottom: 1px solid var(--line); }
+.bs-subway { font-size: 14px; line-height: 1.55; color: var(--muted); margin: 0 0 12px; }
+.bs-subway b { color: var(--gold-dark); font-weight: 600; letter-spacing: .04em; }
+
+/* Grouped dropdown (Patient Resources) */
+.dd-head { display: block; padding: 12px 22px 4px; font-family: var(--sans); font-size: 10.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+.dd-head:not(:first-child) { margin-top: 6px; border-top: 1px solid rgba(255,255,255,.1); padding-top: 14px; }
+.nav .dd-grouped a { padding: 7px 22px 7px 30px; }
+@media (max-width: 860px) {
+  .dd-head { padding: 10px 16px 2px; font-size: 10px; }
+  .dd-head:not(:first-child) { border-top: 0; padding-top: 10px; margin-top: 0; }
+  .nav .dd-grouped a { padding: 5px 16px 5px 24px; }
+}
+
+/* Before Your Surgery: checklist + clearance layout */
+.bs-check { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 12px; }
+.bs-check li { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 14px; align-items: start; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+.bs-check h3 { margin: 2px 0 6px; font-size: 22px; }
+.bs-n { color: var(--gold-dark); }
+.bs-check p { margin: 0 0 8px; color: var(--muted); }
+.bs-when { display: inline-block; font-family: var(--sans); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-dark); }
+.bs-box { position: relative; display: block; width: 36px; height: 36px; cursor: pointer; margin-top: 4px; }
+.bs-box input { position: absolute; opacity: 0; width: 36px; height: 36px; margin: 0; cursor: pointer; }
+.bs-box span { display: block; width: 36px; height: 36px; border: 2px solid var(--accent); border-radius: 8px; background: #fff; }
+.bs-box input:checked + span { background: var(--navy); border-color: var(--navy); }
+.bs-box input:checked + span::after { content: ""; position: absolute; left: 13px; top: 6px; width: 9px; height: 18px; border: solid #fff; border-width: 0 3px 3px 0; transform: rotate(45deg); }
+.bs-box input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+.bs-check li:has(input:checked) { opacity: .7; }
+.bs-clinic { background: #fff; border: 2px solid var(--accent); border-radius: 10px; padding: 24px 24px 22px; display: flex; flex-direction: column; }
+.bs-clinic-text { display: flex; flex-direction: column; }
+.bs-clinic h3 { margin: 6px 0 6px; font-size: 26px; }
+.bs-clinic address { font-style: normal; font-size: 16px; color: var(--ink); margin: 2px 0 10px; }
+.bs-map.loc-map { margin: 20px 0 0; border-radius: 8px; border: 1px solid var(--line); aspect-ratio: 16 / 7; }
+.bs-own { margin-top: 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 20px 24px; }
+.bs-own h3 { margin: 0 0 6px; font-size: 22px; }
+.bs-own h4 { margin: 4px 0 6px; font-family: var(--sans); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-dark); }
+.bs-own ul { margin: 0; padding-left: 20px; font-size: 15px; }
+.bs-own li { margin: 3px 0; }
+.bs-own-grid { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 20px; align-items: end; margin-top: 8px; }
+@media (max-width: 860px) { .bs-own-grid { grid-template-columns: 1fr; } .bs-map.loc-map { aspect-ratio: 4 / 3; } }
+@media (max-width: 620px) { .bs-check li { grid-template-columns: 36px minmax(0,1fr); gap: 12px; padding: 16px; } .bs-check h3 { font-size: 20px; } }

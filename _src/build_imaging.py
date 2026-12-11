@@ -28,7 +28,7 @@ MANHATTAN = [
      "(212) 772-3111", "full", "same_bldg", "5 Columbus Circle New York NY 10019"),
     ("lhr", "East 77th Street", ["61 East 77th Street", "(between Madison and Park)", "New York, NY 10075"],
      "(212) 772-3111", "full", "near_lhh", "61 E 77th St New York NY 10075"),
-    ("nw", "Northwell Health Imaging at Lenox Health Greenwich Village", ["200 West 13th Street, 5th Floor", "New York, NY 10011"],
+    ("nw", "Northwell Health Imaging at Greenwich Village Hospital", ["200 West 13th Street, 5th Floor", "New York, NY 10011"],
      "(646) 665-6700", "full", None, "200 W 13th St New York NY 10011"),
     ("nw", "Hudson Yards Imaging", ["525 West 36th Street, 7th Floor", "New York, NY 10018"],
      "(516) 472-5602", "mri", None, "525 W 36th St New York NY 10018"),
