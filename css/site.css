@@ -1049,3 +1049,14 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 @media (max-width: 760px) {
   .bs-flow li { grid-template-columns: 1fr; gap: 8px; }
 }
+
+/* MEETH phone list */
+.bs-phones { border-top: 1px solid var(--line); padding-top: 16px; margin: 4px 0 14px; }
+.bs-phones h4 { margin: 0 0 10px; font-size: 16px; }
+.bs-phones ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0 24px; }
+.bs-phones li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 14.5px; }
+.bs-phones li span { color: var(--muted); }
+.bs-phones li a { color: var(--navy); font-weight: 600; white-space: nowrap; text-decoration: none; }
+.bs-phones li:first-child span { color: var(--navy); font-weight: 600; }
+@media (max-width: 960px) { .bs-phones ul { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 760px) { .bs-phones ul { grid-template-columns: 1fr; } }

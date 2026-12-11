@@ -8,6 +8,7 @@ Sources (Northwell / Lenox Hill handouts Dr. Kim supplied, 2026-12-10):
   forms/pdf/preop-glp1-medications.pdf, preop-sglt2-medications.pdf   Northwell Anesthesia, last updated 11/12/2024
   MEETH Ambulatory Surgery "Escort Information" flyer (photo)
   MEETH "Frequently Asked Questions" PDF (meeth.northwell.edu/sites/northwell.edu/files/2023-03/frequently-asked-questions-MEETH.pdf)
+  MEETH "Preparing for Surgery" booklet (PDF Dr. Kim supplied 2026-12-11): day-before call, 6 PM rule, phone numbers, help at home
   meeth.northwell.edu/ambulatory-surgery (read 2026-12-11): arrival, pre-op, OR, recovery, after discharge
   NHPP Preoperative Medicine flyer (photo)
   Subway: MTA Subway Stations, data.ny.gov 39hk-dx4f, nearest to NYC GeoSearch point for 261 E 78th St (2026-12-10)
@@ -89,7 +90,7 @@ C = {
         "bt_h": "Blood thinners and supplements",
         "bt": "Tell Dr. Kim and the anesthesia team about every medicine you take, including aspirin, blood thinners (such as warfarin, Eliquis, Xarelto, or Plavix), vitamins, and herbal supplements. Do not stop a blood thinner unless you are told to.",
         "k4": "Getting home", "h4": "Arrange a ride home",
-        "ride": "Plan for a family member or friend to pick you up. If no one is available, these services provide a trained escort to take you home. Call ahead; prices are from the hospital's flyer and may change.",
+        "ride": "Plan for a family member or friend to pick you up, and if possible to stay with you for the first 24 hours. If no one is available, these services provide a trained escort to take you home. Call ahead; prices are from the hospital's flyer and may change.",
         "esc_note": "Listed for convenience. Northwell Health does not endorse these companies.",
         "call": "Call", "site": "Website",
         "k5": "Day of surgery", "h5": "What to expect on the day",
@@ -104,7 +105,7 @@ C = {
         "meeth_p": "Yes, the name says eye, ear, and throat, but no one will be checking your ears. MEETH does a lot of orthopedic surgery and is very well equipped for it. Here is how the day goes at its outpatient surgery center, step by step.",
         "meeth_addr": "210 East 64th Street, New York, NY 10065",
         "meeth": [
-            ("The business day before", "A nurse calls you to go over your health and tell you what time to arrive, where to go, and when to stop eating and drinking. Fill any prescriptions Dr. Kim gave you before surgery, so you do not need to stop at a pharmacy on the way home."),
+            ("The business day before", "A nurse calls you to go over your health and tell you what time to arrive, where to go, and when to stop eating and drinking. For a Monday surgery, the call comes the Friday before. No call by 6 PM? Call Ambulatory Surgery at (212) 605-3759. Fill any prescriptions Dr. Kim gave you before surgery, so you do not need to stop at a pharmacy on the way home."),
             ("Arrival and check-in", "Enter through the main entrance at 210 East 64th Street. A registrar checks your ID, insurance, and payment. Your support person gets text updates when you go into the operating room, reach recovery, and are ready for visitors."),
             ("Getting ready", "You change into a gown. A nurse checks your vital signs and reviews your medicines, so bring your medicine list. You meet your anesthesiologist, Dr. Kim marks the surgery site, and you sign the consent form."),
             ("Surgery", "The operating room is kept cool, and warm blankets are provided. Your team watches you the whole time."),
@@ -112,6 +113,11 @@ C = {
             ("At home", "An automated call checks on you about 24 hours later. Make sure your follow-up visit with Dr. Kim is scheduled."),
         ],
         "meeth_faq": "MEETH frequently asked questions (PDF)",
+        "ph_h": "MEETH phone numbers",
+        "ph": [("To cancel or reschedule surgery: Dr. Kim's office", "(718) 208-1440"), ("Ambulatory Surgery (arrival time)", "(212) 605-3759"),
+               ("Pre-Admission Services", "(212) 605-3776"), ("Admitting", "(212) 605-3730"), ("Recovery Room", "(212) 702-7532"),
+               ("Anesthesia", "(212) 434-2878"), ("Anesthesia billing", "(914) 666-8866"), ("Medical records", "(212) 605-3712"),
+               ("Patient Experience", "(212) 702-7490")],
         "bill_h": "Your bills after surgery",
         "bill_p": "You or your insurance will usually get three separate bills: one for the hospital, one for your surgeon's services, and one for anesthesia. For questions about a bill, call the number printed on that bill.",
         "bill_cs": "Northwell billing customer service: <a href=\"tel:+18882144065\">(888) 214-4065</a>, Monday to Thursday 9 AM to 8 PM, Friday 9 AM to 5 PM. Ask about payment plans or financial assistance if you cannot pay in full.",
@@ -170,7 +176,7 @@ C = {
         "bt_h": "Anticoagulantes y suplementos",
         "bt": "Informe al Dr. Kim y al equipo de anestesia sobre todos los medicamentos que toma, incluidos la aspirina, los anticoagulantes (como warfarina, Eliquis, Xarelto o Plavix), las vitaminas y los suplementos de hierbas. No deje un anticoagulante a menos que se lo indiquen.",
         "k4": "Regreso a casa", "h4": "Organice cómo regresar a casa",
-        "ride": "Planee que un familiar o un amigo lo recoja. Si nadie puede, estos servicios ofrecen un acompañante capacitado para llevarlo a casa. Llame con anticipación; los precios son del folleto del hospital y pueden cambiar.",
+        "ride": "Planee que un familiar o un amigo lo recoja y, si es posible, que se quede con usted las primeras 24 horas. Si nadie puede, estos servicios ofrecen un acompañante capacitado para llevarlo a casa. Llame con anticipación; los precios son del folleto del hospital y pueden cambiar.",
         "esc_note": "Se incluyen para su conveniencia. Northwell Health no respalda a estas compañías.",
         "call": "Llamar", "site": "Sitio web",
         "k5": "Día de la cirugía", "h5": "Qué esperar ese día",
@@ -185,7 +191,7 @@ C = {
         "meeth_p": "Sí, el nombre dice ojos, oídos y garganta, pero nadie le va a revisar los oídos. En MEETH se hacen muchas cirugías ortopédicas y está muy bien equipado para ellas. Así es el día en su centro de cirugía ambulatoria, paso a paso.",
         "meeth_addr": "210 East 64th Street, New York, NY 10065",
         "meeth": [
-            ("El día hábil anterior", "Una enfermera lo llama para repasar su salud y decirle a qué hora llegar, adónde ir y cuándo dejar de comer y beber. Surta antes de la cirugía las recetas que le dio el Dr. Kim, para no tener que pasar por la farmacia al volver a casa."),
+            ("El día hábil anterior", "Una enfermera lo llama para repasar su salud y decirle a qué hora llegar, adónde ir y cuándo dejar de comer y beber. Si su cirugía es un lunes, la llamada será el viernes anterior. ¿No lo han llamado a las 6 p. m.? Llame a Cirugía Ambulatoria al (212) 605-3759. Surta antes de la cirugía las recetas que le dio el Dr. Kim, para no tener que pasar por la farmacia al volver a casa."),
             ("Llegada y registro", "Entre por la entrada principal en 210 East 64th Street. Un registrador revisa su identificación, su seguro y el pago. Su acompañante recibe mensajes de texto cuando usted entra al quirófano, llega a recuperación y puede recibir visitas."),
             ("Preparación", "Se cambia a una bata. Una enfermera toma sus signos vitales y revisa sus medicamentos, así que traiga su lista de medicamentos. Conoce a su anestesiólogo, el Dr. Kim marca el sitio de la cirugía y usted firma el consentimiento."),
             ("Cirugía", "El quirófano se mantiene fresco y le dan mantas calientes. Su equipo lo vigila todo el tiempo."),
@@ -193,6 +199,11 @@ C = {
             ("En casa", "Una llamada automática le pregunta cómo está unas 24 horas después. Asegúrese de tener programada su cita de seguimiento con el Dr. Kim."),
         ],
         "meeth_faq": "Preguntas frecuentes de MEETH (PDF, en inglés)",
+        "ph_h": "Teléfonos de MEETH",
+        "ph": [("Para cancelar o cambiar la cirugía: oficina del Dr. Kim", "(718) 208-1440"), ("Cirugía Ambulatoria (hora de llegada)", "(212) 605-3759"),
+               ("Servicios de Preadmisión", "(212) 605-3776"), ("Admisiones", "(212) 605-3730"), ("Sala de recuperación", "(212) 702-7532"),
+               ("Anestesia", "(212) 434-2878"), ("Facturación de anestesia", "(914) 666-8866"), ("Expedientes médicos", "(212) 605-3712"),
+               ("Experiencia del Paciente", "(212) 702-7490")],
         "bill_h": "Sus facturas después de la cirugía",
         "bill_p": "Usted o su seguro normalmente recibirán tres facturas separadas: una por el hospital, una por los servicios de su cirujano y una por la anestesia. Si tiene preguntas sobre una factura, llame al número impreso en esa factura.",
         "bill_cs": "Servicio al cliente de facturación de Northwell: <a href=\"tel:+18882144065\">(888) 214-4065</a>, de lunes a jueves de 9 a. m. a 8 p. m. y viernes de 9 a. m. a 5 p. m. Pregunte por planes de pago o ayuda financiera si no puede pagar el total.",
@@ -281,6 +292,7 @@ def build(header, footer, plaus):
                       for i, (h, p) in enumerate(c["day"]))
         meeth = "".join(f'<li><span class="bs-ic">{FLOW_ICON[i]}</span><div><span class="bs-fstep">{c["step"]} {i + 1}</span><h4>{html.escape(h)}</h4><p>{html.escape(p)}</p></div></li>'
                         for i, (h, p) in enumerate(c["meeth"]))
+        phones = "".join(f'<li><span>{html.escape(n)}</span><a href="{tel(p)}">{p}</a></li>' for n, p in c["ph"])
         forms = "".join(
             f'<a class="bs-form" href="{PDF}{f}" target="_blank" rel="noopener"><span class="bs-pdf">{c["pdf"]}</span>'
             f'<span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span><span class="arr">&#8599;</span></a>'
@@ -348,6 +360,7 @@ def build(header, footer, plaus):
       <div class="bs-hosp"><div class="bs-hosp-top"><span class="bs-hic">{HOSP_ICON}</span><div><span class="bs-badge">{c["meeth_tag"]}</span><h3>{c["meeth_h"]}</h3></div></div><p class="bs-p">{c["meeth_p"]}</p>
         <address>{c["meeth_addr"]}</address>
         <ol class="bs-flow">{meeth}</ol>
+        <div class="bs-phones"><h4>{c["ph_h"]}</h4><ul>{phones}</ul></div>
         <div class="im-act"><a class="im-dir" href="{maps("210 E 64th St New York NY 10065")}" target="_blank" rel="noopener">{c["dir"]} &#8599;</a><a class="im-dir" href="https://meeth.northwell.edu/sites/northwell.edu/files/2023-03/frequently-asked-questions-MEETH.pdf" target="_blank" rel="noopener">{c["meeth_faq"]} &#8599;</a></div></div>
       <div class="bs-bill"><h3>{c["bill_h"]}</h3><p>{html.escape(c["bill_p"])}</p><p>{c["bill_cs"]}</p></div>
       <div class="bs-where"><h3>{c["where_h"]}</h3><p>{c["where_p"]} <a class="textlink" href="/contact.html#hospitals">{c["where_a"]} &rarr;</a></p></div>
