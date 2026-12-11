@@ -9,6 +9,9 @@ Sources (checked 2026-12-10):
   https://www.radnet.com/lenox-hill-radiology/locations
   https://www.northwell.edu/imaging/plan-your-visit
   https://www.northwell.edu/imaging/locations?type=imaging (no Northwell imaging center in Brooklyn)
+Services per center re-checked 2026-12-10 on each RadNet location panel and on
+  northwell.edu/imaging/locations/hudson-yards (MRI only) and /lenox-health-greenwich-village.
+Modality and step icons are original SVG drawings made for this site.
 """
 import html, json, os
 
@@ -16,6 +19,31 @@ LHR_URL = "https://www.radnet.com/lenox-hill-radiology/locations"
 LHR_BOOK = "https://www.radnet.com/lenox-hill-radiology/for-patients/request-appointment"
 NW_URL = "https://www.northwell.edu/imaging/plan-your-visit"
 NW_LOC = "https://www.northwell.edu/imaging/locations"
+
+
+def _svg(inner, vb="0 0 40 40"):
+    return (f'<svg viewBox="{vb}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" '
+            f'stroke-linejoin="round" aria-hidden="true">{inner}</svg>')
+
+
+MOD_ICON = {
+    "xr": _svg('<rect x="6" y="5" width="28" height="30" rx="3"/><path d="M15 11c-2 0-2 3 0 3v12c-2 0-2 3 0 3"/><path d="M25 11c2 0 2 3 0 3v12c2 0 2 3 0 3"/><path d="M15 14h10M15 26h10"/>'),
+    "mri": _svg('<path d="M7 26a13 13 0 1 1 26 0"/><circle cx="20" cy="22" r="6"/><path d="M3 30h34"/><path d="M12 30v4M28 30v4"/>'),
+    "ct": _svg('<circle cx="20" cy="18" r="12"/><circle cx="20" cy="18" r="5"/><path d="M4 32h32"/><path d="M14 30v-2M26 30v-2"/>'),
+    "us": _svg('<path d="M15 6h10l2 12H13z"/><path d="M18 18v6h4v-6"/><path d="M12 28q8 6 16 0"/><path d="M9 33q11 7 22 0"/>'),
+}
+MOD_ORDER = ["xr", "mri", "ct", "us"]
+SVC_SET = {"full": {"xr", "mri", "ct", "us"}, "mri": {"mri"}, "xray_us": {"xr", "us"}}
+STEP_ICON = [
+    _svg('<path d="M11 5h14l6 6v24H11z"/><path d="M25 5v6h6"/><path d="M15 19h12M15 24h12M15 29h7"/>'),
+    _svg('<path d="M12 6l5 1 2 7-3 2c1.5 3.5 4 6 7.5 7.5l2-3 7 2 1 5c0 2-2 4-4 4C17 31 9 23 8 10c0-2 2-4 4-4z"/>'),
+    _svg('<rect x="5" y="10" width="30" height="20" rx="3"/><circle cx="14" cy="19" r="3"/><path d="M9 26c1-3 9-3 10 0"/><path d="M23 17h8M23 22h6"/>'),
+    _svg('<rect x="6" y="8" width="28" height="26" rx="3"/><path d="M6 15h28M13 5v6M27 5v6"/><path d="M14 24l4 4 8-8"/>'),
+]
+
+
+def embed(q):
+    return "https://www.google.com/maps?q=" + q.replace(" ", "+") + "&amp;z=15&amp;output=embed"
 
 
 def maps(q):
@@ -64,7 +92,8 @@ C = {
         "bk_h": "Near Downtown Brooklyn",
         "bk_intro": "Northwell Health Imaging does not currently have a center in Brooklyn, so Dr. Kim recommends these Lenox Hill Radiology locations.",
         "net": {"lhr": "Lenox Hill Radiology", "nw": "Northwell Health Imaging"},
-        "svc": {"full": "MRI, CT, ultrasound, and X-ray", "mri": "MRI and other imaging", "xray_us": "X-ray and ultrasound (no MRI)"},
+        "mods": {"xr": "X-ray", "mri": "MRI", "ct": "CT", "us": "Ultrasound"}, "yes": "available", "no": "not available", "map": "Map",
+        "legend": "Available", "legend_no": "Not offered at this location",
         "walkin": "Walk-in X-ray",
         "notes": {"same_bldg": "Same building as Dr. Kim's Columbus Circle office", "near_lhh": "Near Lenox Hill Hospital",
                   "near_bk": "A short walk from Dr. Kim's Brooklyn office"},
@@ -106,7 +135,8 @@ C = {
         "bk_h": "Cerca del centro de Brooklyn",
         "bk_intro": "Northwell Health Imaging no tiene por ahora un centro en Brooklyn, por eso el Dr. Kim recomienda estos centros de Lenox Hill Radiology.",
         "net": {"lhr": "Lenox Hill Radiology", "nw": "Northwell Health Imaging"},
-        "svc": {"full": "Resonancia, tomografía, ecografía y radiografía", "mri": "Resonancia y otros estudios", "xray_us": "Radiografía y ecografía (sin resonancia)"},
+        "mods": {"xr": "Radiografía", "mri": "Resonancia", "ct": "Tomografía", "us": "Ecografía"}, "yes": "disponible", "no": "no disponible", "map": "Mapa",
+        "legend": "Disponible", "legend_no": "No se ofrece en este centro",
         "walkin": "Radiografías sin cita",
         "notes": {"same_bldg": "En el mismo edificio que la oficina del Dr. Kim en Columbus Circle", "near_lhh": "Cerca de Lenox Hill Hospital",
                   "near_bk": "A poca distancia a pie de la oficina del Dr. Kim en Brooklyn"},
@@ -136,11 +166,16 @@ def tel(p):
 
 def card(c, row):
     net, name, addr, phone, svc, note, q = row
-    walk = f'<li>{c["walkin"]}</li>' if net == "lhr" else ""
+    have = SVC_SET[svc]
+    mods = "".join(
+        f'<li class="{"on" if m in have else "off"}" aria-label="{c["mods"][m]}: {c["yes"] if m in have else c["no"]}">'
+        f'<span class="im-mod-i">{MOD_ICON[m]}</span><span class="im-mod-l">{c["mods"][m]}</span></li>' for m in MOD_ORDER)
+    walk = f'<p class="im-walk">{c["walkin"]}</p>' if net == "lhr" and "xr" in have else ""
     nt = f'<p class="im-note">{html.escape(c["notes"][note])}</p>' if note else ""
-    return (f'<div class="im-card {net}"><span class="im-net">{c["net"][net]}</span><h3>{html.escape(name)}</h3>{nt}'
+    return (f'<div class="im-card {net}"><div class="loc-map"><iframe src="{embed(q)}" title="{c["map"]}: {html.escape(name)}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>'
+            f'<span class="im-net">{c["net"][net]}</span><h3>{html.escape(name)}</h3>{nt}'
             f'<address>{"<br>".join(html.escape(a) for a in addr)}</address>'
-            f'<ul class="im-svc"><li>{c["svc"][svc]}</li>{walk}</ul>'
+            f'<ul class="im-mods">{mods}</ul>{walk}'
             f'<div class="im-act"><a class="im-call plausible-event-name=Imaging+Call" href="{tel(phone)}">{c["call"]} {phone}</a>'
             f'<a class="im-dir" href="{maps(q)}" target="_blank" rel="noopener">{c["dir"]} &#8599;</a></div></div>')
 
@@ -151,7 +186,7 @@ def build(header, footer, plaus):
     for lang, c in C.items():
         other = "es" if lang == "en" else "en"
         alt = C[other]["path"]
-        steps = "".join(f'<div class="fx-step"><span class="num">0{i + 1}</span><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div>' for i, (h, p) in enumerate(c["steps"]))
+        steps = "".join(f'<div class="fx-step"><span class="im-step-i">{STEP_ICON[i]}</span><span class="num">0{i + 1}</span><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div>' for i, (h, p) in enumerate(c["steps"]))
         mn = "".join(card(c, r) for r in MANHATTAN)
         bk = "".join(card(c, r) for r in BROOKLYN)
         sched = "".join(f'<li><span>{html.escape(n)}</span><a href="{tel(p)}">{p}</a></li>' for n, p in c["sched"])
@@ -174,6 +209,7 @@ def build(header, footer, plaus):
     <div class="wrap">
       <p class="kicker"><b>02</b> / {c["mn_k"]}</p>
       <h2>{html.escape(c["mn_h"])}</h2>
+      <ul class="im-legend"><li class="on"><span class="im-mod-i">{MOD_ICON["mri"]}</span>{c["legend"]}</li><li class="off"><span class="im-mod-i">{MOD_ICON["mri"]}</span>{c["legend_no"]}</li></ul>
       <div class="im-grid">{mn}</div>
     </div>
   </section>
