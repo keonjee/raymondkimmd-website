@@ -1,0 +1,170 @@
+#!/usr/bin/env python3
+"""Braces and Splints page (English + Spanish): /patient-resources/braces/ (+ index-es.html).
+
+Content: Dr. Kim's own recommendations and disclaimer (chat, 2026-12-10).
+Products: Amazon links Dr. Kim supplied (2026-12-10); names taken from those listing URLs, links reduced to
+amazon.com/dp/<ASIN> (no tracking or affiliate tags). No Amazon/manufacturer photos: those are copyrighted.
+Illustrations are original SVG drawings made for this site.
+Called from build_guides.build(), which passes the shared header/footer and adds the URLs to the sitemap.
+"""
+import html, json, os
+
+
+def _hand(overlay, title):
+    """Palm-side right hand + forearm, with a brace overlay."""
+    return f"""<svg class="br-ill" viewBox="0 0 200 270" role="img" aria-label="{title}">
+<g stroke="#0e2a20" stroke-width="2.5" stroke-linejoin="round" fill="#fff">
+<rect x="62" y="40" width="22" height="88" rx="11"/>
+<rect x="88" y="24" width="22" height="104" rx="11"/>
+<rect x="114" y="32" width="22" height="96" rx="11"/>
+<rect x="140" y="56" width="20" height="72" rx="10"/>
+<rect x="46" y="114" width="24" height="76" rx="12" transform="rotate(-36 58 190)"/>
+<rect x="72" y="200" width="78" height="70"/>
+<rect x="60" y="112" width="102" height="108" rx="28"/>
+</g>
+{overlay}
+</svg>"""
+
+
+BR = 'fill="#0e2a20" fill-opacity=".82" stroke="#0e2a20" stroke-width="2.5" stroke-linejoin="round"'
+ST = 'stroke="#c9a86a" stroke-width="5" stroke-linecap="round"'
+OVERLAY = {
+    "wrist": f'<path d="M66 150 Q111 138 156 150 L152 270 L70 270 Z" {BR}/>'
+             f'<path d="M72 178 L150 178" {ST}/><path d="M72 214 L150 214" {ST}/><path d="M72 248 L150 248" {ST}/>',
+    "spica": f'<path d="M66 150 Q111 138 156 150 L152 270 L70 270 Z" {BR}/>'
+             f'<rect x="46" y="124" width="24" height="66" rx="12" transform="rotate(-36 58 190)" {BR}/>'
+             f'<path d="M72 190 L150 190" {ST}/><path d="M72 232 L150 232" {ST}/>',
+    "cmc": f'<path d="M60 150 Q84 140 108 150 L112 212 Q86 222 64 212 Z" {BR}/>'
+           f'<rect x="46" y="150" width="24" height="40" rx="10" transform="rotate(-36 58 190)" {BR}/>'
+           f'<path d="M66 196 L110 196" {ST}/>',
+    "buddy": f'<rect x="110" y="84" width="54" height="16" rx="5" {BR}/><rect x="110" y="104" width="54" height="10" rx="4" fill="#c9a86a" stroke="#0e2a20" stroke-width="2"/>',
+}
+
+PRODUCTS = [  # key, asin, product name (from the listing URL), guide slugs
+    ("wrist", "B00YBP7Q3Y", "ProCare Quick-Fit Wrist Support Brace", ["carpal-tunnel"]),
+    ("spica", "B006LN9HUO", "Össur De Quervain's thumb spica brace", ["de-quervain"]),
+    ("cmc", "B003DQKAC6", "Comfort Cool Arthritis Thumb Splint", ["thumb-cmc-arthritis"]),
+    ("buddy", "B0FCWSXTSV", "Wisesso adjustable finger buddy straps", ["finger-sprain", "hand-finger-fractures"]),
+]
+
+C = {
+    "en": {
+        "path": "/patient-resources/braces/",
+        "title": "Braces and Splints Dr. Kim Recommends",
+        "desc": "Wrist braces, thumb spica splints, thumb arthritis splints, and buddy straps that hand surgeon Dr. Raymond Y. Kim recommends, with direct links to buy them.",
+        "eyebrow": "Patient Resources",
+        "h1": "Braces and Splints",
+        "lede": "The types of braces Dr. Kim most often recommends, with links to buy them directly. Use a brace only for the condition and in the way Dr. Kim recommends for you.",
+        "why_h": "Why we suggest buying directly",
+        "why": "Even with insurance, copays and coinsurance often make a brace cost about the same as, or more than, buying it yourself, and ordering online avoids waiting for insurance approval.",
+        "fin_h": "No financial relationship",
+        "fin": "Dr. Kim has no financial interest in these products or companies and earns nothing from these links. They are not affiliate links.",
+        "size_h": "Check the size and side",
+        "size": "Before you order, read the product's sizing chart and measure as it describes. Many braces come in right and left versions; choose the hand that needs the brace.",
+        "k": "Braces",
+        "h2": "What Dr. Kim recommends",
+        "items": {
+            "wrist": ("Wrist brace (cock-up splint)", "Holds the wrist straight and supported.",
+                      "Most wrist sprains, and carpal tunnel syndrome."),
+            "spica": ("Forearm-based thumb spica splint", "Supports both the thumb and the wrist, starting on the forearm.",
+                      "De Quervain's tenosynovitis, sometimes called “mommy's wrist.” The tendons involved run from the forearm to the thumb, so the splint needs to cover both."),
+            "cmc": ("Thumb arthritis splint", "A soft, lower-profile support for the base of the thumb.",
+                    "Arthritis at the base of the thumb (basal joint, or CMC, arthritis)."),
+            "buddy": ("Buddy straps", "Strap an injured finger to the finger next to it, so the healthy finger acts as a splint.",
+                      "Some finger pain and certain stable finger fractures. Use buddy straps only if Dr. Kim has recommended them for you."),
+        },
+        "for": "Recommended for", "prod": "Product", "buy": "View on Amazon", "guide": "Condition guide",
+        "guides": {"carpal-tunnel": "Carpal tunnel syndrome", "de-quervain": "De Quervain's tenosynovitis",
+                   "thumb-cmc-arthritis": "Thumb arthritis", "finger-sprain": "Finger sprains",
+                   "hand-finger-fractures": "Hand and finger fractures"},
+        "ill": "Illustration",
+        "note": "Prices and listings on Amazon change. Wear your brace as Dr. Kim has instructed, and call the office at (718) 208-1440 with any questions.",
+    },
+    "es": {
+        "path": "/patient-resources/braces/index-es.html",
+        "title": "Férulas y soportes que recomienda el Dr. Kim",
+        "desc": "Muñequeras, férulas de pulgar, férulas para artritis del pulgar y cintas para dedos que recomienda el cirujano de mano Dr. Raymond Y. Kim, con enlaces directos para comprarlas.",
+        "eyebrow": "Recursos para pacientes",
+        "h1": "Férulas y soportes",
+        "lede": "Los tipos de férulas que el Dr. Kim recomienda con más frecuencia, con enlaces para comprarlas directamente. Use una férula solo para la condición y de la forma que el Dr. Kim le indique.",
+        "why_h": "Por qué sugerimos comprarla directamente",
+        "why": "Aun con seguro, los copagos y el coseguro suelen hacer que una férula cueste lo mismo o más que comprarla usted mismo, y comprarla en línea evita esperar la aprobación del seguro.",
+        "fin_h": "Sin relación económica",
+        "fin": "El Dr. Kim no tiene ningún interés económico en estos productos ni en estas compañías y no gana nada con estos enlaces. No son enlaces de afiliados.",
+        "size_h": "Revise la talla y el lado",
+        "size": "Antes de pedirla, lea la tabla de tallas del producto y mídase como se indica. Muchas férulas vienen en versión derecha e izquierda; elija la mano que necesita la férula.",
+        "k": "Férulas",
+        "h2": "Lo que recomienda el Dr. Kim",
+        "items": {
+            "wrist": ("Muñequera (férula de muñeca en extensión)", "Mantiene la muñeca recta y con soporte.",
+                      "La mayoría de los esguinces de muñeca y el síndrome del túnel carpiano."),
+            "spica": ("Férula de pulgar desde el antebrazo (spica)", "Da soporte al pulgar y a la muñeca, empezando en el antebrazo.",
+                      "Tenosinovitis de De Quervain, a veces llamada “muñeca de mamá”. Los tendones afectados van del antebrazo al pulgar, por eso la férula debe cubrir ambos."),
+            "cmc": ("Férula para artritis del pulgar", "Un soporte suave y más pequeño para la base del pulgar.",
+                    "Artritis en la base del pulgar (artritis basal o CMC)."),
+            "buddy": ("Cintas para dedos (buddy straps)", "Sujetan el dedo lesionado al dedo de al lado, para que el dedo sano sirva de férula.",
+                      "Algunos dolores de dedo y ciertas fracturas estables de dedo. Úselas solo si el Dr. Kim se las ha recomendado."),
+        },
+        "for": "Recomendada para", "prod": "Producto", "buy": "Ver en Amazon", "guide": "Guía de la condición",
+        "guides": {"carpal-tunnel": "Síndrome del túnel carpiano", "de-quervain": "Tenosinovitis de De Quervain",
+                   "thumb-cmc-arthritis": "Artritis del pulgar", "finger-sprain": "Esguinces de dedo",
+                   "hand-finger-fractures": "Fracturas de mano y dedos"},
+        "ill": "Ilustración",
+        "note": "Los precios y los productos en Amazon cambian. Use su férula como le indicó el Dr. Kim y llame a la oficina al (718) 208-1440 si tiene preguntas.",
+    },
+}
+
+
+def build(header, footer, plaus):
+    import build_guides as bg
+    written = []
+    for lang, c in C.items():
+        other = "es" if lang == "en" else "en"
+        alt = C[other]["path"]
+        sfx = "" if lang == "en" else "index-es.html"
+        e = html.escape
+        cards = ""
+        for key, asin, name, slugs in PRODUCTS:
+            t, what, use = c["items"][key]
+            links = " ".join(f'<a class="textlink" href="/patient-resources/conditions/{s}/{sfx}">{e(c["guides"][s])} &rarr;</a>' for s in slugs)
+            cards += (f'<article class="br-card" id="{key}"><div class="br-art">{_hand(OVERLAY[key], e(c["ill"] + ": " + t))}</div>'
+                      f'<div class="br-body"><h3>{e(t)}</h3><p class="bs-p">{e(what)}</p>'
+                      f'<p class="br-for"><b>{c["for"]}</b><br>{e(use)}</p>'
+                      f'<p class="br-prod"><span>{c["prod"]}</span> {e(name)}</p>'
+                      f'<div class="im-act"><a class="im-call plausible-event-name=Brace+Click" href="https://www.amazon.com/dp/{asin}" target="_blank" rel="noopener nofollow">{c["buy"]} &#8599;</a></div>'
+                      f'<p class="br-guides">{links}</p></div></article>')
+        body = f"""  <section class="page-hero guide-hero">
+    <div class="wrap">
+      <div class="guide-top"><p class="eyebrow">{c["eyebrow"]}</p>{bg.lang_switch(lang, alt)}</div>
+      <h1>{c["h1"]}</h1>
+      <p>{e(c["lede"])}</p>
+    </div>
+  </section>
+  <section class="block alt" id="before-you-buy">
+    <div class="wrap">
+      <div class="im-grid three">
+        <div class="im-card"><h3>{e(c["why_h"])}</h3><p class="bs-p">{e(c["why"])}</p></div>
+        <div class="im-card"><h3>{e(c["fin_h"])}</h3><p class="bs-p">{e(c["fin"])}</p></div>
+        <div class="im-card"><h3>{e(c["size_h"])}</h3><p class="bs-p">{e(c["size"])}</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="block" id="braces">
+    <div class="wrap">
+      <p class="kicker">{c["k"]}</p>
+      <h2>{e(c["h2"])}</h2>
+      <div class="br-grid">{cards}</div>
+      <p class="guide-note">{e(c["note"])}</p>
+    </div>
+  </section>"""
+        ld = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": c["title"], "url": bg.BASE + c["path"],
+              "inLanguage": lang, "author": {"@type": "Physician", "name": "Raymond Y. Kim, MD", "url": bg.BASE + "/"}}
+        doc = bg.page(lang, c["title"], c["desc"], c["path"], alt, body, header, footer, plaus)
+        doc = doc.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+        out = os.path.join(bg.ROOT, c["path"].lstrip("/"))
+        if out.endswith("/"):
+            out += "index.html"
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        open(out, "w", encoding="utf-8").write(doc)
+        written.append(c["path"])
+    return written

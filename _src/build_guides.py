@@ -351,6 +351,8 @@ def build():
     written += build_before_surgery.build(header, footer, plaus)
     import build_first_visit
     written += build_first_visit.build(header, footer, plaus)
+    import build_braces
+    written += build_braces.build(header, footer, plaus)
     # sitemap
     today = datetime.date.today().isoformat()
     core = ["/", "/about.html", "/conditions.html", "/patients.html", "/contact.html"]
