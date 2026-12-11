@@ -51,9 +51,9 @@ C = {
         "desc": "How to prepare for your first visit with hand surgeon Dr. Raymond Y. Kim at Northwell in New York City: bring your outside X-ray and MRI images, check your insurance and referral, and write down your symptoms.",
         "eyebrow": "Patient Resources",
         "h1": "Before Your<br>First Visit",
-        "lede": "A few steps that help Dr. Kim give you an accurate answer at your first appointment. Questions? Call the office at (718) 208-1440.",
+        "lede": "What to know and bring so Dr. Kim can give you an accurate answer at your first appointment. Questions? Call the office at (718) 208-1440.",
         "book": "Book an appointment", "img_btn": "Bring your images",
-        "k1": "Checklist", "h1s": "Your checklist", "check_intro": "Four steps. Tap each box when it is done.",
+        "k1": "Checklist", "h1s": "Your checklist", "check_intro": "Before your visit, go through these four steps and tap each box when it is done.",
         "steps": [
             ("Check your insurance and referral", "When you book", "Call the number on your insurance card. Confirm that Dr. Kim is in network for your plan, and ask whether you need a referral to see a specialist.", "#insurance", "Insurance and referrals"),
             ("Get your images, not just the report", "Before your visit", "If your X-rays, CT, or MRI were done outside Northwell or Lenox Hill Radiology, get the images on a CD or a link you have opened yourself. Bring the written report too.", "#imaging", "Why the images matter"),
@@ -107,9 +107,9 @@ C = {
         "desc": "Cómo prepararse para su primera visita con el cirujano de mano Dr. Raymond Y. Kim en Northwell, Nueva York: traiga sus radiografías y resonancias de otros centros, revise su seguro y su referido, y anote sus síntomas.",
         "eyebrow": "Recursos para pacientes",
         "h1": "Antes de su<br>primera visita",
-        "lede": "Unos pasos que ayudan al Dr. Kim a darle una respuesta precisa en su primera cita. ¿Preguntas? Llame a la oficina al (718) 208-1440.",
+        "lede": "Lo que debe saber y traer para que el Dr. Kim pueda darle una respuesta precisa en su primera cita. ¿Preguntas? Llame a la oficina al (718) 208-1440.",
         "book": "Pedir una cita", "img_btn": "Traiga sus imágenes",
-        "k1": "Lista", "h1s": "Su lista", "check_intro": "Cuatro pasos. Marque cada casilla cuando lo haya hecho.",
+        "k1": "Lista", "h1s": "Su lista", "check_intro": "Antes de su visita, revise estos cuatro pasos y marque cada casilla cuando lo haya hecho.",
         "steps": [
             ("Revise su seguro y su referido", "Al hacer la cita", "Llame al número de su tarjeta del seguro. Confirme que el Dr. Kim está dentro de la red de su plan y pregunte si necesita un referido para ver a un especialista.", "#insurance", "Seguro y referidos"),
             ("Consiga sus imágenes, no solo el informe", "Antes de su visita", "Si sus radiografías, tomografía o resonancia se hicieron fuera de Northwell o de Lenox Hill Radiology, pida las imágenes en un CD o un enlace que usted mismo haya abierto. Traiga también el informe escrito.", "#imaging", "Por qué importan las imágenes"),
@@ -185,17 +185,9 @@ def build(header, footer, plaus):
       <div class="cta-row"><a class="btn btn-light" href="/contact.html#book">{c["book"]} <span class="arr">&#8599;</span></a><a class="btn btn-ghost" href="#imaging">{c["img_btn"]} <span class="arr">&darr;</span></a></div>
     </div>
   </section>
-  <section class="block" id="checklist">
+  <section class="block" id="insurance">
     <div class="wrap">
-      <p class="kicker"><b>01</b> / {c["k1"]}</p>
-      <h2>{e(c["h1s"])}</h2>
-      <p class="intro">{e(c["check_intro"])}</p>
-      <ol class="bs-check">{steps}</ol>
-    </div>
-  </section>
-  <section class="block alt" id="insurance">
-    <div class="wrap">
-      <p class="kicker"><b>02</b> / {c["k2"]}</p>
+      <p class="kicker"><b>01</b> / {c["k2"]}</p>
       <h2>{e(c["h2"])}</h2>
       <div class="im-grid">
         <div class="im-card"><h3 class="fv-h">{ICONS["card"]}<span>{e(c["ref_h"])}</span></h3><p class="bs-p">{e(c["ref"])}</p></div>
@@ -204,9 +196,9 @@ def build(header, footer, plaus):
       </div>
     </div>
   </section>
-  <section class="block" id="imaging">
+  <section class="block alt" id="imaging">
     <div class="wrap">
-      <p class="kicker"><b>03</b> / {c["k3"]}</p>
+      <p class="kicker"><b>02</b> / {c["k3"]}</p>
       <h2>{e(c["h3"])}</h2>
       <p class="intro">{e(c["img_intro"])}</p>
       <div class="im-grid fv-split">
@@ -222,9 +214,9 @@ def build(header, footer, plaus):
       </div>
     </div>
   </section>
-  <section class="block alt" id="symptoms">
+  <section class="block" id="symptoms">
     <div class="wrap">
-      <p class="kicker"><b>04</b> / {c["k4"]}</p>
+      <p class="kicker"><b>03</b> / {c["k4"]}</p>
       <h2>{e(c["h4"])}</h2>
       <p class="intro">{e(c["sym_intro"])}</p>
       <div class="im-grid">
@@ -233,14 +225,22 @@ def build(header, footer, plaus):
       </div>
     </div>
   </section>
-  <section class="block" id="terms">
+  <section class="block alt" id="terms">
     <div class="wrap">
-      <p class="kicker"><b>05</b> / {c["k5"]}</p>
+      <p class="kicker"><b>04</b> / {c["k5"]}</p>
       <h2>{e(c["h5"])}</h2>
       <p class="intro">{e(c["terms_intro"])}</p>
       <dl class="fv-terms">{terms}</dl>
       <p class="guide-note">{e(c["src"])} <a class="textlink" href="{GLOSSARY_URL}" target="_blank" rel="noopener">{e(c["src_link"])} &#8599;</a></p>
       <p class="guide-note">{e(c["note"])}</p>
+    </div>
+  </section>
+  <section class="block" id="checklist">
+    <div class="wrap">
+      <p class="kicker"><b>05</b> / {c["k1"]}</p>
+      <h2>{e(c["h1s"])}</h2>
+      <p class="intro">{e(c["check_intro"])}</p>
+      <ol class="bs-check">{steps}</ol>
     </div>
   </section>"""
         ld = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": c["title"], "url": bg.BASE + c["path"],

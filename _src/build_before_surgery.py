@@ -57,15 +57,15 @@ C = {
         "title": "Before Your Surgery: Pre-Op Instructions and Forms",
         "desc": "How to get ready for hand surgery with Dr. Raymond Y. Kim at Lenox Hill Hospital and Northwell: medical clearance forms, medications to stop (GLP-1, SGLT-2), arranging a ride home, and what to expect on the day.",
         "eyebrow": "Patient Resources",
-        "h1": "Before Your<br>Surgery",
-        "lede": "Five simple steps to get ready. Questions? Call Dr. Kim's office at (718) 208-1440.",
+        "h1": "Before Your Surgery",
+        "lede": "Everything you need to get ready, with a simple checklist at the end. Questions? Call Dr. Kim's office at (718) 208-1440.",
         "dl_btn": "Download the forms", "pom_btn": "Book your pre-operative optimization visit: (844) 633-7736",
-        "k1": "Checklist", "h1s": "Your checklist", "check_intro": "Five steps. Tap each box when it is done.",
+        "k1": "Checklist", "h1s": "Your checklist", "check_intro": "Before surgery, go through these five steps and tap each box when it is done.",
         "steps": [  # (title, when, text, anchor, link label)
             ("Book your pre-operative optimization visit", "As soon as your surgery date is set", "This visit makes sure it is safe for you to have surgery and anesthesia. If the office tells you that you need one, call Northwell Preoperative Medicine at <strong>(844) 633-7736</strong>. It is one visit, and you do not need to bring any forms.", "#clearance", "Optimization visit details"),
             ("Check your medicines", "At least 1 week before surgery", "Some diabetes and weight-loss medicines, such as Ozempic, Wegovy, Mounjaro, Zepbound, Jardiance, or Farxiga, must be stopped before surgery. Do not stop a blood thinner unless you are told to.", "#medications", "Which medicines to stop"),
             ("Plan your ride home", "Before surgery day", "An adult must take you home after anesthesia. You cannot go home alone, by taxi, or by rideshare.", "#ride", "Escort services if you need one"),
-            ("Get your arrival time", "Before surgery", "You will be told when to arrive and when to stop eating and drinking. Follow these exactly, or your surgery may need to be moved.", "", ""),
+            ("Get your arrival time", "Before surgery", "You will be told when to arrive and when to stop eating and drinking. Follow these exactly, or your surgery may need to be moved. If no one has called you by the night before, do not eat anything after midnight.", "#no-call", "No call the night before?"),
             ("On surgery day", "Day of surgery", "Wear a loose shirt. Take off rings on the hand having surgery. Bring your ID, insurance card, and a list of your medicines.", "#day", "What to expect"),
         ],
         "timing_h": "Timing for your optimization visit",
@@ -100,12 +100,14 @@ C = {
             ("Anesthesia for hand surgery", "Most hand surgery is done with a nerve block that numbs the arm, often with medicine through an IV to help you relax. Some procedures use only local numbing medicine, and some use general anesthesia. Your team will plan this with you."),
             ("After you wake up", "Nausea, a sore throat, a dry mouth, or itching can happen and usually pass quickly. A nerve block can keep your arm numb for many hours, so protect it and start your pain medicine as directed before it wears off."),
         ],
+        "nc_h": "No call from the hospital the night before?",
+        "nc": "The hospital or surgery center should call you before surgery with your arrival time and eating and drinking instructions. If for some reason no one has called you by the night before, the safe thing to do is <strong>not eat anything after midnight</strong> the night before your surgery.",
         "meeth_tag": "Surgery at MEETH", "step": "Step",
         "meeth_h": "If your surgery is at Manhattan Eye, Ear &amp; Throat Hospital",
         "meeth_p": "Yes, the name says eye, ear, and throat, but no one will be checking your ears. MEETH does a lot of orthopedic surgery and is very well equipped for it. Here is how the day goes at its outpatient surgery center, step by step.",
         "meeth_addr": "210 East 64th Street, New York, NY 10065",
         "meeth": [
-            ("The business day before", "A nurse calls you to go over your health and tell you what time to arrive, where to go, and when to stop eating and drinking. For a Monday surgery, the call comes the Friday before. No call by 6 PM? Call Ambulatory Surgery at (212) 605-3759. Fill any prescriptions Dr. Kim gave you before surgery, so you do not need to stop at a pharmacy on the way home."),
+            ("The business day before", "A nurse calls you to go over your health and tell you what time to arrive, where to go, and when to stop eating and drinking. For a Monday surgery, the call comes the Friday before. No call by 6 PM? Call Ambulatory Surgery at (212) 605-3759. If you still have not heard by the night before, do not eat anything after midnight. Fill any prescriptions Dr. Kim gave you before surgery, so you do not need to stop at a pharmacy on the way home."),
             ("Arrival and check-in", "Enter through the main entrance at 210 East 64th Street. A registrar checks your ID, insurance, and payment. Your support person gets text updates when you go into the operating room, reach recovery, and are ready for visitors."),
             ("Getting ready", "You change into a gown. A nurse checks your vital signs and reviews your medicines, so bring your medicine list. You meet your anesthesiologist, Dr. Kim marks the surgery site, and you sign the consent form."),
             ("Surgery", "The operating room is kept cool, and warm blankets are provided. Your team watches you the whole time."),
@@ -121,7 +123,10 @@ C = {
         "bill_h": "Your bills after surgery",
         "bill_p": "You or your insurance will usually get three separate bills: one for the hospital, one for your surgeon's services, and one for anesthesia. For questions about a bill, call the number printed on that bill.",
         "bill_cs": "Northwell billing customer service: <a href=\"tel:+18882144065\">(888) 214-4065</a>, Monday to Thursday 9 AM to 8 PM, Friday 9 AM to 5 PM. Ask about payment plans or financial assistance if you cannot pay in full.",
-        "where_h": "Where Dr. Kim operates", "where_p": "Dr. Kim operates at three Northwell hospitals in Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear &amp; Throat Hospital (MEETH), and Northwell Greenwich Village Hospital. Many of his surgeries are at MEETH. The office will confirm which one is yours.", "where_a": "Hospital addresses, maps, and subway",
+        "loc_h": "Where will my surgery be?",
+        "loc_p": "Most of Dr. Kim's elective (scheduled) surgeries are at <strong>Manhattan Eye, Ear &amp; Throat Hospital (MEETH)</strong>, 210 East 64th Street. Unless you are told otherwise, plan on MEETH. Dr. Kim's office will specifically tell you if your surgery will be at Lenox Hill Hospital or Northwell Greenwich Village Hospital.",
+        "loc_a": "What to expect at MEETH",
+        "where_h": "Where Dr. Kim operates", "where_p": "Dr. Kim operates at three Northwell hospitals in Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear &amp; Throat Hospital (MEETH), and Northwell Greenwich Village Hospital. Most elective surgeries are at MEETH, and the office will tell you if yours will be somewhere else.", "where_a": "Hospital addresses, maps, and subway",
         "dir": "Directions",
         "k6": "Forms", "h6": "Download the forms",
         "forms_intro": "If you are going to Northwell Preoperative Medicine, you do not need the first two forms. If you are seeing your own primary care doctor or a specialist for clearance, print them and bring them to that visit. They are filled in with Dr. Kim's name and fax number, and you can type into them on a computer.",
@@ -143,15 +148,15 @@ C = {
         "title": "Antes de su cirugía: instrucciones y formularios",
         "desc": "Cómo prepararse para una cirugía de mano con el Dr. Raymond Y. Kim en Lenox Hill Hospital y Northwell: formularios de evaluación médica, medicamentos que debe suspender (GLP-1, SGLT-2), cómo regresar a casa y qué esperar el día de la cirugía.",
         "eyebrow": "Recursos para pacientes",
-        "h1": "Antes de su<br>cirugía",
-        "lede": "Cinco pasos sencillos para prepararse. ¿Preguntas? Llame a la oficina del Dr. Kim al (718) 208-1440.",
+        "h1": "Antes de su cirugía",
+        "lede": "Todo lo que necesita para prepararse, con una lista sencilla al final. ¿Preguntas? Llame a la oficina del Dr. Kim al (718) 208-1440.",
         "dl_btn": "Descargar los formularios", "pom_btn": "Pida su visita de optimización preoperatoria: (844) 633-7736",
-        "k1": "Lista", "h1s": "Su lista", "check_intro": "Cinco pasos. Marque cada casilla cuando lo haya hecho.",
+        "k1": "Lista", "h1s": "Su lista", "check_intro": "Antes de la cirugía, revise estos cinco pasos y marque cada casilla cuando lo haya hecho.",
         "steps": [
             ("Pida su visita de optimización preoperatoria", "En cuanto tenga la fecha de la cirugía", "Esta visita asegura que sea seguro para usted tener la cirugía y la anestesia. Si la oficina le dice que la necesita, llame a Northwell Preoperative Medicine al <strong>(844) 633-7736</strong>. Es una sola visita y no necesita traer formularios.", "#clearance", "Detalles de la visita de optimización"),
             ("Revise sus medicamentos", "Al menos 1 semana antes de la cirugía", "Algunos medicamentos para la diabetes y para bajar de peso, como Ozempic, Wegovy, Mounjaro, Zepbound, Jardiance o Farxiga, deben suspenderse antes de la cirugía. No deje un anticoagulante a menos que se lo indiquen.", "#medications", "Qué medicamentos suspender"),
             ("Organice cómo regresar a casa", "Antes del día de la cirugía", "Un adulto debe llevarlo a casa después de la anestesia. No puede irse solo, en taxi ni en un auto de aplicación.", "#ride", "Servicios de acompañante si lo necesita"),
-            ("Pregunte su hora de llegada", "Antes de la cirugía", "Le dirán a qué hora llegar y cuándo dejar de comer y beber. Siga estas instrucciones exactamente; de lo contrario, puede que haya que cambiar la fecha de la cirugía.", "", ""),
+            ("Pregunte su hora de llegada", "Antes de la cirugía", "Le dirán a qué hora llegar y cuándo dejar de comer y beber. Siga estas instrucciones exactamente; de lo contrario, puede que haya que cambiar la fecha de la cirugía. Si nadie lo ha llamado antes de la noche anterior, no coma nada después de la medianoche.", "#no-call", "¿No lo llamaron la noche anterior?"),
             ("El día de la cirugía", "Día de la cirugía", "Use una camisa holgada. Quítese los anillos de la mano que van a operar. Traiga su identificación, su tarjeta del seguro y una lista de sus medicamentos.", "#day", "Qué esperar"),
         ],
         "timing_h": "Plazos de su visita de optimización",
@@ -186,12 +191,14 @@ C = {
             ("Anestesia para la cirugía de mano", "La mayoría de las cirugías de mano se hacen con un bloqueo nervioso que adormece el brazo, a menudo con medicamento por vía intravenosa para ayudarlo a relajarse. Algunos procedimientos usan solo anestesia local y otros usan anestesia general. Su equipo lo planeará con usted."),
             ("Al despertar", "Pueden presentarse náuseas, dolor de garganta, boca seca o picazón, que por lo general pasan rápido. Un bloqueo nervioso puede mantener el brazo adormecido por muchas horas, así que protéjalo y empiece su medicamento para el dolor como se le indique antes de que se pase el efecto."),
         ],
+        "nc_h": "¿No lo llamó el hospital la noche anterior?",
+        "nc": "El hospital o el centro de cirugía debe llamarlo antes de la cirugía con su hora de llegada y las instrucciones sobre comer y beber. Si por alguna razón nadie lo ha llamado antes de la noche anterior, lo más seguro es <strong>no comer nada después de la medianoche</strong> la noche antes de su cirugía.",
         "meeth_tag": "Cirugía en MEETH", "step": "Paso",
         "meeth_h": "Si su cirugía es en Manhattan Eye, Ear &amp; Throat Hospital",
         "meeth_p": "Sí, el nombre dice ojos, oídos y garganta, pero nadie le va a revisar los oídos. En MEETH se hacen muchas cirugías ortopédicas y está muy bien equipado para ellas. Así es el día en su centro de cirugía ambulatoria, paso a paso.",
         "meeth_addr": "210 East 64th Street, New York, NY 10065",
         "meeth": [
-            ("El día hábil anterior", "Una enfermera lo llama para repasar su salud y decirle a qué hora llegar, adónde ir y cuándo dejar de comer y beber. Si su cirugía es un lunes, la llamada será el viernes anterior. ¿No lo han llamado a las 6 p. m.? Llame a Cirugía Ambulatoria al (212) 605-3759. Surta antes de la cirugía las recetas que le dio el Dr. Kim, para no tener que pasar por la farmacia al volver a casa."),
+            ("El día hábil anterior", "Una enfermera lo llama para repasar su salud y decirle a qué hora llegar, adónde ir y cuándo dejar de comer y beber. Si su cirugía es un lunes, la llamada será el viernes anterior. ¿No lo han llamado a las 6 p. m.? Llame a Cirugía Ambulatoria al (212) 605-3759. Si todavía no sabe nada la noche anterior, no coma nada después de la medianoche. Surta antes de la cirugía las recetas que le dio el Dr. Kim, para no tener que pasar por la farmacia al volver a casa."),
             ("Llegada y registro", "Entre por la entrada principal en 210 East 64th Street. Un registrador revisa su identificación, su seguro y el pago. Su acompañante recibe mensajes de texto cuando usted entra al quirófano, llega a recuperación y puede recibir visitas."),
             ("Preparación", "Se cambia a una bata. Una enfermera toma sus signos vitales y revisa sus medicamentos, así que traiga su lista de medicamentos. Conoce a su anestesiólogo, el Dr. Kim marca el sitio de la cirugía y usted firma el consentimiento."),
             ("Cirugía", "El quirófano se mantiene fresco y le dan mantas calientes. Su equipo lo vigila todo el tiempo."),
@@ -207,7 +214,10 @@ C = {
         "bill_h": "Sus facturas después de la cirugía",
         "bill_p": "Usted o su seguro normalmente recibirán tres facturas separadas: una por el hospital, una por los servicios de su cirujano y una por la anestesia. Si tiene preguntas sobre una factura, llame al número impreso en esa factura.",
         "bill_cs": "Servicio al cliente de facturación de Northwell: <a href=\"tel:+18882144065\">(888) 214-4065</a>, de lunes a jueves de 9 a. m. a 8 p. m. y viernes de 9 a. m. a 5 p. m. Pregunte por planes de pago o ayuda financiera si no puede pagar el total.",
-        "where_h": "Dónde opera el Dr. Kim", "where_p": "El Dr. Kim opera en tres hospitales de Northwell en Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear &amp; Throat Hospital (MEETH) y Northwell Greenwich Village Hospital. Muchas de sus cirugías son en MEETH. La oficina le confirmará cuál le corresponde.", "where_a": "Direcciones, mapas y metro de los hospitales",
+        "loc_h": "¿Dónde será mi cirugía?",
+        "loc_p": "La mayoría de las cirugías electivas (programadas) del Dr. Kim son en <strong>Manhattan Eye, Ear &amp; Throat Hospital (MEETH)</strong>, 210 East 64th Street. A menos que le digan otra cosa, cuente con MEETH. La oficina del Dr. Kim le dirá específicamente si su cirugía será en Lenox Hill Hospital o en Northwell Greenwich Village Hospital.",
+        "loc_a": "Qué esperar en MEETH",
+        "where_h": "Dónde opera el Dr. Kim", "where_p": "El Dr. Kim opera en tres hospitales de Northwell en Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear &amp; Throat Hospital (MEETH) y Northwell Greenwich Village Hospital. La mayoría de las cirugías electivas son en MEETH, y la oficina le dirá si la suya será en otro lugar.", "where_a": "Direcciones, mapas y metro de los hospitales",
         "dir": "Cómo llegar",
         "k6": "Formularios", "h6": "Descargue los formularios",
         "forms_intro": "Si va a Northwell Preoperative Medicine, no necesita los dos primeros formularios. Si su propio médico de cabecera o un especialista hará la evaluación, imprímalos y llévelos a esa cita. Ya tienen el nombre y el número de fax del Dr. Kim, y puede escribir en ellos desde una computadora. Los formularios están en inglés.",
@@ -269,6 +279,7 @@ FLOW_ICON = [  # one per MEETH step
     _svg('<rect x="3" y="6" width="26" height="18" rx="2"/><path d="M6 15h5l2-4 3 8 2-4h8"/><path d="M12 28h8"/>'),
     _svg('<path d="M4 15L16 5l12 10"/><path d="M7 13v14h18V13"/><path d="M13 27v-7h6v7"/>'),
 ]
+MOON_ICON = _svg('<path d="M24 19A10 10 0 0 1 13 6a11 11 0 1 0 11 13z"/><path d="M22 6h5l-5 5h5"/>')
 HOSP_ICON = _svg('<path d="M4 28h24"/><rect x="7" y="8" width="18" height="20"/><path d="M16 11v6M13 14h6"/><path d="M11 21h2M19 21h2M11 25h2M19 25h2"/>')
 
 def build(header, footer, plaus):
@@ -306,17 +317,12 @@ def build(header, footer, plaus):
       <div class="cta-row"><a class="btn btn-light plausible-event-name=PreOp+Call" href="tel:+18446337736">{c["pom_btn"]} <span class="arr">&#8599;</span></a><a class="btn btn-ghost" href="#forms">{c["dl_btn"]} <span class="arr">&darr;</span></a></div>
     </div>
   </section>
-  <section class="block" id="checklist">
-    <div class="wrap">
-      <p class="kicker"><b>01</b> / {c["k1"]}</p>
-      <h2>{html.escape(c["h1s"])}</h2>
-      <p class="intro">{c["check_intro"]}</p>
-      <ol class="bs-check">{steps}</ol>
-    </div>
+  <section class="bs-loc">
+    <div class="wrap"><div class="bs-locnote"><span class="bs-hic">{HOSP_ICON}</span><div><h2>{c["loc_h"]}</h2><p>{c["loc_p"]}</p><a class="textlink" href="#meeth">{c["loc_a"]} &darr;</a></div></div></div>
   </section>
-  <section class="block alt" id="clearance">
+  <section class="block" id="clearance">
     <div class="wrap">
-      <p class="kicker"><b>02</b> / {c["k2"]}</p>
+      <p class="kicker"><b>01</b> / {c["k2"]}</p>
       <h2>{html.escape(c["h2"])}</h2>
       <p class="intro">{html.escape(c["h2_intro"])}</p>
       <div class="bs-clinic">
@@ -332,9 +338,9 @@ def build(header, footer, plaus):
         <div class="bs-own-act"><a class="btn btn-outline" href="#forms">{c["dl_btn"]} <span class="arr">&darr;</span></a></div></div></div>
     </div>
   </section>
-  <section class="block" id="medications">
+  <section class="block alt" id="medications">
     <div class="wrap">
-      <p class="kicker"><b>03</b> / {c["k3"]}</p>
+      <p class="kicker"><b>02</b> / {c["k3"]}</p>
       <h2>{html.escape(c["h3"])}</h2>
       <p class="intro">{html.escape(c["med_intro"])}</p>
       <h3 class="bs-th">{c["glp1_h"]}</h3>{table(GLP1, c["th"], lang)}
@@ -343,21 +349,22 @@ def build(header, footer, plaus):
       <div class="fx-er" role="note"><h3>{c["bt_h"]}</h3><p>{html.escape(c["bt"])}</p></div>
     </div>
   </section>
-  <section class="block alt" id="ride">
+  <section class="block" id="ride">
     <div class="wrap">
-      <p class="kicker"><b>04</b> / {c["k4"]}</p>
+      <p class="kicker"><b>03</b> / {c["k4"]}</p>
       <h2>{html.escape(c["h4"])}</h2>
       <p class="intro">{html.escape(c["ride"])}</p>
       <div class="im-grid three">{esc}</div>
       <p class="guide-note">{html.escape(c["esc_note"])}</p>
     </div>
   </section>
-  <section class="block" id="day">
+  <section class="block alt" id="day">
     <div class="wrap">
-      <p class="kicker"><b>05</b> / {c["k5"]}</p>
+      <p class="kicker"><b>04</b> / {c["k5"]}</p>
       <h2>{html.escape(c["h5"])}</h2>
       <div class="bs-days">{day}</div>
-      <div class="bs-hosp"><div class="bs-hosp-top"><span class="bs-hic">{HOSP_ICON}</span><div><span class="bs-badge">{c["meeth_tag"]}</span><h3>{c["meeth_h"]}</h3></div></div><p class="bs-p">{c["meeth_p"]}</p>
+      <div class="bs-nc" id="no-call" role="note"><span class="bs-nc-i">{MOON_ICON}</span><div><h3>{c["nc_h"]}</h3><p>{c["nc"]}</p></div></div>
+      <div class="bs-hosp" id="meeth"><div class="bs-hosp-top"><span class="bs-hic">{HOSP_ICON}</span><div><span class="bs-badge">{c["meeth_tag"]}</span><h3>{c["meeth_h"]}</h3></div></div><p class="bs-p">{c["meeth_p"]}</p>
         <address>{c["meeth_addr"]}</address>
         <ol class="bs-flow">{meeth}</ol>
         <div class="bs-phones"><h4>{c["ph_h"]}</h4><ul>{phones}</ul></div>
@@ -366,14 +373,22 @@ def build(header, footer, plaus):
       <div class="bs-where"><h3>{c["where_h"]}</h3><p>{c["where_p"]} <a class="textlink" href="/contact.html#hospitals">{c["where_a"]} &rarr;</a></p></div>
     </div>
   </section>
-  <section class="block alt" id="forms">
+  <section class="block" id="forms">
     <div class="wrap">
-      <p class="kicker"><b>06</b> / {c["k6"]}</p>
+      <p class="kicker"><b>05</b> / {c["k6"]}</p>
       <h2>{html.escape(c["h6"])}</h2>
       <p class="intro">{html.escape(c["forms_intro"])}</p>
       <div class="bs-forms">{forms}</div>
       <div class="side-box bs-after"><h4>{c["after_h"]}</h4><p>{html.escape(c["after"])}</p><p><a class="textlink" href="{rec}">{c["after_link"]} &rarr;</a></p></div>
       <p class="guide-note">{html.escape(c["note"])}</p>
+    </div>
+  </section>
+  <section class="block alt" id="checklist">
+    <div class="wrap">
+      <p class="kicker"><b>06</b> / {c["k1"]}</p>
+      <h2>{html.escape(c["h1s"])}</h2>
+      <p class="intro">{c["check_intro"]}</p>
+      <ol class="bs-check">{steps}</ol>
     </div>
   </section>"""
         ld = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": c["title"], "url": bg.BASE + c["path"],

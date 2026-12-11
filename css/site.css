@@ -1091,3 +1091,25 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
   .nav-ctas { order: -1; margin: 0 0 14px; }   /* phones/tablets: quick buttons at the top of the open menu */
   .nav-ctas .btn-quick { gap: 0; }
 }
+
+/* Before Your Surgery: "no call the night before" callout */
+.bs-nc { display: grid; grid-template-columns: 56px minmax(0,1fr); gap: 16px; align-items: start; border: 1px solid #b23a2b; border-left-width: 5px; background: #fbf1ee; border-radius: 0 14px 14px 0; padding: 20px 22px; margin: -8px 0 28px; }
+.bs-nc-i { width: 56px; height: 56px; border-radius: 50%; background: #fff; border: 1px solid #b23a2b; color: #b23a2b; display: grid; place-items: center; }
+.bs-nc h3 { font-size: 21px; margin: 4px 0 6px; }
+.bs-nc p { margin: 0; line-height: 1.55; }
+@media (max-width: 760px) { .bs-nc { grid-template-columns: 1fr; gap: 10px; padding: 18px; } .bs-nc-i { width: 46px; height: 46px; } }
+
+/* Before Your Surgery: hero spacing + "where will my surgery be" note */
+.guide-hero .cta-row { margin-top: 30px; }
+.bs-loc { padding: 40px 0 0; }
+.bs-locnote { display: grid; grid-template-columns: 64px minmax(0,1fr); gap: 18px; align-items: start; background: var(--cream); border: 1px solid var(--gold); border-radius: 14px; padding: 22px 24px; }
+.bs-locnote h2 { font-size: 26px; margin: 4px 0 8px; }
+.bs-locnote p { margin: 0 0 10px; line-height: 1.6; max-width: 860px; }
+.bs-loc + .block { padding-top: 56px; }
+@media (max-width: 760px) {
+  .bs-loc { padding-top: 28px; }
+  .bs-locnote { grid-template-columns: 1fr; gap: 10px; padding: 18px; }
+  .bs-locnote .bs-hic { width: 48px; height: 48px; }
+  .bs-locnote .bs-hic svg { width: 26px; height: 26px; }
+  .bs-locnote h2 { font-size: 23px; }
+}
