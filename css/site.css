@@ -971,3 +971,9 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .im-office h3 { margin: 0 0 4px; font-size: 22px; }
 .im-office p { margin: 0; font-size: 15.5px; }
 @media (max-width: 560px) { .im-office { grid-template-columns: 1fr; } }
+/* Home page: compact First Visit card, same size as the Appointments page version */
+.appt .fv-cta { max-width: 420px; margin: 24px auto; padding: 20px 20px 22px; gap: 10px; }
+.appt .fv-cta-i { width: 48px; height: 48px; }
+.appt .fv-cta-i svg { width: 28px; height: 28px; }
+.appt .fv-cta-t b { font-size: 17px; }
+.appt .fv-cta-t span { font-size: 14px; }
