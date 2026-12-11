@@ -99,7 +99,7 @@ C = {
             ("Anesthesia for hand surgery", "Most hand surgery is done with a nerve block that numbs the arm, often with medicine through an IV to help you relax. Some procedures use only local numbing medicine, and some use general anesthesia. Your team will plan this with you."),
             ("After you wake up", "Nausea, a sore throat, a dry mouth, or itching can happen and usually pass quickly. A nerve block can keep your arm numb for many hours, so protect it and start your pain medicine as directed before it wears off."),
         ],
-        "meeth_tag": "Surgery at MEETH",
+        "meeth_tag": "Surgery at MEETH", "step": "Step",
         "meeth_h": "If your surgery is at Manhattan Eye, Ear &amp; Throat Hospital",
         "meeth_p": "Yes, the name says eye, ear, and throat, but no one will be checking your ears. MEETH does a lot of orthopedic surgery and is very well equipped for it. Here is how the day goes at its outpatient surgery center, step by step.",
         "meeth_addr": "210 East 64th Street, New York, NY 10065",
@@ -180,7 +180,7 @@ C = {
             ("Anestesia para la cirugía de mano", "La mayoría de las cirugías de mano se hacen con un bloqueo nervioso que adormece el brazo, a menudo con medicamento por vía intravenosa para ayudarlo a relajarse. Algunos procedimientos usan solo anestesia local y otros usan anestesia general. Su equipo lo planeará con usted."),
             ("Al despertar", "Pueden presentarse náuseas, dolor de garganta, boca seca o picazón, que por lo general pasan rápido. Un bloqueo nervioso puede mantener el brazo adormecido por muchas horas, así que protéjalo y empiece su medicamento para el dolor como se le indique antes de que se pase el efecto."),
         ],
-        "meeth_tag": "Cirugía en MEETH",
+        "meeth_tag": "Cirugía en MEETH", "step": "Paso",
         "meeth_h": "Si su cirugía es en Manhattan Eye, Ear &amp; Throat Hospital",
         "meeth_p": "Sí, el nombre dice ojos, oídos y garganta, pero nadie le va a revisar los oídos. En MEETH se hacen muchas cirugías ortopédicas y está muy bien equipado para ellas. Así es el día en su centro de cirugía ambulatoria, paso a paso.",
         "meeth_addr": "210 East 64th Street, New York, NY 10065",
@@ -238,6 +238,28 @@ def table(rows, th, lang):
             f"<tbody>{body}</tbody></table></div>")
 
 
+
+def _svg(inner):
+    return ('<svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{inner}</svg>')
+
+
+DAY_ICON = [  # one per "day" card, in order
+    _svg('<path d="M11 4l-7 4 3 6 3-1.5V28h12V12.5l3 1.5 3-6-7-4c0 2.5-2 4-5 4s-5-1.5-5-4z"/>'),
+    _svg('<path d="M8 4v8a6 6 0 0 0 12 0V4"/><path d="M6 4h4M18 4h4"/><path d="M14 18v3a6 6 0 0 0 12 0v-3"/><circle cx="26" cy="15" r="3"/>'),
+    _svg('<path d="M25 3l4 4M27 5l-4 4"/><path d="M23 9L10 22l-4-4L19 5z"/><path d="M8 20l-4 4"/><path d="M15 11l2 2M12 14l2 2"/>'),
+    _svg('<path d="M3 8v18M3 21h26v5M29 21v-4a4 4 0 0 0-4-4H13v8"/><circle cx="8" cy="16" r="3"/>'),
+]
+FLOW_ICON = [  # one per MEETH step
+    _svg('<path d="M8 4h5l2 6-3 2a16 16 0 0 0 8 8l2-3 6 2v5a3 3 0 0 1-3 3C14 27 5 18 5 7a3 3 0 0 1 3-3z"/>'),
+    _svg('<rect x="5" y="9" width="22" height="19" rx="1"/><path d="M13 28v-6h6v6"/><path d="M16 12v6M13 15h6"/><path d="M10 9V5h12v4"/>'),
+    _svg('<rect x="7" y="6" width="18" height="22" rx="2"/><path d="M12 6V4h8v2"/><path d="M11 13h10M11 18h10M11 23h6"/>'),
+    _svg('<path d="M6 15a10 10 0 0 1 20 0z"/><path d="M16 5V2"/><path d="M10 20l-2 4M16 20v5M22 20l2 4"/>'),
+    _svg('<rect x="3" y="6" width="26" height="18" rx="2"/><path d="M6 15h5l2-4 3 8 2-4h8"/><path d="M12 28h8"/>'),
+    _svg('<path d="M4 15L16 5l12 10"/><path d="M7 13v14h18V13"/><path d="M13 27v-7h6v7"/>'),
+]
+HOSP_ICON = _svg('<path d="M4 28h24"/><rect x="7" y="8" width="18" height="20"/><path d="M16 11v6M13 14h6"/><path d="M11 21h2M19 21h2M11 25h2M19 25h2"/>')
+
 def build(header, footer, plaus):
     import build_guides as bg
     written = []
@@ -255,8 +277,9 @@ def build(header, footer, plaus):
             f'<div class="im-act"><a class="im-call plausible-event-name=Escort+Call" href="{tel(p)}">{c["call"]} {p}</a>'
             f'<a class="im-dir" href="{u}" target="_blank" rel="noopener">{c["site"]} &#8599;</a></div></div>'
             for n, p, note, u in ESCORTS)
-        day = "".join(f'<div class="fx-tx"><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div>' for h, p in c["day"])
-        meeth = "".join(f'<li><span class="bs-fn">{i + 1}</span><div><h4>{html.escape(h)}</h4><p>{html.escape(p)}</p></div></li>'
+        day = "".join(f'<div class="bs-dcard"><span class="bs-ic">{DAY_ICON[i]}</span><div><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div></div>'
+                      for i, (h, p) in enumerate(c["day"]))
+        meeth = "".join(f'<li><span class="bs-ic">{FLOW_ICON[i]}</span><div><span class="bs-fstep">{c["step"]} {i + 1}</span><h4>{html.escape(h)}</h4><p>{html.escape(p)}</p></div></li>'
                         for i, (h, p) in enumerate(c["meeth"]))
         forms = "".join(
             f'<a class="bs-form" href="{PDF}{f}" target="_blank" rel="noopener"><span class="bs-pdf">{c["pdf"]}</span>'
@@ -321,8 +344,8 @@ def build(header, footer, plaus):
     <div class="wrap">
       <p class="kicker"><b>05</b> / {c["k5"]}</p>
       <h2>{html.escape(c["h5"])}</h2>
-      <div class="fx-tx-grid bs-day">{day}</div>
-      <div class="bs-hosp"><span class="bs-badge">{c["meeth_tag"]}</span><h3>{c["meeth_h"]}</h3><p class="bs-p">{c["meeth_p"]}</p>
+      <div class="bs-days">{day}</div>
+      <div class="bs-hosp"><div class="bs-hosp-top"><span class="bs-hic">{HOSP_ICON}</span><div><span class="bs-badge">{c["meeth_tag"]}</span><h3>{c["meeth_h"]}</h3></div></div><p class="bs-p">{c["meeth_p"]}</p>
         <address>{c["meeth_addr"]}</address>
         <ol class="bs-flow">{meeth}</ol>
         <div class="im-act"><a class="im-dir" href="{maps("210 E 64th St New York NY 10065")}" target="_blank" rel="noopener">{c["dir"]} &#8599;</a><a class="im-dir" href="https://meeth.northwell.edu/sites/northwell.edu/files/2023-03/frequently-asked-questions-MEETH.pdf" target="_blank" rel="noopener">{c["meeth_faq"]} &#8599;</a></div></div>
