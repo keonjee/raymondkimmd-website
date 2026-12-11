@@ -125,7 +125,7 @@ C = {
         "bill_cs": "Northwell billing customer service: <a href=\"tel:+18882144065\">(888) 214-4065</a>, Monday to Thursday 9 AM to 8 PM, Friday 9 AM to 5 PM. Ask about payment plans or financial assistance if you cannot pay in full.",
         "loc_h": "Where will my surgery be?",
         "loc_p": "Most of Dr. Kim's elective (scheduled) surgeries are at <strong>Manhattan Eye, Ear &amp; Throat Hospital (MEETH)</strong>, 210 East 64th Street. Unless you are told otherwise, plan on MEETH. Dr. Kim's office will specifically tell you if your surgery will be at Lenox Hill Hospital or Northwell Greenwich Village Hospital.",
-        "loc_a": "What to expect at MEETH",
+        "loc_a": "What to expect at MEETH", "loc_map": "Map of Manhattan Eye, Ear & Throat Hospital, 210 East 64th Street",
         "where_h": "Where Dr. Kim operates", "where_p": "Dr. Kim operates at three Northwell hospitals in Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear &amp; Throat Hospital (MEETH), and Northwell Greenwich Village Hospital. Most elective surgeries are at MEETH, and the office will tell you if yours will be somewhere else.", "where_a": "Hospital addresses, maps, and subway",
         "dir": "Directions",
         "k6": "Forms", "h6": "Download the forms",
@@ -216,7 +216,7 @@ C = {
         "bill_cs": "Servicio al cliente de facturación de Northwell: <a href=\"tel:+18882144065\">(888) 214-4065</a>, de lunes a jueves de 9 a. m. a 8 p. m. y viernes de 9 a. m. a 5 p. m. Pregunte por planes de pago o ayuda financiera si no puede pagar el total.",
         "loc_h": "¿Dónde será mi cirugía?",
         "loc_p": "La mayoría de las cirugías electivas (programadas) del Dr. Kim son en <strong>Manhattan Eye, Ear &amp; Throat Hospital (MEETH)</strong>, 210 East 64th Street. A menos que le digan otra cosa, cuente con MEETH. La oficina del Dr. Kim le dirá específicamente si su cirugía será en Lenox Hill Hospital o en Northwell Greenwich Village Hospital.",
-        "loc_a": "Qué esperar en MEETH",
+        "loc_a": "Qué esperar en MEETH", "loc_map": "Mapa de Manhattan Eye, Ear & Throat Hospital, 210 East 64th Street",
         "where_h": "Dónde opera el Dr. Kim", "where_p": "El Dr. Kim opera en tres hospitales de Northwell en Manhattan: Lenox Hill Hospital, Manhattan Eye, Ear &amp; Throat Hospital (MEETH) y Northwell Greenwich Village Hospital. La mayoría de las cirugías electivas son en MEETH, y la oficina le dirá si la suya será en otro lugar.", "where_a": "Direcciones, mapas y metro de los hospitales",
         "dir": "Cómo llegar",
         "k6": "Formularios", "h6": "Descargue los formularios",
@@ -318,7 +318,8 @@ def build(header, footer, plaus):
     </div>
   </section>
   <section class="bs-loc">
-    <div class="wrap"><div class="bs-locnote"><span class="bs-hic">{HOSP_ICON}</span><div><h2>{c["loc_h"]}</h2><p>{c["loc_p"]}</p><a class="textlink" href="#meeth">{c["loc_a"]} &darr;</a></div></div></div>
+    <div class="wrap"><div class="bs-locrow"><div class="bs-locnote"><span class="bs-hic">{HOSP_ICON}</span><div><h2>{c["loc_h"]}</h2><p>{c["loc_p"]}</p><a class="textlink" href="#meeth">{c["loc_a"]} &darr;</a></div></div>
+      <div class="loc-map bs-locmap"><iframe src="https://www.google.com/maps?q=Manhattan+Eye+Ear+and+Throat+Hospital+210+E+64th+St+New+York+NY+10065&amp;z=15&amp;output=embed" title="{c["loc_map"]}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div></div>
   </section>
   <section class="block" id="clearance">
     <div class="wrap">
