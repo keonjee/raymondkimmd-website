@@ -345,6 +345,8 @@ def build():
             written.append(canon)
     import build_fracture_care
     written += build_fracture_care.build(header, footer, plaus)
+    import build_imaging
+    written += build_imaging.build(header, footer, plaus)
     # sitemap
     today = datetime.date.today().isoformat()
     core = ["/", "/about.html", "/conditions.html", "/patients.html", "/contact.html"]
