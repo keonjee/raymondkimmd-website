@@ -935,3 +935,32 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .cht-steps b { font-family: var(--sans); font-size: 11px; letter-spacing: .12em; color: var(--gold-dark); }
 .cht-i { display: block; width: 36px; height: 36px; color: var(--navy); }
 .cht-i svg { width: 100%; height: 100%; }
+
+/* "Before Your First Visit" call-to-action banner */
+.fv-cta { text-align: left; display: grid; grid-template-columns: 56px minmax(0,1fr) auto; gap: 18px; align-items: center; margin: 22px 0; padding: 18px 22px; background: var(--navy); color: #fff; border-radius: 10px; border-left: 6px solid var(--accent); text-decoration: none; box-shadow: 0 10px 26px rgba(14,42,32,.18); transition: transform .15s, box-shadow .15s; }
+.fv-cta:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(14,42,32,.26); }
+.fv-cta-i { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: rgba(255,255,255,.08); color: var(--accent); }
+.fv-cta-i svg { width: 32px; height: 32px; }
+.fv-cta-t b { display: block; font-size: 18px; margin-bottom: 3px; color: #fff; }
+.fv-cta-t span { font-size: 14.5px; color: #cfd6cc; line-height: 1.45; }
+.fv-cta-b { white-space: nowrap; padding: 12px 18px; background: var(--accent); color: var(--accent-ink); border-radius: 4px; font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .04em; }
+.notice .fv-cta { margin: 0 0 18px; grid-template-columns: 48px minmax(0,1fr); }
+.notice .fv-cta-b { grid-column: 1 / -1; justify-self: start; }
+.notice .fv-cta-i { width: 48px; height: 48px; }
+@media (max-width: 700px) {
+  .fv-cta { grid-template-columns: 48px minmax(0,1fr); }
+  .fv-cta-i { width: 48px; height: 48px; }
+  .fv-cta-b { grid-column: 1 / -1; justify-self: start; }
+}
+/* Center the First Visit button on its own row (all sizes) */
+.fv-cta, .notice .fv-cta { grid-template-columns: 56px minmax(0,1fr); }
+.fv-cta .fv-cta-b, .notice .fv-cta .fv-cta-b { grid-column: 1 / -1; justify-self: center; }
+.notice .fv-cta { grid-template-columns: 48px minmax(0,1fr); }
+@media (max-width: 700px) {
+  .fv-cta, .notice .fv-cta { grid-template-columns: 1fr; justify-items: center; text-align: center; padding: 20px 18px; gap: 12px; }
+  .fv-cta-t b { font-size: 17px; }
+  .fv-cta-b { white-space: normal; text-align: center; }
+}
+/* Fully centered First Visit banner (all sizes) */
+.fv-cta, .notice .fv-cta { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 12px; padding: 22px 22px 24px; }
+.fv-cta-t { max-width: 620px; }
