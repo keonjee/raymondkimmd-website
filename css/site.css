@@ -263,12 +263,12 @@ details p { color: var(--muted); margin: 12px 0 0; max-width: 760px; }
   .cards, .res-grid, .loc-grid, .cond-grid { grid-template-columns: repeat(2, 1fr); }
   .foot-grid { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 860px) {
+@media (max-width: 1240px) {
   .menu-toggle { display: block; }
   .nav { display: none; position: absolute; top: 84px; left: 0; right: 0; background: var(--navy); flex-direction: column; align-items: flex-start; gap: 4px; padding: 18px 28px 28px; border-bottom: 1px solid rgba(255,255,255,.1); }
   .nav.open { display: flex; }
-  .topbar .hide-sm { display: none; }
 }
+@media (max-width: 860px) { .topbar .hide-sm { display: none; } }
 @media (max-width: 620px) {
   section.block { padding: 72px 0; }
   .cards, .res-grid, .loc-grid, .cond-grid, .strip-grid, .foot-grid { grid-template-columns: 1fr; }
@@ -430,7 +430,7 @@ h2 em { color: var(--gold-dark); }
 .dd:hover .caret, .dd:focus-within .caret { transform: translateY(1px) rotate(225deg); }
 .nav .dd-menu a { display: block; padding: 10px 22px; font-size: 14px; color: #e9e6dd; border-bottom: 0; white-space: nowrap; }
 .nav .dd-menu a:hover, .nav .dd-menu a:focus { background: rgba(255,255,255,.06); color: var(--accent); }
-@media (max-width: 860px) {
+@media (max-width: 1240px) {
   .nav.open { max-height: calc(100vh - 84px); overflow-y: auto; }
   .dd { width: 100%; }
   .caret { display: none; }
@@ -810,7 +810,7 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .dd-head { display: block; padding: 12px 22px 4px; font-family: var(--sans); font-size: 10.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
 .dd-head:not(:first-child) { margin-top: 6px; border-top: 1px solid rgba(255,255,255,.1); padding-top: 14px; }
 .nav .dd-grouped a { padding: 7px 22px 7px 30px; }
-@media (max-width: 860px) {
+@media (max-width: 1240px) {
   .dd-head { padding: 10px 16px 2px; font-size: 10px; }
   .dd-head:not(:first-child) { border-top: 0; padding-top: 10px; margin-top: 0; }
   .nav .dd-grouped a { padding: 5px 16px 5px 24px; }
@@ -1060,3 +1060,34 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .bs-phones li:first-child span { color: var(--navy); font-weight: 600; }
 @media (max-width: 960px) { .bs-phones ul { grid-template-columns: repeat(2, minmax(0,1fr)); } }
 @media (max-width: 760px) { .bs-phones ul { grid-template-columns: 1fr; } }
+
+/* Header: quick-access buttons beside Book an appointment */
+.nav-ctas { display: flex; align-items: center; gap: 10px; }
+.nav .btn-quick { color: var(--gold); border: 1px solid var(--gold); background: transparent; }
+.nav .btn-quick:hover { background: var(--gold); color: var(--accent-ink); border-bottom-color: var(--gold); }
+.nav .btn-quick[aria-current="page"] { background: rgba(201,166,107,.16); color: #fff; }
+@media (max-width: 1240px) {
+  .nav-ctas { flex-direction: column; align-items: stretch; width: 100%; gap: 10px; margin-top: 14px; }
+  .nav-ctas .btn { justify-content: center; text-align: center; }
+}
+
+/* Header fits brand + links + 3 buttons on wide screens */
+@media (min-width: 1241px) {
+  .header .brand { flex-shrink: 0; margin-right: 24px; }
+  .header .brand .name { font-size: 23px; }
+  .header .brand .sub { font-size: 9.5px; letter-spacing: .22em; }
+  .nav { gap: 18px; }
+  .nav .dd-top { white-space: nowrap; }
+  .nav-ctas { gap: 8px; }
+  .nav .btn-light { padding: 11px 15px; gap: 8px; }
+  .nav > a:first-child { display: none; }  /* Home: the name/logo already links home */
+  .nav .btn-quick { flex-direction: column; align-items: flex-start; gap: 0; padding: 7px 14px; line-height: 1.2; font-size: 13.5px; }
+  .nav .btn-quick small { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; opacity: .85; }
+}
+@media (max-width: 1240px) {
+  .nav-ctas .btn-quick small { font: inherit; letter-spacing: inherit; text-transform: none; margin-right: .3em; }
+}
+@media (max-width: 1240px) {
+  .nav-ctas { order: -1; margin: 0 0 14px; }   /* phones/tablets: quick buttons at the top of the open menu */
+  .nav-ctas .btn-quick { gap: 0; }
+}
