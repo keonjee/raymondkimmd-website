@@ -7,6 +7,8 @@ Sources (Northwell / Lenox Hill handouts Dr. Kim supplied, 2026-12-10):
   forms/pdf/anesthesia-day-of-procedure.pdf   Northwell Health Anesthesia "Day of Your Procedure"
   forms/pdf/preop-glp1-medications.pdf, preop-sglt2-medications.pdf   Northwell Anesthesia, last updated 11/12/2024
   MEETH Ambulatory Surgery "Escort Information" flyer (photo)
+  MEETH "Frequently Asked Questions" PDF (meeth.northwell.edu/sites/northwell.edu/files/2023-03/frequently-asked-questions-MEETH.pdf)
+  meeth.northwell.edu/ambulatory-surgery (read 2026-12-11): arrival, pre-op, OR, recovery, after discharge
   NHPP Preoperative Medicine flyer (photo)
   Subway: MTA Subway Stations, data.ny.gov 39hk-dx4f, nearest to NYC GeoSearch point for 261 E 78th St (2026-12-10)
 Called from build_guides.build(), which passes the shared header/footer and adds the URLs to the sitemap.
@@ -92,11 +94,27 @@ C = {
         "call": "Call", "site": "Website",
         "k5": "Day of surgery", "h5": "What to expect on the day",
         "day": [
-            ("Wear and bring", "Wear a loose shirt with wide sleeves or a button-down. Take off rings and jewelry on the hand having surgery. Bring your ID, insurance card, and a list of your medicines. Leave valuables at home."),
+            ("Wear and bring", "Wear a loose shirt with wide sleeves or a button-down. Take off rings and jewelry on the hand having surgery. Remove nail polish and acrylic or gel nails before you come, because they make it harder to monitor you. Bring your ID, insurance card, and a list of your medicines. Leave valuables at home."),
             ("Meeting your anesthesia team", "An anesthesiologist will meet you, ask about your health, medicines, allergies, and any past problems with anesthesia, and answer your questions."),
             ("Anesthesia for hand surgery", "Most hand surgery is done with a nerve block that numbs the arm, often with medicine through an IV to help you relax. Some procedures use only local numbing medicine, and some use general anesthesia. Your team will plan this with you."),
             ("After you wake up", "Nausea, a sore throat, a dry mouth, or itching can happen and usually pass quickly. A nerve block can keep your arm numb for many hours, so protect it and start your pain medicine as directed before it wears off."),
         ],
+        "meeth_tag": "Surgery at MEETH",
+        "meeth_h": "If your surgery is at Manhattan Eye, Ear &amp; Throat Hospital",
+        "meeth_p": "Here is how the day goes at MEETH's ambulatory (outpatient) surgery center, step by step.",
+        "meeth_addr": "210 East 64th Street, New York, NY 10065",
+        "meeth": [
+            ("The business day before", "A nurse calls you to go over your health and tell you what time to arrive, where to go, and when to stop eating and drinking. Fill any prescriptions Dr. Kim gave you before surgery, so you do not need to stop at a pharmacy on the way home."),
+            ("Arrival and check-in", "Enter through the main entrance at 210 East 64th Street. A registrar checks your ID, insurance, and payment. Your support person gets text updates when you go into the operating room, reach recovery, and are ready for visitors."),
+            ("Getting ready", "You change into a gown. A nurse checks your vital signs and reviews your medicines, so bring your medicine list. You meet your anesthesiologist, Dr. Kim marks the surgery site, and you sign the consent form."),
+            ("Surgery", "The operating room is kept cool, and warm blankets are provided. Your team watches you the whole time."),
+            ("Recovery", "Nurses monitor you and offer light snacks and drinks. Your support person can join you once you are settled. You go home when you are alert, eating and drinking, and your pain and nausea are under control, with written instructions."),
+            ("At home", "An automated call checks on you about 24 hours later. Make sure your follow-up visit with Dr. Kim is scheduled."),
+        ],
+        "meeth_faq": "MEETH frequently asked questions (PDF)",
+        "bill_h": "Your bills after surgery",
+        "bill_p": "You or your insurance will usually get three separate bills: one from the hospital, one from Dr. Kim, and one from anesthesia. For questions about a bill, call the number printed on that bill.",
+        "bill_cs": "Northwell billing customer service: <a href=\"tel:+18882144065\">(888) 214-4065</a>, Monday to Thursday 9 AM to 8 PM, Friday 9 AM to 5 PM. Ask about payment plans or financial assistance if you cannot pay in full.",
         "where_h": "Where Dr. Kim operates", "where_p": "Your surgery will be at a Northwell hospital in Manhattan. The office will confirm which one.", "where_a": "Hospital addresses, maps, and subway",
         "dir": "Directions",
         "k6": "Forms", "h6": "Download the forms",
@@ -157,11 +175,27 @@ C = {
         "call": "Llamar", "site": "Sitio web",
         "k5": "Día de la cirugía", "h5": "Qué esperar ese día",
         "day": [
-            ("Qué ponerse y qué traer", "Use una camisa holgada con mangas anchas o con botones. Quítese los anillos y las joyas de la mano que van a operar. Traiga su identificación, su tarjeta del seguro y una lista de sus medicamentos. Deje los objetos de valor en casa."),
+            ("Qué ponerse y qué traer", "Use una camisa holgada con mangas anchas o con botones. Quítese los anillos y las joyas de la mano que van a operar. Quítese el esmalte y las uñas acrílicas o de gel antes de venir, porque dificultan el monitoreo. Traiga su identificación, su tarjeta del seguro y una lista de sus medicamentos. Deje los objetos de valor en casa."),
             ("Su equipo de anestesia", "Un anestesiólogo lo verá, le preguntará sobre su salud, sus medicamentos, sus alergias y cualquier problema anterior con la anestesia, y responderá sus preguntas."),
             ("Anestesia para la cirugía de mano", "La mayoría de las cirugías de mano se hacen con un bloqueo nervioso que adormece el brazo, a menudo con medicamento por vía intravenosa para ayudarlo a relajarse. Algunos procedimientos usan solo anestesia local y otros usan anestesia general. Su equipo lo planeará con usted."),
             ("Al despertar", "Pueden presentarse náuseas, dolor de garganta, boca seca o picazón, que por lo general pasan rápido. Un bloqueo nervioso puede mantener el brazo adormecido por muchas horas, así que protéjalo y empiece su medicamento para el dolor como se le indique antes de que se pase el efecto."),
         ],
+        "meeth_tag": "Cirugía en MEETH",
+        "meeth_h": "Si su cirugía es en Manhattan Eye, Ear &amp; Throat Hospital",
+        "meeth_p": "Así es el día en el centro de cirugía ambulatoria de MEETH, paso a paso.",
+        "meeth_addr": "210 East 64th Street, New York, NY 10065",
+        "meeth": [
+            ("El día hábil anterior", "Una enfermera lo llama para repasar su salud y decirle a qué hora llegar, adónde ir y cuándo dejar de comer y beber. Surta antes de la cirugía las recetas que le dio el Dr. Kim, para no tener que pasar por la farmacia al volver a casa."),
+            ("Llegada y registro", "Entre por la entrada principal en 210 East 64th Street. Un registrador revisa su identificación, su seguro y el pago. Su acompañante recibe mensajes de texto cuando usted entra al quirófano, llega a recuperación y puede recibir visitas."),
+            ("Preparación", "Se cambia a una bata. Una enfermera toma sus signos vitales y revisa sus medicamentos, así que traiga su lista de medicamentos. Conoce a su anestesiólogo, el Dr. Kim marca el sitio de la cirugía y usted firma el consentimiento."),
+            ("Cirugía", "El quirófano se mantiene fresco y le dan mantas calientes. Su equipo lo vigila todo el tiempo."),
+            ("Recuperación", "Las enfermeras lo vigilan y le ofrecen bocadillos y bebidas ligeras. Su acompañante puede estar con usted cuando esté instalado. Se va a casa cuando está alerta, come y bebe, y el dolor y las náuseas están controlados, con instrucciones por escrito."),
+            ("En casa", "Una llamada automática le pregunta cómo está unas 24 horas después. Asegúrese de tener programada su cita de seguimiento con el Dr. Kim."),
+        ],
+        "meeth_faq": "Preguntas frecuentes de MEETH (PDF, en inglés)",
+        "bill_h": "Sus facturas después de la cirugía",
+        "bill_p": "Usted o su seguro normalmente recibirán tres facturas separadas: una del hospital, una del Dr. Kim y una de anestesia. Si tiene preguntas sobre una factura, llame al número impreso en esa factura.",
+        "bill_cs": "Servicio al cliente de facturación de Northwell: <a href=\"tel:+18882144065\">(888) 214-4065</a>, de lunes a jueves de 9 a. m. a 8 p. m. y viernes de 9 a. m. a 5 p. m. Pregunte por planes de pago o ayuda financiera si no puede pagar el total.",
         "where_h": "Dónde opera el Dr. Kim", "where_p": "Su cirugía será en un hospital de Northwell en Manhattan. La oficina le confirmará cuál.", "where_a": "Direcciones, mapas y metro de los hospitales",
         "dir": "Cómo llegar",
         "k6": "Formularios", "h6": "Descargue los formularios",
@@ -222,6 +256,8 @@ def build(header, footer, plaus):
             f'<a class="im-dir" href="{u}" target="_blank" rel="noopener">{c["site"]} &#8599;</a></div></div>'
             for n, p, note, u in ESCORTS)
         day = "".join(f'<div class="fx-tx"><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div>' for h, p in c["day"])
+        meeth = "".join(f'<li><span class="bs-fn">{i + 1}</span><div><h4>{html.escape(h)}</h4><p>{html.escape(p)}</p></div></li>'
+                        for i, (h, p) in enumerate(c["meeth"]))
         forms = "".join(
             f'<a class="bs-form" href="{PDF}{f}" target="_blank" rel="noopener"><span class="bs-pdf">{c["pdf"]}</span>'
             f'<span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span><span class="arr">&#8599;</span></a>'
@@ -286,6 +322,11 @@ def build(header, footer, plaus):
       <p class="kicker"><b>05</b> / {c["k5"]}</p>
       <h2>{html.escape(c["h5"])}</h2>
       <div class="fx-tx-grid bs-day">{day}</div>
+      <div class="bs-hosp"><span class="bs-badge">{c["meeth_tag"]}</span><h3>{c["meeth_h"]}</h3><p class="bs-p">{c["meeth_p"]}</p>
+        <address>{c["meeth_addr"]}</address>
+        <ol class="bs-flow">{meeth}</ol>
+        <div class="im-act"><a class="im-dir" href="{maps("210 E 64th St New York NY 10065")}" target="_blank" rel="noopener">{c["dir"]} &#8599;</a><a class="im-dir" href="https://meeth.northwell.edu/sites/northwell.edu/files/2023-03/frequently-asked-questions-MEETH.pdf" target="_blank" rel="noopener">{c["meeth_faq"]} &#8599;</a></div></div>
+      <div class="bs-bill"><h3>{c["bill_h"]}</h3><p>{html.escape(c["bill_p"])}</p><p>{c["bill_cs"]}</p></div>
       <div class="bs-where"><h3>{c["where_h"]}</h3><p>{c["where_p"]} <a class="textlink" href="/contact.html#hospitals">{c["where_a"]} &rarr;</a></p></div>
     </div>
   </section>
