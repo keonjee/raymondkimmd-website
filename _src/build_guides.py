@@ -245,7 +245,7 @@ def url(section, slug, lang):
 # Search-result title suffix for condition and fracture pages (Dr. Kim prefers "hand, wrist, and upper extremity surgeon")
 SEO_SUFFIX = {"en": "NYC Hand, Wrist, and Upper Extremity Surgeon, Raymond Y. Kim, MD",
               "es": "Cirujano de mano, muñeca y extremidad superior en Nueva York, Raymond Y. Kim, MD",
-              "ko": "뉴욕 손, 손목, 상지 수부외과 전문의 Raymond Y. Kim, MD"}
+              "ko": "뉴욕 맨해튼 손, 손목 수부외과 전문의 Raymond Y. Kim, MD"}
 SEO_DESC = {"en": " Diagnosis and treatment with hand, wrist, and upper extremity surgeon Dr. Raymond Y. Kim, Northwell Health, in Manhattan and Brooklyn.",
             "es": " Diagnóstico y tratamiento con el Dr. Raymond Y. Kim, cirujano de mano, muñeca y extremidad superior de Northwell Health, en Manhattan y Brooklyn.",
             "ko": " 맨해튼과 브루클린에서 Northwell Health 손, 손목, 상지 수부외과 전문의 Dr. Raymond Y. Kim의 진단과 치료."}

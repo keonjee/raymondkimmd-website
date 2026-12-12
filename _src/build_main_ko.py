@@ -20,11 +20,11 @@ BASE = "https://raymondkimmd.com"
 PAGES = ["index", "about", "conditions", "contact", "patients"]
 
 HEAD = {
-    "index": ("뉴욕 손, 손목, 상지 수부외과 전문의 | Raymond Y. Kim, MD",
+    "index": ("뉴욕 맨해튼 손, 손목 수부외과 전문의 | Raymond Y. Kim, MD",
               "Dr. Raymond Y. Kim은 Northwell Health의 수부 및 상지 전임의(펠로우) 과정을 수료한 손, 손목, 상지 수부외과 전문의로, 맨해튼 Columbus Circle과 Downtown Brooklyn에서 진료합니다. 골절, 스포츠 손상, 손목터널 증후군, 관절염을 치료합니다."),
-    "about": ("Dr. Raymond Y. Kim 소개 | 뉴욕 손, 손목, 상지 수부외과 전문의",
+    "about": ("Dr. Raymond Y. Kim 소개 | 뉴욕 맨해튼 손, 손목 수부외과 전문의",
               "Northwell Health Lenox Hill Hospital의 수부 및 상지 전임의 과정을 수료한 수부외과 전문의 Dr. Raymond Y. Kim의 약력, 학력과 수련, 수상, 연구."),
-    "conditions": ("손과 손목 골절, 스포츠 손상, 손목터널 증후군 | 뉴욕 손, 손목, 상지 수부외과 전문의 Raymond Y. Kim, MD",
+    "conditions": ("손과 손목 골절, 스포츠 손상, 손목터널 증후군 | 뉴욕 맨해튼 손, 손목 수부외과 전문의 Raymond Y. Kim, MD",
                    "손목 골절, 주상골과 손가락 골절, 스키어 엄지, 인대 파열, 손목터널 증후군, 엄지 관절염, 드퀘르벵 건초염. 맨해튼과 브루클린의 수부외과 전문의 Dr. Raymond Y. Kim이 치료합니다."),
     "contact": ("진료 예약과 오시는 길 | Raymond Y. Kim, MD",
                 "맨해튼 Columbus Circle이나 Downtown Brooklyn에서 수부외과 전문의 Dr. Raymond Y. Kim에게 진료를 예약하세요. 전화 (718) 208-1440."),
