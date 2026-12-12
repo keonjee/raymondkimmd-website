@@ -183,10 +183,12 @@ def card(c, row):
 
 
 def build(header, footer, plaus):
+    import ko_imaging
+    C["ko"] = ko_imaging.KO  # Korean text lives in _src/ko_imaging.py
     import build_guides as bg
     written = []
     for lang, c in C.items():
-        other = "es" if lang == "en" else "en"
+        other = "es" if lang == "en" else "en"  # any other version works for the switcher
         alt = C[other]["path"]
         steps = "".join(f'<div class="fx-step"><span class="im-step-i">{STEP_ICON[i]}</span><span class="num">0{i + 1}</span><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div>' for i, (h, p) in enumerate(c["steps"]))
         mn = "".join(card(c, r) for r in MANHATTAN)

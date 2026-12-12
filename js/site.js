@@ -4,7 +4,8 @@ document.querySelectorAll('.menu-toggle').forEach(function (btn) {
     var nav = document.getElementById('nav');
     var open = nav.classList.toggle('open');
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    btn.textContent = open ? 'Close' : 'Menu';
+    var ko = document.documentElement.lang === 'ko';
+    btn.textContent = open ? (ko ? '닫기' : 'Close') : (ko ? '메뉴' : 'Menu');
   });
 });
 

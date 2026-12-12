@@ -56,6 +56,27 @@ LABELS = {
         "ucl_title": "LCU roto (pulgar del esquiador)", "ucl_torn": "Ligamento|roto",
         "ucl_cap": "El ligamento colateral cubital (LCU) está en el lado interno del nudillo del pulgar, hacia el dedo índice. Mantiene el pulgar estable al hacer pinza. Cuando el pulgar se fuerza hacia afuera, como en una caída sosteniendo un bastón de esquí, el ligamento puede romperse.",
     },
+    "ko": {
+        "normal": "정상", "radius": "요골", "ulna": "척골", "carpals": "손목뼈",
+        "thumb_side": "엄지 쪽",
+        "dr_title": "원위 요골 골절", "dr_break": "요골 끝부분|근처 골절",
+        "dr_cap": "요골은 엄지 쪽에 있는 더 큰 아래팔뼈입니다. 원위 요골 골절은 이 뼈의 손목 쪽 끝 근처가 부러진 것으로, 손을 짚으며 넘어진 뒤에 자주 생깁니다.",
+        "phalanges": "지골|(손가락뼈)", "metacarpals": "중수골|(손바닥뼈)",
+        "hf_title": "흔한 골절 부위", "mc_fx": "중수골|골절", "ph_fx": "지골|골절",
+        "hf_cap": "손가락마다 작은 뼈(지골)가 세 개씩 있고 엄지에는 두 개가 있습니다. 중수골은 손바닥을 이룹니다. 이 뼈들 중 어디든 부러질 수 있으며, 새끼손가락 중수골 골절(\"복서 골절\")이 가장 흔한 골절 중 하나입니다.",
+        "scaphoid": "주상골", "lunate": "월상골", "sc_title": "주상골 허리 골절",
+        "waist": "허리|골절", "prox": "근위극", "dist": "원위극",
+        "sc_cap": "주상골은 엄지 아래쪽에 있는 작고 휘어진 손목뼈입니다. 대부분 가운데 부분, 즉 허리에서 부러집니다. 혈액이 먼 쪽 끝에서 들어오기 때문에 일부 골절은 천천히 붙습니다.",
+        "ext": "신전건|(펴는 힘줄)", "tipbone": "손끝뼈",
+        "soft_title": "힘줄형 망치 손가락", "bony_title": "골성 망치 손가락",
+        "torn": "끊어진|힘줄", "frag": "떨어져 나간|작은 뼛조각",
+        "mf_cap": "힘줄형 망치 손가락은 손끝을 펴는 힘줄이 끊어진 것입니다. 골성 망치 손가락은 힘줄은 붙어 있지만 작은 뼛조각이 떨어져 나간 것입니다. 어느 경우든 손끝이 처집니다.",
+        "tfcc": "TFCC|(연골 쿠션)", "triq": "삼각골", "tf_title": "TFCC 파열", "tear": "파열",
+        "tf_cap": "삼각섬유연골복합체(TFCC)는 손목의 새끼손가락 쪽, 척골과 손목뼈 사이에 있는 연골과 인대로 된 쿠션입니다. 손목의 충격을 흡수하고 안정시킵니다. 파열되면 손목을 비틀 때 통증과 딸깍거림이 생길 수 있습니다.",
+        "mcb": "중수골", "pp": "근위|지골", "ucl": "UCL|(인대)", "index_side": "검지 쪽",
+        "ucl_title": "UCL 파열 (스키어 엄지)", "ucl_torn": "끊어진|인대",
+        "ucl_cap": "척측 측부인대(UCL)는 엄지 마디의 안쪽, 검지를 향한 쪽에 있습니다. 물건을 집을 때 엄지를 안정시킵니다. 스키 폴을 잡은 채 넘어질 때처럼 엄지가 바깥으로 꺾이면 이 인대가 끊어질 수 있습니다.",
+    }
 }
 
 

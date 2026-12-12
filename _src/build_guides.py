@@ -67,19 +67,45 @@ T = {
         "print": "Hoja para imprimir (PDF, en inglés)",
         "fx_h": "¿Fractura nueva?", "fx_p": "Cómo conseguir una cita rápida para una fractura, qué traer y cuándo ir a emergencias.", "fx_a": "Atención de fracturas",
     },
+    "ko": {
+        "lang": "ko", "other": "en", "switch": "English", "switch_label": "Read in English",
+        "res": "환자 자료", "cond_hub": "흔한 손과 손목 질환",
+        "rec_hub": "수술 후 관리와 자가 관리", "surgery": "수술 후", "selfcare": "자가 관리 안내",
+        "related": "관련 자료", "questions": "궁금한 점이 있으신가요?",
+        "q_text": "진료실 <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>으로 전화해 주십시오. 응급 상황에서는 911에 전화하십시오.",
+        "top_c": "<strong>일반적인 정보입니다.</strong> 환자마다 상태가 다릅니다. 진단과 치료 계획은 각자의 진찰, 병력, 영상 검사 결과에 따라 정해지므로 여기 있는 내용이 모두 해당되지 않을 수 있습니다. 궁금한 점이나 걱정되는 점이 있으시면 진료실 <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>으로 전화해 주십시오.",
+        "top_r": "<strong>일반적인 안내입니다.</strong> 수술과 회복 과정은 사람마다 다릅니다. 항상 Dr. Kim과 의료진이 드린 구체적인 지시를 따르십시오. 그 지시는 여기 적힌 내용과 다를 수 있습니다. 궁금한 점이나 걱정되는 점이 있으시면 진료실 <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>으로 전화해 주십시오.",
+        "disclaimer": "이 안내문은 질환이나 회복 과정을 이해하는 데 도움을 드리기 위한 일반적인 정보입니다. Dr. Kim과 의료진이 드리는 구체적인 지시를 대신하지 않습니다.",
+        "cond_intro": "Dr. Kim이 가장 많이 치료하는 손, 손목, 상지 질환을 쉬운 말로 설명한 안내문입니다. 어떤 질환인지, 흔한 증상, 치료 방법을 알려 드립니다.",
+        "rec_intro": "수술 후 예상되는 과정과 집에서 스스로 관리하는 방법입니다. 항상 Dr. Kim과 의료진에게 받은 구체적인 지시를 따르십시오.",
+        "read": "안내문 보기", "eyebrow": "환자 자료", "cond_eyebrow": "질환 안내",
+        "groups": {"Fractures": "골절", "Sports Injuries & Ligaments": "스포츠 손상과 인대",
+                   "Nerve Compression": "신경 압박", "Arthritis": "관절염", "Tendons & Cysts": "힘줄과 낭종"},
+        "back_cond": "모든 질환 안내", "back_rec": "모든 회복 안내",
+        "ex_hub": "가정 운동", "ex_eyebrow": "가정 운동", "back_ex": "모든 가정 운동",
+        "ex_intro": "손과 손목이 굳지 않도록 집에서 할 수 있는 간단한 운동입니다. Dr. Kim이 하라고 한 경우에만 하십시오.",
+        "top_e": "<strong>Dr. Kim이 하라고 한 경우에만 이 운동을 하십시오.</strong> 이것은 일반적인 안내이며, Dr. Kim이 환자분의 부상이나 수술에 맞게 바꿀 수 있습니다. 어떤 부상과 수술은 일정 기간 특정 동작을 피해야 합니다. 통증이나 저림이 있거나 궁금한 점이나 걱정되는 점이 있으시면 진료실 <a href=\"tel:+17182081440\" class=\"plausible-event-name=Call\">(718) 208-1440</a>으로 전화해 주십시오.",
+        "print": "인쇄용 안내문 (PDF, 영어)",
+        "fx_h": "새로 골절되셨나요?", "fx_p": "골절 진료를 빨리 받는 방법, 가져올 것, 응급실에 가야 할 때를 안내합니다.", "fx_a": "골절 진료",
+    },
 }
 PHOTOS = {
     "tendon-glides": [
         ("tendon-glide-1-straight.jpg", {"en": ("Straight", "Point your fingers straight up, held together."),
-                                         "es": ("Recto", "Estire los dedos hacia arriba, juntos.")}),
+                                         "es": ("Recto", "Estire los dedos hacia arriba, juntos."),
+                                         "ko": ("곧게 펴기", "손가락을 모은 채 위로 곧게 펴십시오.")}),
         ("tendon-glide-2-hook.jpg", {"en": ("Hook", "Keep the big knuckles straight and curl the middle and end joints down, like a hook."),
-                                     "es": ("Gancho", "Mantenga rectos los nudillos grandes y doble las articulaciones media y de la punta, como un gancho.")}),
+                                     "es": ("Gancho", "Mantenga rectos los nudillos grandes y doble las articulaciones media y de la punta, como un gancho."),
+                                     "ko": ("갈고리", "손가락 뿌리 관절은 편 채로 가운데 관절과 끝마디 관절을 갈고리 모양으로 구부리십시오.")}),
         ("tendon-glide-3-shelf.jpg", {"en": ("Shelf", "Bend only at the big knuckles, keeping the fingers straight, like a tabletop."),
-                                      "es": ("Mesa", "Doble solo los nudillos grandes, con los dedos rectos, como una mesa.")}),
+                                      "es": ("Mesa", "Doble solo los nudillos grandes, con los dedos rectos, como una mesa."),
+                                      "ko": ("탁자", "손가락은 편 채로 손가락 뿌리 관절만 구부려 탁자 모양을 만드십시오.")}),
         ("tendon-glide-4-straight-fist.jpg", {"en": ("Straight fist", "Bend the big knuckles and middle joints so the fingertips touch the base of the palm. Keep the end joints straight."),
-                                              "es": ("Puño recto", "Doble los nudillos grandes y las articulaciones medias para que las puntas toquen la base de la palma. Mantenga rectas las articulaciones de la punta.")}),
+                                              "es": ("Puño recto", "Doble los nudillos grandes y las articulaciones medias para que las puntas toquen la base de la palma. Mantenga rectas las articulaciones de la punta."),
+                                              "ko": ("곧은 주먹", "손가락 뿌리 관절과 가운데 관절을 구부려 손끝이 손바닥 아래쪽에 닿게 하십시오. 끝마디 관절은 펴 두십시오.")}),
         ("tendon-glide-5-full-fist.jpg", {"en": ("Full fist", "Curl all the joints into a full, comfortable fist."),
-                                          "es": ("Puño completo", "Doble todas las articulaciones y cierre la mano en un puño completo y cómodo.")}),
+                                          "es": ("Puño completo", "Doble todas las articulaciones y cierre la mano en un puño completo y cómodo."),
+                                          "ko": ("완전한 주먹", "모든 관절을 구부려 편안하게 주먹을 꽉 쥐십시오.")}),
     ],
 }
 
@@ -96,6 +122,11 @@ XRAYS = {
                ["Radiografía de una muñeca fracturada, vista de frente", "Radiografía de una muñeca fracturada, vista lateral con el hueso inclinado hacia atrás",
                 "Radiografía de la muñeca después de la cirugía con placa y tornillos, vista de frente", "Radiografía de la muñeca después de la cirugía con placa y tornillos, vista lateral"],
                "Un paciente del Dr. Kim. Imágenes sin datos de identificación, mostradas con el permiso del paciente. Los resultados pueden variar."),
+        "ko": ("수술 전후", "수술 전", "부상 당시 X-ray", "수술 후", "손바닥 쪽 금속판과 나사",
+               "정면", "측면",
+               ["부러진 손목의 X-ray, 정면", "부러진 손목의 X-ray, 뼈가 뒤로 기울어진 측면",
+                "금속판과 나사로 수술한 후의 손목 X-ray, 정면", "금속판과 나사로 수술한 후의 손목 X-ray, 측면"],
+               "Dr. Kim의 실제 환자입니다. 개인 정보를 제거한 영상이며 환자의 허락을 받아 게시했습니다. 결과는 사람마다 다를 수 있습니다."),
         "files": ["case-dr-pre-pa.jpg", "case-dr-pre-lat.jpg", "case-dr-post-pa.jpg", "case-dr-post-lat.jpg"],
     },
 }
@@ -126,9 +157,10 @@ def photos(name, lang):
 GROUP_ORDER = ["Fractures", "Sports Injuries & Ligaments", "Nerve Compression", "Arthritis", "Tendons & Cysts"]
 
 
-def shell():
-    """Header and footer taken from patients.html, with links made site-absolute."""
-    s = open(os.path.join(ROOT, "patients.html")).read()
+def shell(lang="en"):
+    """Header and footer taken from patients.html (patients-ko.html for Korean), with links made site-absolute."""
+    src = "patients-ko.html" if lang == "ko" else "patients.html"
+    s = open(os.path.join(ROOT, src)).read()
     head_end = s.index("<main")
     foot_start = s.index("</main>")
     header = s[s.index("<body"):head_end]
@@ -137,7 +169,7 @@ def shell():
         x = re.sub(r'(href|src)="(?!https?:|tel:|mailto:|#|/)([^"]+)"', r'\1="/\2"', x)
         return x
     header = absol(header).replace(' aria-current="page"', "")
-    header = header.replace('<a class="dd-top" href="/patients.html">', '<a class="dd-top" href="/patients.html" aria-current="page">')
+    header = header.replace(f'<a class="dd-top" href="/{src}">', f'<a class="dd-top" href="/{src}" aria-current="page">')
     head = s[:s.index("<body")]
     plaus = head[head.index("<!-- Privacy-friendly analytics"):head.index("</head>")]
     return header, absol(footer), plaus
@@ -194,28 +226,54 @@ def render_body(body, lang="en"):
     return "\n".join(out)
 
 
+LANG_NAMES = {"en": "English", "es": "Español", "ko": "한국어"}
+LANG_READ = {"en": "Read in English", "es": "Leer en español", "ko": "한국어로 보기"}
+SFX = {"en": "", "es": "index-es.html", "ko": "index-ko.html"}
+
+
+def lang_paths(path):
+    """Every language version of a page, from any one of its paths."""
+    base = re.sub(r"index(-[a-z]+)?\.html$", "", path)
+    return {l: base + s for l, s in SFX.items()}
+
+
 def url(section, slug, lang):
     p = f"/patient-resources/{section}/" + (f"{slug}/" if slug else "")
-    return p + ("index-es.html" if lang == "es" else "")
+    return p + SFX[lang]
 
 
 # Search-result title suffix for condition and fracture pages (Dr. Kim prefers "hand, wrist, and upper extremity surgeon")
 SEO_SUFFIX = {"en": "NYC Hand, Wrist, and Upper Extremity Surgeon, Raymond Y. Kim, MD",
-              "es": "Cirujano de mano, muñeca y extremidad superior en Nueva York, Raymond Y. Kim, MD"}
+              "es": "Cirujano de mano, muñeca y extremidad superior en Nueva York, Raymond Y. Kim, MD",
+              "ko": "뉴욕 손, 손목, 상지 수부외과 전문의 Raymond Y. Kim, MD"}
 SEO_DESC = {"en": " Diagnosis and treatment with hand, wrist, and upper extremity surgeon Dr. Raymond Y. Kim, Northwell Health, in Manhattan and Brooklyn.",
-            "es": " Diagnóstico y tratamiento con el Dr. Raymond Y. Kim, cirujano de mano, muñeca y extremidad superior de Northwell Health, en Manhattan y Brooklyn."}
+            "es": " Diagnóstico y tratamiento con el Dr. Raymond Y. Kim, cirujano de mano, muñeca y extremidad superior de Northwell Health, en Manhattan y Brooklyn.",
+            "ko": " 맨해튼과 브루클린에서 Northwell Health 손, 손목, 상지 수부외과 전문의 Dr. Raymond Y. Kim의 진단과 치료."}
+
+
+_KO_SHELL = {}
 
 
 def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, plaus, seo=False, ld=None):
     L = T[lang]
     suffix = SEO_SUFFIX[lang]
-    if "NYC" in title or "Nueva York" in title:  # don't repeat the city
-        suffix = suffix.replace("NYC ", "").replace(" en Nueva York", "")
+    if "NYC" in title or "Nueva York" in title or "뉴욕" in title:  # don't repeat the city
+        suffix = suffix.replace("NYC ", "").replace(" en Nueva York", "").replace("뉴욕 ", "")
     head_title = f"{html.escape(title)} | {html.escape(suffix)}" if seo else f"{html.escape(title)} | Raymond Y. Kim, MD"
     ld_tag = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n") if ld else ""
-    alt_lang = L["other"]
-    en_path = canon_path if lang == "en" else alt_path
-    es_path = canon_path if lang == "es" else alt_path
+    lp = lang_paths(canon_path)
+    if lang == "ko":  # Korean header, footer and links to the Korean main pages
+        if "ko" not in _KO_SHELL:
+            _KO_SHELL["ko"] = shell("ko")[:2]
+        header, footer = _KO_SHELL["ko"]
+        body_html = re.sub(r'href="/(about|conditions|contact|patients)\.html', r'href="/\1-ko.html', body_html)
+    # top-bar language switch: English and Spanish pages offer Korean, Korean pages offer English
+    from langpick import lang_pick
+    header = re.sub(r'<div class="lang-pick">.*?</div>', lambda m: lang_pick(lp["en"], lp["ko"], lang), header, count=1, flags=re.S)
+    hreflang = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{p}">' for l, p in lp.items())
+    fonts = "family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600"
+    if lang == "ko":
+        fonts += "&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;600"
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -224,8 +282,7 @@ def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, pla
 <title>{head_title}</title>
 <meta name="description" content="{html.escape(desc, quote=True)}">
 <link rel="canonical" href="{BASE}{canon_path}">
-<link rel="alternate" hreflang="en" href="{BASE}{en_path}">
-<link rel="alternate" hreflang="es" href="{BASE}{es_path}">
+{hreflang}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Raymond Y. Kim, MD, MS">
 <meta property="og:title" content="{html.escape(title, quote=True)}">
@@ -234,7 +291,7 @@ def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, pla
 <meta property="og:image" content="{BASE}/images/headshot.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/site.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -251,8 +308,11 @@ def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, pla
 
 
 def lang_switch(lang, alt_path):
-    L = T[lang]
-    return f'<a class="lang-switch" href="{alt_path}" hreflang="{L["other"]}" lang="{L["other"]}" aria-label="{L["switch_label"]}">{L["switch"]}</a>'
+    """Links to the page's other language versions (alt_path can be any version's path)."""
+    lp = lang_paths(alt_path)
+    links = "".join(f'<a class="lang-switch" href="{lp[l]}" hreflang="{l}" lang="{l}" aria-label="{LANG_READ[l]}">{LANG_NAMES[l]}</a>'
+                    for l in SFX if l != lang)
+    return f'<div class="lang-switches">{links}</div>'
 
 
 def load(lang, section):
@@ -264,6 +324,8 @@ def load(lang, section):
 
 
 def build():
+    import build_main_ko
+    main_ko = build_main_ko.build()  # Korean main pages first: Korean guide pages borrow their header and footer
     header, footer, plaus = shell()
     data = {lang: {sec: load(lang, sec) for sec in ("conditions", "recovery", "exercises")} for lang in T}
     written = []
@@ -288,7 +350,7 @@ def build():
                     eyebrow = L["cond_eyebrow"] if sec == "conditions" else (L["surgery"] if meta.get("group") == "surgery" else L["selfcare"])
                 fx_box = ""
                 if meta.get("group") == "Fractures" or slug in ("distal-radius-orif", "hand-fracture-fixation", "scaphoid-fixation", "cast-splint-care"):
-                    fx_path = "/fracture-care/" + ("index-es.html" if lang == "es" else "")
+                    fx_path = "/fracture-care/" + SFX[lang]
                     fx_box = f'<div class="side-box fx-side"><h4>{L["fx_h"]}</h4><p>{L["fx_p"]}</p><a class="textlink" href="{fx_path}">{L["fx_a"]} &rarr;</a></div>\n        '
                 body_html = f"""  <section class="page-hero guide-hero">
     <div class="wrap">
@@ -375,7 +437,7 @@ def build():
     written += build_braces.build(header, footer, plaus)
     # sitemap
     today = datetime.date.today().isoformat()
-    core = ["/", "/about.html", "/conditions.html", "/patients.html", "/contact.html"]
+    core = ["/", "/about.html", "/conditions.html", "/patients.html", "/contact.html"] + main_ko
     urls = "".join(f"  <url><loc>{BASE}{p}</loc><lastmod>{today}</lastmod></url>\n" for p in core + sorted(written))
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")

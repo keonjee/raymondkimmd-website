@@ -1122,3 +1122,29 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .bs-locmap.loc-map { margin: 0; height: 100%; min-height: 220px; aspect-ratio: auto; border: 1px solid var(--gold); border-radius: 14px; overflow: hidden; }
 .bs-locmap iframe { width: 100%; height: 100%; border: 0; display: block; }
 @media (max-width: 860px) { .bs-locrow { grid-template-columns: 1fr; } .bs-locmap.loc-map { min-height: 0; aspect-ratio: 16 / 10; } }
+
+/* Language links (English / Español / 한국어) on guide pages */
+.lang-switches { display: flex; flex-wrap: wrap; gap: 8px; }
+/* Korean pages: Hangul fallbacks for the Latin fonts, and no mid-word line breaks */
+html[lang="ko"] { --serif: "Cormorant Garamond", "Noto Serif KR", Georgia, serif; --sans: "Inter", "Noto Sans KR", system-ui, sans-serif; }
+html[lang="ko"] main { word-break: keep-all; overflow-wrap: anywhere; }
+html[lang="ko"] .page-hero h1 { line-height: 1.2; }
+html[lang="ko"] main .eyebrow, html[lang="ko"] main .kicker, html[lang="ko"] main .bs-when, html[lang="ko"] main .bs-fstep { letter-spacing: .06em; }
+
+/* Language switch in the top bar: EN (US flag) | 한국어 (Korean flag) */
+.topbar .wrap { align-items: center; }
+.topbar .wrap > span:nth-child(2) { margin-left: auto; }
+.lang-pick { display: inline-flex; gap: 6px; margin-left: 16px; flex-shrink: 0; }
+.topbar a.lp { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 7px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; text-transform: none; letter-spacing: .04em; white-space: nowrap; line-height: 1.2; }
+.topbar a.lp .flag { height: 11px; width: auto; display: block; border-radius: 1.5px; box-shadow: 0 0 0 .5px rgba(255,255,255,.5); }
+.topbar a.lp .flag-us { width: 21px; } .topbar a.lp .flag-kr { width: 17px; }
+.topbar a.lp:hover { border-color: #fff; background: rgba(255,255,255,.1); }
+.topbar a.lp[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+@media (max-width: 860px) { .topbar .wrap > span:nth-child(2) { margin-left: 0; } .lang-pick { margin-left: auto; } }
+@media (max-width: 400px) { .topbar a.lp { padding: 3px 8px 3px 6px; gap: 5px; } .lang-pick { gap: 4px; } }
+html[lang="ko"] .topbar { letter-spacing: .06em; }
+html[lang="ko"] .brand .sub { font-size: 14px; letter-spacing: .08em; font-weight: 500; }
+@media (max-width: 620px) { html[lang="ko"] .brand .sub { font-size: 12.5px; letter-spacing: .04em; } }
+@media (max-width: 360px) { html[lang="ko"] .brand .sub { font-size: 11.5px; letter-spacing: .02em; } }
+html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
+.guide-top { row-gap: 12px; margin-bottom: 14px; }

@@ -3,7 +3,7 @@
 
 Called from build_guides.build(), which passes the shared header/footer and adds the URLs to the sitemap.
 """
-import html, json, os
+import html, json, os, re
 
 C = {
     "en": {
@@ -152,11 +152,13 @@ SECT = {"conditions": "conditions", "recovery": "recovery"}
 
 
 def build(header, footer, plaus):
+    import ko_fracture_care
+    C["ko"] = ko_fracture_care.KO  # Korean text lives in _src/ko_fracture_care.py
     import build_guides as bg
     root = bg.ROOT
     written = []
     for lang, c in C.items():
-        other = "es" if lang == "en" else "en"
+        other = "es" if lang == "en" else "en"  # any other version works for the switcher
         alt = C[other]["path"]
         u = lambda sec, slug: bg.url(sec, slug, lang)
         steps = "".join(f'<div class="fx-step"><span class="num">0{i + 1}</span><h3>{h}</h3><p>{p}</p></div>' for i, (h, p) in enumerate(c["steps"]))
@@ -256,7 +258,8 @@ def build(header, footer, plaus):
         doc = bg.page(lang, c["title"], c["desc"], canon, alt_path, body, header, footer, plaus, seo=True)
         doc = doc.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
         # Mark "Conditions" as the current section in the nav
-        doc = doc.replace(' aria-current="page"', "").replace('<a class="dd-top" href="/conditions.html">', '<a class="dd-top" href="/conditions.html" aria-current="page">', 1)
+        doc = doc.replace(' aria-current="page"', "")
+        doc = re.sub(r'<a class="dd-top" href="(/conditions(?:-ko)?\.html)">', r'<a class="dd-top" href="\1" aria-current="page">', doc, count=1)
         out = os.path.join(root, canon.lstrip("/"))
         if out.endswith("/"):
             out += "index.html"

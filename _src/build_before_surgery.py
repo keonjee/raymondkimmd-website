@@ -246,15 +246,15 @@ def maps(q):
 
 
 def table(rows, th, lang):
+    import ko_before_surgery as kb
     i = 2 if lang == "en" else 3
     ES = {"(extended release)": "(liberación prolongada)", "(immediate release)": "(liberación inmediata)", "(injection)": "(inyección)",
           "(pill)": "(pastilla)", "(and with metformin)": "(y con metformina)", "(and combinations)": "(y combinaciones)"}
     def tr(g):
-        if lang == "es":
-            for k, v in ES.items():
-                g = g.replace(k, v)
+        for k, v in {"es": ES, "ko": kb.GENERIC}.get(lang, {}).items():
+            g = g.replace(k, v)
         return g
-    body = "".join(f"<tr><td>{html.escape(tr(g))}</td><td>{html.escape(b)}</td><td><strong>{r[i]}</strong></td></tr>" for r in rows for g, b in [(r[0], r[1])])
+    body = "".join(f"<tr><td>{html.escape(tr(g))}</td><td>{html.escape(b)}</td><td><strong>{kb.STOP[r[2]] if lang == 'ko' else r[i]}</strong></td></tr>" for r in rows for g, b in [(r[0], r[1])])
     return (f'<div class="bs-table"><table><thead><tr><th>{th[0]}</th><th>{th[1]}</th><th>{th[2]}</th></tr></thead>'
             f"<tbody>{body}</tbody></table></div>")
 
@@ -283,10 +283,13 @@ MOON_ICON = _svg('<path d="M24 19A10 10 0 0 1 13 6a11 11 0 1 0 11 13z"/><path d=
 HOSP_ICON = _svg('<path d="M4 28h24"/><rect x="7" y="8" width="18" height="20"/><path d="M16 11v6M13 14h6"/><path d="M11 21h2M19 21h2M11 25h2M19 25h2"/>')
 
 def build(header, footer, plaus):
+    import ko_before_surgery
+    C["ko"] = ko_before_surgery.KO  # Korean text lives in _src/ko_before_surgery.py
     import build_guides as bg
     written = []
+    import ko_before_surgery as kb
     for lang, c in C.items():
-        other = "es" if lang == "en" else "en"
+        other = "es" if lang == "en" else "en"  # any other version works for the switcher
         alt = C[other]["path"]
         steps = "".join(
             f'<li><label class="bs-box"><input type="checkbox" aria-label="{html.escape(t)}"><span></span></label>'
@@ -295,10 +298,10 @@ def build(header, footer, plaus):
             for i, (t, w, p, a, l) in enumerate(c["steps"]))
         timing = "".join(f"<li>{t}</li>" for t in c["timing"])
         esc = "".join(
-            f'<div class="im-card"><h3>{html.escape(n)}</h3><p class="bs-p">{html.escape(note[0 if lang == "en" else 1])}</p>'
+            f'<div class="im-card"><h3>{html.escape(n)}</h3><p class="bs-p">{html.escape(kb.ESC_NOTES[j] if lang == "ko" else note[0 if lang == "en" else 1])}</p>'
             f'<div class="im-act"><a class="im-call plausible-event-name=Escort+Call" href="{tel(p)}">{c["call"]} {p}</a>'
             f'<a class="im-dir" href="{u}" target="_blank" rel="noopener">{c["site"]} &#8599;</a></div></div>'
-            for n, p, note, u in ESCORTS)
+            for j, (n, p, note, u) in enumerate(ESCORTS))
         day = "".join(f'<div class="bs-dcard"><span class="bs-ic">{DAY_ICON[i]}</span><div><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div></div>'
                       for i, (h, p) in enumerate(c["day"]))
         meeth = "".join(f'<li><span class="bs-ic">{FLOW_ICON[i]}</span><div><span class="bs-fstep">{c["step"]} {i + 1}</span><h4>{html.escape(h)}</h4><p>{html.escape(p)}</p></div></li>'
@@ -308,7 +311,7 @@ def build(header, footer, plaus):
             f'<a class="bs-form" href="{PDF}{f}" target="_blank" rel="noopener"><span class="bs-pdf">{c["pdf"]}</span>'
             f'<span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span><span class="arr">&#8599;</span></a>'
             for f, t, d in c["forms"])
-        rec = bg.url("recovery", "", lang) if False else ("/patient-resources/recovery/" + ("" if lang == "en" else "index-es.html"))
+        rec = bg.url("recovery", "", lang)
         body = f"""  <section class="page-hero guide-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{c["eyebrow"]}</p>{bg.lang_switch(lang, alt)}</div>

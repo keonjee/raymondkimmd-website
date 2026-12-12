@@ -116,12 +116,14 @@ C = {
 
 
 def build(header, footer, plaus):
+    import ko_braces
+    C["ko"] = ko_braces.KO  # Korean text lives in _src/ko_braces.py
     import build_guides as bg
     written = []
     for lang, c in C.items():
-        other = "es" if lang == "en" else "en"
+        other = "es" if lang == "en" else "en"  # any other version works for the switcher
         alt = C[other]["path"]
-        sfx = "" if lang == "en" else "index-es.html"
+        sfx = bg.SFX[lang]
         e = html.escape
         cards = ""
         for key, asin, name, slugs in PRODUCTS:

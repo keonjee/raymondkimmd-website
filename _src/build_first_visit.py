@@ -161,12 +161,14 @@ C = {
 
 
 def build(header, footer, plaus):
+    import ko_first_visit
+    C["ko"] = ko_first_visit.KO  # Korean text lives in _src/ko_first_visit.py
     import build_guides as bg
     written = []
     for lang, c in C.items():
-        other = "es" if lang == "en" else "en"
+        other = "es" if lang == "en" else "en"  # any other version works for the switcher
         alt = C[other]["path"]
-        sfx = "" if lang == "en" else "index-es.html"
+        sfx = bg.SFX[lang]
         step_ico = ["card", "xray", "notes", "cost"]
         steps = "".join(
             f'<li class="fv-li"><label class="bs-box"><input type="checkbox" aria-label="{html.escape(t)}"><span></span></label>'
