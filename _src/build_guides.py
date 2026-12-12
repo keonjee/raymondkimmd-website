@@ -15,7 +15,8 @@ Source file format (_src/<lang>/<section>/<slug>.txt):
     - bullet
     ### Subheading
 """
-import html, os, re, glob, datetime, sys
+import html
+import json, os, re, glob, datetime, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import figures
 
@@ -198,8 +199,20 @@ def url(section, slug, lang):
     return p + ("index-es.html" if lang == "es" else "")
 
 
-def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, plaus):
+# Search-result title suffix for condition and fracture pages (Dr. Kim prefers "hand, wrist, and upper extremity surgeon")
+SEO_SUFFIX = {"en": "NYC Hand, Wrist, and Upper Extremity Surgeon, Raymond Y. Kim, MD",
+              "es": "Cirujano de mano, muñeca y extremidad superior en Nueva York, Raymond Y. Kim, MD"}
+SEO_DESC = {"en": " Diagnosis and treatment with hand, wrist, and upper extremity surgeon Dr. Raymond Y. Kim, Northwell Health, in Manhattan and Brooklyn.",
+            "es": " Diagnóstico y tratamiento con el Dr. Raymond Y. Kim, cirujano de mano, muñeca y extremidad superior de Northwell Health, en Manhattan y Brooklyn."}
+
+
+def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, plaus, seo=False, ld=None):
     L = T[lang]
+    suffix = SEO_SUFFIX[lang]
+    if "NYC" in title or "Nueva York" in title:  # don't repeat the city
+        suffix = suffix.replace("NYC ", "").replace(" en Nueva York", "")
+    head_title = f"{html.escape(title)} | {html.escape(suffix)}" if seo else f"{html.escape(title)} | Raymond Y. Kim, MD"
+    ld_tag = ('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n") if ld else ""
     alt_lang = L["other"]
     en_path = canon_path if lang == "en" else alt_path
     es_path = canon_path if lang == "es" else alt_path
@@ -208,7 +221,7 @@ def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, pla
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)} | Raymond Y. Kim, MD</title>
+<title>{head_title}</title>
 <meta name="description" content="{html.escape(desc, quote=True)}">
 <link rel="canonical" href="{BASE}{canon_path}">
 <link rel="alternate" hreflang="en" href="{BASE}{en_path}">
@@ -228,7 +241,7 @@ def page(lang, title, desc, canon_path, alt_path, body_html, header, footer, pla
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#0e2a20">
-{plaus}</head>
+{plaus}{ld_tag}</head>
 {header}<main id="main">
 {body_html}
 </main>
@@ -302,7 +315,14 @@ def build():
                 if out.endswith("/"):
                     out += "index.html"
                 os.makedirs(os.path.dirname(out), exist_ok=True)
-                open(out, "w", encoding="utf-8").write(page(lang, meta["title"], meta["summary"], canon, alt, body_html, header, footer, plaus))
+                if sec == "conditions":
+                    ld = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": meta["title"], "url": BASE + canon, "inLanguage": lang,
+                          "about": {"@type": "MedicalCondition", "name": meta["title"]},
+                          "author": {"@type": "Physician", "name": "Raymond Y. Kim, MD", "url": BASE + "/"}}
+                    doc = page(lang, meta["title"], meta["summary"] + SEO_DESC[lang], canon, alt, body_html, header, footer, plaus, seo=True, ld=ld)
+                else:
+                    doc = page(lang, meta["title"], meta["summary"], canon, alt, body_html, header, footer, plaus)
+                open(out, "w", encoding="utf-8").write(doc)
                 written.append(canon)
             # hub page
             canon, alt = url(sec, "", lang), url(sec, "", other)

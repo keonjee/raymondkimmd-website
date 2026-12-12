@@ -253,7 +253,7 @@ def build(header, footer, plaus):
             ],
         }
         canon, alt_path = c["path"], alt
-        doc = bg.page(lang, c["title"], c["desc"], canon, alt_path, body, header, footer, plaus)
+        doc = bg.page(lang, c["title"], c["desc"], canon, alt_path, body, header, footer, plaus, seo=True)
         doc = doc.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
         # Mark "Conditions" as the current section in the nav
         doc = doc.replace(' aria-current="page"', "").replace('<a class="dd-top" href="/conditions.html">', '<a class="dd-top" href="/conditions.html" aria-current="page">', 1)
