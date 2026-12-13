@@ -1156,3 +1156,8 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .fx-hero::after, .cond-hero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 50%; background: url(/images/fracture-hero.jpg) center 40% / cover no-repeat; opacity: .6; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%); mask-image: linear-gradient(to right, transparent 0%, #000 55%); pointer-events: none; }
 .fx-hero .wrap, .cond-hero .wrap { position: relative; z-index: 1; }
 @media (max-width: 900px) { .fx-hero::after, .cond-hero::after { width: 100%; opacity: .16; -webkit-mask-image: none; mask-image: none; } }
+.region-head.photo-band { position: relative; overflow: hidden; background: var(--navy); border-bottom: 0; padding: 0 36px; min-height: 190px; align-items: center; margin-bottom: 18px; }
+.region-head.photo-band h2 { color: #fff; position: relative; z-index: 1; }
+.region-head.photo-band .num { color: var(--accent); position: relative; z-index: 1; }
+.region-head.photo-band::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 60%; background: url(/images/sports-hero.jpg) center 55% / cover no-repeat; opacity: .6; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%); mask-image: linear-gradient(to right, transparent 0%, #000 55%); pointer-events: none; }
+@media (max-width: 700px) { .region-head.photo-band { min-height: 130px; padding: 0 20px; } .region-head.photo-band::after { width: 100%; opacity: .3; -webkit-mask-image: none; mask-image: none; } }
