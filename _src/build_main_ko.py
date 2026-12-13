@@ -304,7 +304,7 @@ PAGE = {
         ('<h2>Hand Injuries &amp; Lacerations</h2>', '<h2>손 외상과 열상</h2>'),
         ('Broke your wrist, hand, or finger and told to see a hand surgeon? <a href="fracture-care/">Here is how to get seen quickly &rarr;</a>',
          '손목, 손, 손가락이 부러져 수부외과 진료를 받으라는 말을 들으셨나요? <a href="fracture-care/">빨리 진료받는 방법 &rarr;</a>'),
-        ('>Patient guide &rarr;</a>', '>환자 안내 &rarr;</a>'),
+        ('>Patient guide &rarr;</a>', '>질환 안내 &rarr;</a>'),
         (">Boxer's fracture &rarr;</a>", '>복서 골절 &rarr;</a>'),
         ('<h4>Distal radius (wrist) fracture</h4><p>The most common broken bone in the arm, usually from a fall on an outstretched hand.</p>',
          '<h4>원위 요골 (손목) 골절</h4><p>팔에서 가장 흔한 골절로, 대개 손을 짚으며 넘어질 때 생깁니다.</p>'),

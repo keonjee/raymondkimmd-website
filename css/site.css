@@ -1185,3 +1185,9 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .card .ico { display: block; width: 64px; height: 64px; margin-top: 20px; padding: 13px; color: var(--gold-dark); background: var(--cream); border-radius: 50%; transition: background .2s, color .2s; }
 .card:hover .ico { background: var(--navy); color: var(--accent); }
 @media (min-width: 621px) { .rating-row { justify-content: center; flex-wrap: nowrap; } .rating-row .rating { flex: 0 1 250px; min-width: 0; } }
+/* Conditions: whole box clickable when it has a guide */
+.cond:has(.cond-link) { position: relative; cursor: pointer; }
+.cond > a.cond-link:first-of-type::after { content: ""; position: absolute; inset: 0; }
+.cond > a.cond-link ~ a { position: relative; z-index: 1; }
+.cond:has(.cond-link):hover h4 { color: var(--gold-dark); }
+.cond:has(.cond-link):hover > a.cond-link:first-of-type { text-decoration: underline; }
