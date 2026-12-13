@@ -1203,3 +1203,16 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 /* Single X-ray in a guide */
 .guide-fig.fig-xray { margin-top: 0; }
 .fig-xray img { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; border-radius: 6px; }
+/* Braces page: fit check callout */
+.br-fit { margin: 18px 0 22px; padding: 20px 24px; background: #f8efd9; border: 1px solid var(--gold); border-left: 5px solid var(--gold); border-radius: 8px; }
+.br-fit h3 { margin: 0 0 6px; font-size: 22px; }
+.br-fit p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink); }
+.br-fit-pics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 640px; margin-top: 16px; }
+.br-fit-pics figure { margin: 0; background: #fff; border: 1px solid var(--line); border-top: 4px solid #2f8f4e; border-radius: 8px; overflow: hidden; }
+.br-fit-pics figure.no { border-top-color: #c0342b; }
+.br-fit-pics img { display: block; width: 100%; height: auto; }
+.br-fit-pics figcaption { padding: 12px 14px 14px; font-size: 14px; line-height: 1.5; color: var(--ink); }
+.br-fit-pics b { display: block; margin-bottom: 2px; font-size: 15px; color: #24713d; }
+.br-fit-pics .no b { color: #c0342b; }
+@media (max-width: 560px) { .br-fit { padding: 18px 16px; } .br-fit-pics { gap: 10px; } .br-fit-pics figcaption { padding: 10px; font-size: 13px; } }
+@media (min-width: 861px) { .br-fit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 32px; align-items: center; } .br-fit h3 { font-size: 26px; } .br-fit-pics { margin-top: 0; max-width: none; } }

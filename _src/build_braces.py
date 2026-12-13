@@ -62,6 +62,10 @@ C = {
         "size": "Before you order, read the product's sizing chart and measure as it describes. Many braces come in right and left versions; choose the hand that needs the brace.",
         "k": "Braces",
         "h2": "What Dr. Kim recommends",
+        "fit_h": "Buying a wrist brace? Check the fit",
+        "fit_pics": [("Good fit", "Knuckles bend to 90 degrees, so you can make a full fist.", "Side view of a full fist with the knuckle bent to 90 degrees."),
+                     ("Poor fit", "Knuckles cannot bend all the way. A brace that blocks this motion can leave your fingers stiff.", "Side view of a partial fist with the knuckle bent only to 70 degrees.")],
+        "fit": "With the brace on, you should be able to bend your fingers 90 degrees at the knuckles. This means the brace fits properly and your fingers can move through their full range of motion while you wear it.",
         "items": {
             "wrist": ("Wrist brace (cock-up splint)", "Holds the wrist straight and supported.",
                       "Most wrist sprains, and carpal tunnel syndrome."),
@@ -94,6 +98,10 @@ C = {
         "size": "Antes de pedirla, lea la tabla de tallas del producto y mídase como se indica. Muchas férulas vienen en versión derecha e izquierda; elija la mano que necesita la férula.",
         "k": "Férulas",
         "h2": "Lo que recomienda el Dr. Kim",
+        "fit_h": "¿Va a comprar una muñequera? Revise el ajuste",
+        "fit_pics": [("Buen ajuste", "Los nudillos se doblan hasta 90 grados y puede cerrar el puño por completo.", "Vista lateral de un puño completo con el nudillo doblado a 90 grados."),
+                     ("Mal ajuste", "Los nudillos no se doblan por completo. Una férula que bloquea este movimiento puede dejar los dedos rígidos.", "Vista lateral de un puño incompleto con el nudillo doblado solo a 70 grados.")],
+        "fit": "Con la muñequera puesta, debe poder doblar los dedos 90 grados en los nudillos. Esto significa que le queda bien y que puede mover los dedos por completo mientras la usa.",
         "items": {
             "wrist": ("Muñequera (férula de muñeca en extensión)", "Mantiene la muñeca recta y con soporte.",
                       "La mayoría de los esguinces de muñeca y el síndrome del túnel carpiano."),
@@ -134,6 +142,10 @@ def build(header, footer, plaus):
                       f'<div class="br-sec"><p class="br-label">{c["prod"]}</p><p class="br-name">{e(name)}</p>'
                       f'<a class="im-call plausible-event-name=Brace+Click" href="https://www.amazon.com/dp/{asin}" target="_blank" rel="noopener nofollow">{c["buy"]} &#8599;</a></div>'
                       f'<div class="br-sec"><p class="br-label">{c["conds"]}</p><ul class="br-conds">{links}</ul></div></div></article>')
+        fit_pics = "".join(
+            f'<figure class="{cls}"><img src="/images/anatomy/knuckle-bend-{img}.jpg" alt="{e(alt_t)}" width="760" height="780" loading="lazy">'
+            f'<figcaption><b>{mark} {e(lab)}</b>{e(txt)}</figcaption></figure>'
+            for (cls, img, mark), (lab, txt, alt_t) in zip((("ok", "good", "&#10003;"), ("no", "limited", "&#10005;")), c["fit_pics"]))
         body = f"""  <section class="page-hero guide-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{c["eyebrow"]}</p>{bg.lang_switch(lang, alt)}</div>
@@ -154,6 +166,8 @@ def build(header, footer, plaus):
     <div class="wrap">
       <p class="kicker">{c["k"]}</p>
       <h2>{e(c["h2"])}</h2>
+      <div class="br-fit"><div><h3>{e(c["fit_h"])}</h3><p>{e(c["fit"])}</p></div>
+        <div class="br-fit-pics">{fit_pics}</div></div>
       <div class="br-grid">{cards}</div>
       <p class="guide-note">{e(c["note"])}</p>
     </div>
