@@ -3,6 +3,7 @@ summary: 엄지와 손목이 만나는 관절이 닳아 물건을 집거나 쥘 
 group: Arthritis
 related: r:thumb-cmc-arthroplasty, r:steroid-injection-aftercare, c:hand-arthritis
 ---
+[[fig:cmc-xray]]
 ## 엄지 CMC 관절염이란?
 수근중수(CMC) 관절은 엄지 뿌리, 엄지가 손목과 만나는 곳에 있습니다. 이 관절 덕분에 엄지가 여러 방향으로 움직일 수 있습니다. 시간이 지나며 매끄러운 연골이 닳으면 통증과 뻣뻣함이 생깁니다. 손에 생기는 가장 흔한 관절염 중 하나입니다. 무지 기저부 관절염이라고도 부릅니다.
 ## 주요 증상

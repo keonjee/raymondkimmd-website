@@ -3,6 +3,7 @@ summary: Desgaste de la articulación donde el pulgar se une a la muñeca, con d
 group: Arthritis
 related: r:thumb-cmc-arthroplasty, r:steroid-injection-aftercare, c:hand-arthritis
 ---
+[[fig:cmc-xray]]
 ## ¿Qué es la artritis CMC del pulgar?
 La articulación carpometacarpiana (CMC) está en la base del pulgar, donde se une a la muñeca. Esta articulación permite que el pulgar se mueva en muchas direcciones. Con el tiempo, el cartílago liso puede desgastarse y causar dolor y rigidez. Es uno de los tipos de artritis más comunes de la mano.
 ## Síntomas comunes

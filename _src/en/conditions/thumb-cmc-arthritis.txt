@@ -3,6 +3,7 @@ summary: Wear of the joint where the thumb meets the wrist, causing pain with pi
 group: Arthritis
 related: r:thumb-cmc-arthroplasty, r:steroid-injection-aftercare, c:hand-arthritis
 ---
+[[fig:cmc-xray]]
 ## What is thumb CMC arthritis?
 The carpometacarpal (CMC) joint is at the base of the thumb, where it meets the wrist. This joint lets the thumb move in many directions. Over time, the smooth cartilage can wear away, causing pain and stiffness. It is one of the most common types of arthritis in the hand.
 ## Common symptoms

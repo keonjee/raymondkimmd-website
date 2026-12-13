@@ -15,6 +15,8 @@ TENDON = "#c9a66b"
 
 LABELS = {
     "en": {
+        "cmc_xray_alt": "X-ray of the hand and wrist with an arrow pointing to the worn joint at the base of the thumb.",
+        "cmc_xray_cap": "X-ray of thumb CMC arthritis. The arrow points to the joint at the base of the thumb. The space between the bones, where smooth cartilage used to be, is nearly gone, and small bone spurs have formed at the edges.",
         "cmc_jar_alt": "Hands opening a jar while wearing a thumb brace that supports the base of the thumb.",
         "cmc_brace_alt": "A soft black thumb brace that wraps around the wrist and the base of the thumb, leaving the thumb tip and fingers free.",
         "cmc_cap": "Two types of thumb braces. Both support the joint at the base of the thumb and leave your fingers free, so you can keep using your hand for everyday tasks like opening a jar.",
@@ -44,6 +46,8 @@ LABELS = {
         "ucl_cap": "The ulnar collateral ligament (UCL) is on the inner side of the thumb's knuckle, facing the index finger. It keeps the thumb stable when you pinch. When the thumb is forced outward, as in a fall while holding a ski pole, the ligament can tear.",
     },
     "es": {
+        "cmc_xray_alt": "Radiografía de la mano y la muñeca con una flecha que señala la articulación desgastada en la base del pulgar.",
+        "cmc_xray_cap": "Radiografía de artritis CMC del pulgar. La flecha señala la articulación de la base del pulgar. El espacio entre los huesos, donde antes había cartílago liso, casi ha desaparecido, y se han formado pequeños espolones óseos en los bordes.",
         "cmc_jar_alt": "Manos que abren un frasco usando un soporte que sostiene la base del pulgar.",
         "cmc_brace_alt": "Soporte blando negro que rodea la muñeca y la base del pulgar, y deja libres la punta del pulgar y los dedos.",
         "cmc_cap": "Dos tipos de soportes para el pulgar. Ambos sostienen la articulación de la base del pulgar y dejan libres los dedos, para que pueda seguir usando la mano en tareas diarias como abrir un frasco.",
@@ -73,6 +77,8 @@ LABELS = {
         "ucl_cap": "El ligamento colateral cubital (LCU) está en el lado interno del nudillo del pulgar, hacia el dedo índice. Mantiene el pulgar estable al hacer pinza. Cuando el pulgar se fuerza hacia afuera, como en una caída sosteniendo un bastón de esquí, el ligamento puede romperse.",
     },
     "ko": {
+        "cmc_xray_alt": "손과 손목 X-ray. 화살표가 엄지 뿌리의 닳은 관절을 가리킵니다.",
+        "cmc_xray_cap": "엄지 CMC 관절염 X-ray입니다. 화살표가 엄지 뿌리 관절을 가리킵니다. 매끄러운 연골이 있던 뼈 사이 공간이 거의 없어졌고, 가장자리에 작은 골극(뼈가 자라난 부분)이 생겼습니다.",
         "cmc_jar_alt": "엄지 뿌리를 받쳐 주는 보조기를 착용하고 병뚜껑을 여는 손.",
         "cmc_brace_alt": "손목과 엄지 뿌리를 감싸고 엄지 끝과 손가락은 자유로운 검은색 부드러운 보조기.",
         "cmc_cap": "엄지 보조기 두 종류입니다. 둘 다 엄지 뿌리 관절을 받쳐 주면서 손가락은 자유로워, 병뚜껑 열기 같은 일상 동작을 계속할 수 있습니다.",
@@ -409,7 +415,12 @@ def fig_cmc_braces(L, uid):
     return f'<figure class="guide-fig fig-duo"><div class="duo">{imgs}</div><figcaption>{L["cmc_cap"]}</figcaption></figure>'
 
 
-FIGS = {"cmc-braces": fig_cmc_braces, "carpal-tunnel": fig_carpal_tunnel_art, "carpal-tunnel-drawing": fig_carpal_tunnel, "distal-radius": fig_distal_radius, "hand-fractures": fig_hand, "scaphoid": fig_scaphoid,
+def fig_cmc_xray(L, uid):
+    return (f'<figure class="guide-fig fig-xray"><img src="/images/anatomy/thumb-cmc-xray.jpg" alt="{L["cmc_xray_alt"]}" '
+            f'width="580" height="660"><figcaption>{L["cmc_xray_cap"]}</figcaption></figure>')
+
+
+FIGS = {"cmc-xray": fig_cmc_xray, "cmc-braces": fig_cmc_braces, "carpal-tunnel": fig_carpal_tunnel_art, "carpal-tunnel-drawing": fig_carpal_tunnel, "distal-radius": fig_distal_radius, "hand-fractures": fig_hand, "scaphoid": fig_scaphoid,
         "mallet": fig_mallet, "tfcc": fig_tfcc, "thumb-ucl": fig_ucl}
 
 
