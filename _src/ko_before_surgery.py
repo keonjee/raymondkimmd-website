@@ -14,10 +14,10 @@ ESC_NOTES = [
 
 KO = {
     "path": "/patient-resources/before-surgery/index-ko.html",
-    "title": "수술 전에: 수술 전 안내와 서류",
+    "title": "수술 전 안내: 준비 사항과 서류",
     "desc": "Lenox Hill Hospital과 Northwell에서 Dr. Raymond Y. Kim에게 손 수술을 받기 전 준비할 것: 수술 전 검진 서류, 끊어야 할 약(GLP-1, SGLT-2), 집에 갈 교통편, 수술 당일 예상되는 것.",
     "eyebrow": "환자 자료",
-    "h1": "수술 전에",
+    "h1": "수술 전 안내",
     "lede": "수술 준비에 필요한 모든 것과 마지막에 간단한 체크리스트가 있습니다. 궁금한 점이 있으시면 Dr. Kim 진료소 (718) 208-1440으로 전화하세요.",
     "dl_btn": "서류 내려받기", "pom_btn": "수술 전 검진 예약: (844) 633-7736",
     "k1": "체크리스트", "h1s": "나의 체크리스트", "check_intro": "수술 전에 이 다섯 단계를 확인하고, 끝난 항목은 상자를 눌러 표시하세요.",

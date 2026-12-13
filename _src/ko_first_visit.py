@@ -1,10 +1,10 @@
 """Korean text for the Before Your First Visit page (build_first_visit.py). Translated from the English C["en"]; reviewed by Dr. Kim."""
 KO = {
     "path": "/patient-resources/first-visit/index-ko.html",
-    "title": "첫 진료 전에: 영상 자료, 보험, 가져올 것",
+    "title": "초진 안내: 영상 자료, 보험, 준비물",
     "desc": "뉴욕 Northwell의 수부외과 전문의 Dr. Raymond Y. Kim에게 첫 진료를 받기 전 준비할 것: 외부에서 찍은 X-ray와 MRI 영상을 가져오고, 보험과 의뢰서를 확인하고, 증상을 적어 오세요.",
     "eyebrow": "환자 자료",
-    "h1": "첫 진료(초진) 전에",
+    "h1": "초진 안내",
     "lede": "첫 진료 때 Dr. Kim이 정확한 답을 드릴 수 있도록 알아 두시고 가져오실 것들입니다. 궁금한 점이 있으시면 진료소 (718) 208-1440으로 전화하세요.",
     "book": "진료 예약", "img_btn": "영상 자료 가져오기",
     "k1": "체크리스트", "h1s": "나의 체크리스트", "check_intro": "진료 전에 이 네 단계를 확인하고, 끝난 항목은 상자를 눌러 표시하세요.",
