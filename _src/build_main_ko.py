@@ -20,13 +20,13 @@ BASE = "https://raymondkimmd.com"
 PAGES = ["index", "about", "conditions", "contact", "patients"]
 
 HEAD = {
-    "index": ("뉴욕 맨해튼 손, 손목 수부외과 전문의 | Raymond Y. Kim, MD",
-              "Dr. Raymond Y. Kim은 Northwell Health의 수부 및 상지 전임의(펠로우) 과정을 수료한 손, 손목, 상지 수부외과 전문의로, 맨해튼 Columbus Circle과 Downtown Brooklyn에서 진료합니다. 골절, 스포츠 손상, 손목터널 증후군, 관절염을 치료합니다."),
-    "about": ("Dr. Raymond Y. Kim 소개 | 뉴욕 맨해튼 손, 손목 수부외과 전문의",
-              "Northwell Health Lenox Hill Hospital의 수부 및 상지 전임의 과정을 수료한 수부외과 전문의 Dr. Raymond Y. Kim의 약력, 학력과 수련, 수상, 연구."),
+    "index": ("맨해튼 한인 정형외과 의사 | 손, 손목 수부외과 Raymond Y. Kim, MD",
+              "뉴욕 맨해튼과 브루클린의 한인 정형외과 의사 Dr. Raymond Y. Kim. 손과 손목을 전문으로 치료합니다. 손목 골절, 손가락 골절, 손목터널 증후군, 스포츠 손상, 관절염. 예약 (718) 208-1440."),
+    "about": ("Dr. Raymond Y. Kim 소개 | 맨해튼 한인 정형외과 의사, 손, 손목 수부외과",
+              "맨해튼과 브루클린에서 진료하는 한인 정형외과 의사. Northwell Health Lenox Hill Hospital의 수부 및 상지 전임의 과정을 수료한 수부외과 전문의 Dr. Raymond Y. Kim의 약력, 학력과 수련, 수상, 연구."),
     "conditions": ("손과 손목 골절, 스포츠 손상, 손목터널 증후군 | 뉴욕 맨해튼 손, 손목 수부외과 전문의 Raymond Y. Kim, MD",
                    "손목 골절, 주상골과 손가락 골절, 스키어 엄지, 인대 파열, 손목터널 증후군, 엄지 관절염, 드퀘르벵 건초염. 맨해튼과 브루클린의 수부외과 전문의 Dr. Raymond Y. Kim이 치료합니다."),
-    "contact": ("진료 예약과 오시는 길 | Raymond Y. Kim, MD",
+    "contact": ("맨해튼, 브루클린 정형외과 진료 예약과 오시는 길 | 손, 손목 Raymond Y. Kim, MD",
                 "맨해튼 Columbus Circle이나 Downtown Brooklyn에서 수부외과 전문의 Dr. Raymond Y. Kim에게 진료를 예약하세요. 전화 (718) 208-1440."),
     "patients": ("환자 자료 | Raymond Y. Kim, MD",
                  "뉴욕 수부외과 전문의 Dr. Raymond Y. Kim의 수술 후 안내, 수부 재활 프로토콜, 수술 관련 자주 묻는 질문."),
@@ -129,7 +129,7 @@ LOCATIONS = [
 
 PAGE = {
     "index": [
-        ('<p class="eyebrow">Manhattan &amp; Brooklyn</p>', '<p class="eyebrow">맨해튼 &amp; 브루클린</p>'),
+        ('<p class="eyebrow">Manhattan &amp; Brooklyn</p>', '<p class="eyebrow">맨해튼 &amp; 브루클린 한인 정형외과 의사</p>'),
         ('<h1>Hand, Wrist, &amp;<br>Upper Extremity<br><em>Surgeon</em></h1>', '<h1>손, 손목, 상지<br><em>수부외과 전문의</em></h1>'),
         ('Expert care for hand and wrist fractures, sports injuries of the upper extremity, carpal and cubital tunnel syndrome, and arthritis of the thumb, fingers, and wrist. Every treatment plan is focused on getting you back to work and the activities you love.',
          '손과 손목 골절, 상지 스포츠 손상, 손목터널 증후군과 팔꿈치터널 증후군, 엄지, 손가락, 손목 관절염을 전문적으로 치료합니다. 모든 치료 계획은 환자분이 일과 좋아하는 활동으로 돌아가는 데 초점을 맞춥니다.'),
@@ -241,7 +241,7 @@ PAGE = {
          '같은 보험 회사라도 플랜에 따라 보장 내용이 다를 수 있습니다. 궁금하거나 걱정되는 점이 있으면 보험 회사에 확인하세요.'),
     ],
     "about": [
-        ('<p class="eyebrow">About</p>', '<p class="eyebrow">소개</p>'),
+        ('<p class="eyebrow">About</p>', '<p class="eyebrow">맨해튼 &amp; 브루클린 한인 정형외과 의사</p>'),
         ('<p>Fellowship-trained orthopaedic hand and upper extremity surgeon at Northwell Health Lenox Hill Hospital. Assistant Professor of Orthopaedic Surgery, Zucker School of Medicine at Hofstra/Northwell.</p>',
          '<p>정형외과 전문의 / 수부 및 상지 전임의(펠로우) 수료, Northwell Health Lenox Hill Hospital. Zucker School of Medicine at Hofstra/Northwell 정형외과 조교수.<br>주관심분야: 손과 손목 골절 및 외상, 스포츠 손상, 최소 침습 수술</p>'),
         ('<b>01</b> / Biography', '<b>01</b> / 약력'),
