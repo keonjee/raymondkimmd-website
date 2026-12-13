@@ -398,7 +398,7 @@ PAGE = {
          '<p class="es-line"><a href="patient-resources/conditions/index.html" lang="en">Guides in English</a> &middot; <a href="patient-resources/conditions/index-es.html" lang="es">Guías en español</a></p>'),
         ('<h3 class="hub-group">Popular after-surgery guides</h3>', '<h3 class="hub-group">많이 찾는 수술 후 안내</h3>'),
         ('<span class="num">Nerve</span><h3>Carpal Tunnel Release</h3><p>Dressing, finger motion, and nerve recovery.</p>',
-         '<span class="num">신경</span><h3>수근관 유리술</h3><p>드레싱, 손가락 운동, 신경 회복.</p>'),
+         '<span class="num">신경</span><h3>손목터널 증후군 수술</h3><p>붕대 관리, 손가락 운동, 신경 회복.</p>'),
         ('<span class="num">Hand</span><h3>Trigger Finger Release</h3><p>Early motion, wound care, and return to activity.</p>',
          '<span class="num">손</span><h3>방아쇠 수지 유리술</h3><p>조기 운동, 상처 관리, 활동 복귀.</p>'),
         ('<span class="num">Wrist</span><h3>Wrist Fracture Surgery</h3><p>Splint care, therapy, and lifting milestones.</p>',
