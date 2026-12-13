@@ -73,7 +73,7 @@ C = {
             "buddy": ("Buddy straps", "Strap an injured finger to the finger next to it, so the healthy finger acts as a splint.",
                       "Some finger pain and certain stable finger fractures. Use buddy straps only if Dr. Kim has recommended them for you."),
         },
-        "for": "Recommended for", "prod": "Product", "buy": "View on Amazon", "guide": "Condition guide",
+        "for": "Recommended for", "prod": "Product", "conds": "Conditions", "buy": "View on Amazon", "guide": "Condition guide",
         "guides": {"carpal-tunnel": "Carpal tunnel syndrome", "de-quervain": "De Quervain's tenosynovitis",
                    "thumb-cmc-arthritis": "Thumb arthritis", "finger-sprain": "Finger sprains",
                    "hand-finger-fractures": "Hand and finger fractures"},
@@ -105,7 +105,7 @@ C = {
             "buddy": ("Cintas para dedos (buddy straps)", "Sujetan el dedo lesionado al dedo de al lado, para que el dedo sano sirva de férula.",
                       "Algunos dolores de dedo y ciertas fracturas estables de dedo. Úselas solo si el Dr. Kim se las ha recomendado."),
         },
-        "for": "Recomendada para", "prod": "Producto", "buy": "Ver en Amazon", "guide": "Guía de la condición",
+        "for": "Recomendada para", "prod": "Producto", "conds": "Condiciones", "buy": "Ver en Amazon", "guide": "Guía de la condición",
         "guides": {"carpal-tunnel": "Síndrome del túnel carpiano", "de-quervain": "Tenosinovitis de De Quervain",
                    "thumb-cmc-arthritis": "Artritis del pulgar", "finger-sprain": "Esguinces de dedo",
                    "hand-finger-fractures": "Fracturas de mano y dedos"},
@@ -128,13 +128,13 @@ def build(header, footer, plaus):
         cards = ""
         for key, asin, name, slugs in PRODUCTS:
             t, what, use = c["items"][key]
-            links = " ".join(f'<a class="textlink" href="/patient-resources/conditions/{s}/{sfx}">{e(c["guides"][s])} &rarr;</a>' for s in slugs)
+            links = "".join(f'<li><a href="/patient-resources/conditions/{s}/{sfx}">{e(c["guides"][s])} &rarr;</a></li>' for s in slugs)
             cards += (f'<article class="br-card" id="{key}"><div class="br-art">{_hand(OVERLAY[key], e(c["ill"] + ": " + t))}</div>'
                       f'<div class="br-body"><h3>{e(t)}</h3><p class="bs-p">{e(what)}</p>'
                       f'<p class="br-for"><b>{c["for"]}</b><br>{e(use)}</p>'
-                      f'<p class="br-prod"><span>{c["prod"]}</span> {e(name)}</p>'
-                      f'<div class="im-act"><a class="im-call plausible-event-name=Brace+Click" href="https://www.amazon.com/dp/{asin}" target="_blank" rel="noopener nofollow">{c["buy"]} &#8599;</a></div>'
-                      f'<p class="br-guides">{links}</p></div></article>')
+                      f'<div class="br-sec"><p class="br-label">{c["prod"]}</p><p class="br-name">{e(name)}</p>'
+                      f'<a class="im-call plausible-event-name=Brace+Click" href="https://www.amazon.com/dp/{asin}" target="_blank" rel="noopener nofollow">{c["buy"]} &#8599;</a></div>'
+                      f'<div class="br-sec"><p class="br-label">{c["conds"]}</p><ul class="br-conds">{links}</ul></div></div></article>')
         body = f"""  <section class="page-hero guide-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{c["eyebrow"]}</p>{bg.lang_switch(lang, alt)}</div>

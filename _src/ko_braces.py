@@ -24,7 +24,7 @@ KO = {
         "buddy": ("버디 스트랩", "다친 손가락을 옆 손가락에 묶어, 건강한 손가락이 부목 역할을 하게 합니다.",
                   "일부 손가락 통증과 특정한 안정적인 손가락 골절. Dr. Kim이 권한 경우에만 사용하세요."),
     },
-    "for": "권하는 경우", "prod": "제품", "buy": "Amazon에서 보기", "guide": "질환정보",
+    "for": "권하는 경우", "prod": "제품", "conds": "질환", "buy": "Amazon에서 보기", "guide": "질환정보",
     "guides": {"carpal-tunnel": "손목터널 증후군", "de-quervain": "드퀘르벵 건초염",
                "thumb-cmc-arthritis": "엄지 관절염", "finger-sprain": "손가락 염좌",
                "hand-finger-fractures": "손과 손가락 골절"},
