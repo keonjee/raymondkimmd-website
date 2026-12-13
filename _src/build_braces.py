@@ -64,7 +64,7 @@ C = {
         "h2": "What Dr. Kim recommends",
         "fit_h": "Buying a wrist brace? Check the fit",
         "fit_pics": [("Good fit", "Knuckles bend to 90 degrees, so you can make a full fist.", "Side view of a full fist with the knuckle bent to 90 degrees."),
-                     ("Poor fit", "Knuckles cannot bend all the way. A brace that blocks this motion can leave your fingers stiff.", "Side view of a partial fist with the knuckle bent only to 70 degrees.")],
+                     ("Poor fit", "Knuckles cannot bend all the way. A brace that blocks this motion can leave your fingers stiff.", "Side view of a partial fist with the knuckle stopping at about 110 degrees instead of 90.")],
         "fit": "With the brace on, you should be able to bend your fingers 90 degrees at the knuckles. This means the brace fits properly and your fingers can move through their full range of motion while you wear it.",
         "items": {
             "wrist": ("Wrist brace (cock-up splint)", "Holds the wrist straight and supported.",
@@ -100,7 +100,7 @@ C = {
         "h2": "Lo que recomienda el Dr. Kim",
         "fit_h": "¿Va a comprar una muñequera? Revise el ajuste",
         "fit_pics": [("Buen ajuste", "Los nudillos se doblan hasta 90 grados y puede cerrar el puño por completo.", "Vista lateral de un puño completo con el nudillo doblado a 90 grados."),
-                     ("Mal ajuste", "Los nudillos no se doblan por completo. Una férula que bloquea este movimiento puede dejar los dedos rígidos.", "Vista lateral de un puño incompleto con el nudillo doblado solo a 70 grados.")],
+                     ("Mal ajuste", "Los nudillos no se doblan por completo. Una férula que bloquea este movimiento puede dejar los dedos rígidos.", "Vista lateral de un puño incompleto con el nudillo detenido en unos 110 grados en lugar de 90.")],
         "fit": "Con la muñequera puesta, debe poder doblar los dedos 90 grados en los nudillos. Esto significa que le queda bien y que puede mover los dedos por completo mientras la usa.",
         "items": {
             "wrist": ("Muñequera (férula de muñeca en extensión)", "Mantiene la muñeca recta y con soporte.",
@@ -145,7 +145,7 @@ def build(header, footer, plaus):
         fit_pics = "".join(
             f'<figure class="{cls}"><img src="/images/anatomy/knuckle-bend-{img}.jpg" alt="{e(alt_t)}" width="760" height="780" loading="lazy">'
             f'<figcaption><b>{mark} {e(lab)}</b>{e(txt)}</figcaption></figure>'
-            for (cls, img, mark), (lab, txt, alt_t) in zip((("ok", "good", "&#10003;"), ("no", "limited", "&#10005;")), c["fit_pics"]))
+            for (cls, img, mark), (lab, txt, alt_t) in zip((("ok", "good", "&#10003;"), ("no", "110", "&#10005;")), c["fit_pics"]))
         body = f"""  <section class="page-hero guide-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{c["eyebrow"]}</p>{bg.lang_switch(lang, alt)}</div>
