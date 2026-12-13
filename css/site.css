@@ -1165,3 +1165,8 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .fv-hero::after { content: ""; position: absolute; top: 0; right: 4%; bottom: 0; width: 42%; background: url(/images/first-visit-hero.jpg) center 30% / cover no-repeat; mix-blend-mode: screen; opacity: .5; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 40%, #000 80%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, #000 40%, #000 80%, transparent 100%); pointer-events: none; }
 .fv-hero .wrap { position: relative; z-index: 1; }
 @media (max-width: 900px) { .fv-hero::after { right: 0; width: 100%; opacity: .22; -webkit-mask-image: none; mask-image: none; } }
+.region-head.band-nerve::after { background-image: url(/images/nerve-hero.jpg); background-position: center 50%; mix-blend-mode: luminosity; opacity: .45; }
+.nerve-hero { position: relative; overflow: hidden; }
+.nerve-hero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 50%; background: url(/images/nerve-hero.jpg) center 50% / cover no-repeat; mix-blend-mode: luminosity; opacity: .45; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%); mask-image: linear-gradient(to right, transparent 0%, #000 55%); pointer-events: none; }
+.nerve-hero .wrap { position: relative; z-index: 1; }
+@media (max-width: 900px) { .nerve-hero::after { width: 100%; opacity: .2; -webkit-mask-image: none; mask-image: none; } }

@@ -352,7 +352,8 @@ def build():
                 if meta.get("group") == "Fractures" or slug in ("distal-radius-orif", "hand-fracture-fixation", "scaphoid-fixation", "cast-splint-care"):
                     fx_path = "/fracture-care/" + SFX[lang]
                     fx_box = f'<div class="side-box fx-side"><h4>{L["fx_h"]}</h4><p>{L["fx_p"]}</p><a class="textlink" href="{fx_path}">{L["fx_a"]} &rarr;</a></div>\n        '
-                body_html = f"""  <section class="page-hero guide-hero">
+                hero_cls = " nerve-hero" if sec == "conditions" and slug in ("carpal-tunnel", "cubital-tunnel") else ""
+                body_html = f"""  <section class="page-hero guide-hero{hero_cls}">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{eyebrow}</p>{lang_switch(lang, alt)}</div>
       <h1>{inline(meta["title"])}</h1>
