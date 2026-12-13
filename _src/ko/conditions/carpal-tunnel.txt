@@ -5,6 +5,7 @@ related: r:carpal-tunnel-release, c:cubital-tunnel, r:steroid-injection-aftercar
 ---
 ## 손목터널 증후군이란?
 정중신경은 손목의 좁은 통로인 수근관(손목터널)을 지나 손으로 들어갑니다. 이 통로 안의 압력이 높아지면 신경이 눌립니다. 팔에서 생기는 신경 압박 질환 중 가장 흔합니다.
+[[fig:carpal-tunnel]]
 ## 주요 증상
 - 엄지, 검지, 중지, 넷째 손가락 일부의 저림과 따끔거림
 - 밤에 자다가 깨게 하는 증상, 손을 털면 나아지는 경우가 많음

@@ -15,6 +15,11 @@ TENDON = "#c9a66b"
 
 LABELS = {
     "en": {
+        "ct_alt": "Illustration of the palm of a right hand showing the median nerve passing under the transverse carpal ligament at the wrist, with a cross-section of the carpal tunnel showing the nerve above the finger tendons.",
+        "ct_palm": "Palm view", "ct_cross": "Cross-section of the wrist",
+        "ct_numb": "Numbness and|tingling (shaded)", "ct_nerve": "Median|nerve", "ct_lig": "Transverse carpal|ligament (roof)",
+        "ct_lig2": "Transverse carpal|ligament", "ct_squeezed": "Median nerve|(squeezed)", "ct_tendons": "Finger|tendons", "ct_bones": "Wrist bones",
+        "ct_cap": "The carpal tunnel is a narrow passage at the wrist. Its floor is the wrist bones and its roof is a tough band called the transverse carpal ligament. The median nerve and nine finger tendons pass through it together. When pressure builds in the tunnel, the nerve is squeezed, causing numbness and tingling in the thumb, index, middle, and part of the ring finger.",
         "normal": "Normal", "radius": "Radius", "ulna": "Ulna", "carpals": "Wrist|bones",
         "thumb_side": "Thumb side",
         "dr_title": "Distal radius fracture", "dr_break": "Break near the|end of the radius",
@@ -36,6 +41,11 @@ LABELS = {
         "ucl_cap": "The ulnar collateral ligament (UCL) is on the inner side of the thumb's knuckle, facing the index finger. It keeps the thumb stable when you pinch. When the thumb is forced outward, as in a fall while holding a ski pole, the ligament can tear.",
     },
     "es": {
+        "ct_alt": "Ilustración de la palma de una mano derecha que muestra el nervio mediano pasando bajo el ligamento carpiano transverso en la muñeca, con un corte transversal del túnel carpiano donde se ve el nervio sobre los tendones de los dedos.",
+        "ct_palm": "Vista de la palma", "ct_cross": "Corte transversal de la muñeca",
+        "ct_numb": "Adormecimiento y|hormigueo (sombreado)", "ct_nerve": "Nervio|mediano", "ct_lig": "Ligamento carpiano|transverso (techo)",
+        "ct_lig2": "Ligamento carpiano|transverso", "ct_squeezed": "Nervio mediano|(comprimido)", "ct_tendons": "Tendones de|los dedos", "ct_bones": "Huesos de la muñeca",
+        "ct_cap": "El túnel carpiano es un paso estrecho en la muñeca. Su piso son los huesos de la muñeca y su techo es una banda firme llamada ligamento carpiano transverso. El nervio mediano y nueve tendones de los dedos pasan juntos por él. Cuando aumenta la presión dentro del túnel, el nervio se comprime y causa adormecimiento y hormigueo en el pulgar, el índice, el dedo medio y parte del anular.",
         "normal": "Normal", "radius": "Radio", "ulna": "Cúbito", "carpals": "Huesos de|la muñeca",
         "thumb_side": "Lado del pulgar",
         "dr_title": "Fractura distal del radio", "dr_break": "Fractura cerca del|extremo del radio",
@@ -57,6 +67,11 @@ LABELS = {
         "ucl_cap": "El ligamento colateral cubital (LCU) está en el lado interno del nudillo del pulgar, hacia el dedo índice. Mantiene el pulgar estable al hacer pinza. Cuando el pulgar se fuerza hacia afuera, como en una caída sosteniendo un bastón de esquí, el ligamento puede romperse.",
     },
     "ko": {
+        "ct_alt": "오른손 손바닥 그림. 정중신경이 손목의 횡수근인대 아래를 지나가는 모습과, 손가락 힘줄 위에 정중신경이 있는 손목터널 단면을 보여 줍니다.",
+        "ct_palm": "손바닥 쪽", "ct_cross": "손목 단면",
+        "ct_numb": "저림과 찌릿함|(색칠된 부위)", "ct_nerve": "정중신경", "ct_lig": "횡수근인대|(터널의 지붕)",
+        "ct_lig2": "횡수근인대", "ct_squeezed": "정중신경|(눌린 상태)", "ct_tendons": "손가락|힘줄", "ct_bones": "손목뼈",
+        "ct_cap": "손목터널은 손목에 있는 좁은 통로입니다. 바닥은 손목뼈이고, 지붕은 횡수근인대라는 단단한 띠입니다. 이 통로로 정중신경과 손가락 힘줄 9개가 함께 지나갑니다. 통로 안의 압력이 높아지면 신경이 눌려 엄지, 검지, 중지와 약지 일부가 저리고 찌릿합니다.",
         "normal": "정상", "radius": "요골", "ulna": "척골", "carpals": "손목뼈",
         "thumb_side": "엄지 쪽",
         "dr_title": "원위 요골 골절", "dr_break": "요골 끝부분|근처 골절",
@@ -108,8 +123,9 @@ def panel(svg_inner, viewbox, title, fs=14):
             f'style="font-size:{fs}px">{svg_inner}</svg><div class="fig-title">{title}</div></div>')
 
 
-def figure(panels, caption):
-    return f'<figure class="guide-fig"><div class="fig-row">{"".join(panels)}</div><figcaption>{caption}</figcaption></figure>'
+def figure(panels, caption, cls=""):
+    klass = f"guide-fig {cls}".strip()
+    return f'<figure class="{klass}"><div class="fig-row">{"".join(panels)}</div><figcaption>{caption}</figcaption></figure>'
 
 
 # ---------- wrist (PA view, thumb side on the right) ----------
@@ -310,7 +326,75 @@ def fig_ucl(L, uid):
                   L["ucl_cap"])
 
 
-FIGS = {"distal-radius": fig_distal_radius, "hand-fractures": fig_hand, "scaphoid": fig_scaphoid,
+# ---------- carpal tunnel (palm view of a right hand + cross-section) ----------
+
+NERVE = "#d4a020"
+
+
+def palm_hand(uid):
+    """Right hand, palm toward the viewer, thumb on the left. Drawn thumb-right, then mirrored."""
+    parts = [
+        '<rect x="110" y="330" width="120" height="110" rx="10"/>',
+        '<rect x="95" y="185" width="150" height="165" rx="34"/>',
+        '<rect x="-15" y="-105" width="30" height="112" rx="15" transform="translate(113,232) rotate(-9)"/>',
+        '<rect x="-16" y="-140" width="32" height="146" rx="16" transform="translate(150,218) rotate(-3)"/>',
+        '<rect x="-16" y="-155" width="32" height="160" rx="16" transform="translate(187,214) rotate(1)"/>',
+        '<rect x="-16" y="-138" width="32" height="144" rx="16" transform="translate(224,220) rotate(6)"/>',
+        '<rect x="-18" y="-112" width="36" height="120" rx="18" transform="translate(240,302) rotate(52)"/>',
+    ]
+    shape = "".join(parts)
+    s = [f'<g transform="translate(340,0) scale(-1,1)">',
+         f'<clipPath id="{uid}h">{shape}</clipPath>',
+         f'<g fill="none" stroke="#c2ad86" stroke-width="3.2">{shape}</g>',
+         f'<g fill="#f1e6d3">{shape}</g>',
+         # numb area: thumb, index, middle, thumb half of ring, and the palm below them
+         f'<g clip-path="url(#{uid}h)"><path d="M151,0 L420,0 L420,300 L151,300 Z" fill="{INJ}" opacity=".17"/></g>']
+    for x0, x1, y1 in ((118, 116, 238), (142, 150, 228), (165, 187, 224), (190, 222, 230), (206, 250, 292)):
+        s.append(f'<path d="M{x0},440 L{x0},330 Q{x0},300 {x1},{y1}" fill="none" stroke="{TENDON}" '
+                 f'stroke-width="5" stroke-linecap="round" opacity=".55"/>')
+    s.append(f'<path d="M172,440 L172,292" fill="none" stroke="{NERVE}" stroke-width="6" stroke-linecap="round"/>')
+    for d in ("M172,292 Q206,282 262,246", "M172,292 Q210,250 222,132", "M172,292 Q186,240 189,104",
+              "M172,292 Q160,240 157,132"):
+        s.append(f'<path d="{d}" fill="none" stroke="{NERVE}" stroke-width="3" stroke-linecap="round"/>')
+    s.append('<rect x="106" y="290" width="128" height="32" rx="9" fill="#173a2c" fill-opacity=".24" '
+             'stroke="#173a2c" stroke-opacity=".7" stroke-width="1.3"/>')
+    s.append("</g>")
+    return "".join(s)
+
+
+def wrist_section():
+    s = []
+    for cx, cy, rx, ry, rot in ((52, 134, 22, 34, -14), (95, 183, 34, 27, 12), (155, 198, 34, 25, 0),
+                                (215, 183, 34, 27, -12), (258, 134, 22, 34, 14)):
+        s.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" transform="rotate({rot} {cx} {cy})" {BONE}/>')
+    lig = "M48,98 Q155,64 262,98"
+    s.append(f'<path d="{lig}" fill="none" stroke="#86662c" stroke-width="13" stroke-linecap="round"/>'
+             f'<path d="{lig}" fill="none" stroke="#ead9b5" stroke-width="10" stroke-linecap="round"/>')
+    for cx, cy in ((112, 122), (140, 118), (168, 118), (196, 122), (116, 149), (144, 146), (172, 146), (200, 149)):
+        s.append(f'<circle cx="{cx}" cy="{cy}" r="13" fill="#f6ecd6" stroke="#a88a4c" stroke-width="1.4"/>')
+    s.append('<circle cx="86" cy="128" r="12" fill="#f6ecd6" stroke="#a88a4c" stroke-width="1.4"/>')
+    s.append(f'<ellipse cx="155" cy="96" rx="25" ry="7.5" fill="{NERVE}" stroke="#8a6a12" stroke-width="1.4"/>')
+    return "".join(s)
+
+
+def fig_carpal_tunnel(L, uid):
+    a = palm_hand(uid) + label(L["ct_numb"], 8, 120, 112, 160, "end") \
+        + label(L["ct_nerve"], 262, 402, 168, 396) + label(L["ct_lig"], 262, 300, 214, 306) \
+        + f'<text x="-118" y="420" class="muted">← {L["thumb_side"]}</text>'
+    b = wrist_section() + label(L["ct_squeezed"], 40, 56, 146, 95, "end") \
+        + label(L["ct_lig2"], 272, 56, 232, 88) + label(L["ct_tendons"], 278, 170, 208, 152) \
+        + label(L["ct_bones"], 155, 262, 155, 214, "middle") \
+        + f'<text x="-88" y="262" class="muted">← {L["thumb_side"]}</text>'
+    return figure([panel(a, "-122 30 530 412", L["ct_palm"], 15), panel(b, "-92 26 510 250", L["ct_cross"], 15)],
+                  L["ct_cap"], "fig-wide")
+
+
+def fig_carpal_tunnel_art(L, uid):
+    return (f'<figure class="guide-fig fig-art"><img src="/images/anatomy/carpal-tunnel.jpg" alt="{L["ct_alt"]}" '
+            f'width="1600" height="1200" loading="lazy"><figcaption>{L["ct_cap"]}</figcaption></figure>')
+
+
+FIGS = {"carpal-tunnel": fig_carpal_tunnel_art, "carpal-tunnel-drawing": fig_carpal_tunnel, "distal-radius": fig_distal_radius, "hand-fractures": fig_hand, "scaphoid": fig_scaphoid,
         "mallet": fig_mallet, "tfcc": fig_tfcc, "thumb-ucl": fig_ucl}
 
 

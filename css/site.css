@@ -509,6 +509,8 @@ h2 em { color: var(--gold-dark); }
 .fig-panel svg text.muted { fill: var(--muted); font-style: italic; }
 .fig-title { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--gold-dark); margin-top: 6px; }
 .guide-fig figcaption { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+.fig-wide .fig-panel { flex-basis: 100%; max-width: 480px; }
+.fig-art img { display: block; width: 100%; height: auto; margin: 0 auto; }
 @media (max-width: 560px) { .fig-panel { flex-basis: 100%; } }
 
 /* Note request worksheet */

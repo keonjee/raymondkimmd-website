@@ -5,6 +5,7 @@ related: r:carpal-tunnel-release, c:cubital-tunnel, r:steroid-injection-aftercar
 ---
 ## ¿Qué es el síndrome del túnel carpiano?
 El nervio mediano entra en la mano a través de un paso estrecho en la muñeca llamado túnel carpiano. Cuando aumenta la presión dentro de este túnel, el nervio se comprime. Es el problema de compresión nerviosa más común del brazo.
+[[fig:carpal-tunnel]]
 ## Síntomas comunes
 - Adormecimiento y hormigueo en el pulgar, el índice, el dedo medio y parte del anular
 - Síntomas que lo despiertan por la noche y que a menudo mejoran al sacudir la mano
