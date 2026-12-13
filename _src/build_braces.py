@@ -26,17 +26,16 @@ def _hand(overlay, title):
 </svg>"""
 
 
-BR = 'fill="#0e2a20" fill-opacity=".82" stroke="#0e2a20" stroke-width="2.5" stroke-linejoin="round"'
+BR = 'fill="#39504a" stroke="#0e2a20" stroke-width="2.5" stroke-linejoin="round"'
 ST = 'stroke="#c9a86a" stroke-width="5" stroke-linecap="round"'
+# Slightly wider than the drawn hand (x 60-162) and forearm (x 72-150), so the brace wraps all the way around
+LONG = f'<path d="M56 152 Q111 138 166 152 L166 194 Q165 216 155 228 L155 269 L67 269 L67 228 Q57 216 56 194 Z" {BR}/>'
+THUMB = f'<rect x="43" y="150" width="30" height="42" rx="11" transform="rotate(-36 58 190)" {BR}/>'
 OVERLAY = {
-    "wrist": f'<path d="M66 150 Q111 138 156 150 L152 270 L70 270 Z" {BR}/>'
-             f'<path d="M72 178 L150 178" {ST}/><path d="M72 214 L150 214" {ST}/><path d="M72 248 L150 248" {ST}/>',
-    "spica": f'<path d="M66 150 Q111 138 156 150 L152 270 L70 270 Z" {BR}/>'
-             f'<rect x="46" y="124" width="24" height="66" rx="12" transform="rotate(-36 58 190)" {BR}/>'
-             f'<path d="M72 190 L150 190" {ST}/><path d="M72 232 L150 232" {ST}/>',
-    "cmc": f'<path d="M60 150 Q84 140 108 150 L112 212 Q86 222 64 212 Z" {BR}/>'
-           f'<rect x="46" y="150" width="24" height="40" rx="10" transform="rotate(-36 58 190)" {BR}/>'
-           f'<path d="M66 196 L110 196" {ST}/>',
+    "wrist": LONG + f'<path d="M62 176 L160 176" {ST}/><path d="M66 212 L156 212" {ST}/><path d="M73 248 L149 248" {ST}/>',
+    "spica": THUMB + LONG + f'<path d="M64 196 L158 196" {ST}/><path d="M73 240 L149 240" {ST}/>',
+    "cmc": THUMB + f'<path d="M56 152 Q111 138 166 152 L166 194 Q165 214 155 224 Q111 232 67 224 Q57 214 56 194 Z" {BR}/>'
+           f'<path d="M64 196 L158 196" {ST}/>',
     "buddy": f'<rect x="110" y="84" width="54" height="16" rx="5" {BR}/><rect x="110" y="104" width="54" height="10" rx="4" fill="#c9a86a" stroke="#0e2a20" stroke-width="2"/>',
 }
 
