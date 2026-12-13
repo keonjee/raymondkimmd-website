@@ -1182,3 +1182,5 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .hero::before { content: ""; position: absolute; inset: 0; background: url(/images/nyc-night.jpg) center 35% / cover no-repeat; mix-blend-mode: luminosity; opacity: .38; -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 100%); mask-image: linear-gradient(to bottom, #000 60%, transparent 100%); pointer-events: none; }
 .hero > .wrap { position: relative; z-index: 1; }
 @media (max-width: 900px) { .hero::before { opacity: .25; } }
+.card .ico { display: block; width: 64px; height: 64px; margin-top: 20px; padding: 13px; color: var(--gold-dark); background: var(--cream); border-radius: 50%; transition: background .2s, color .2s; }
+.card:hover .ico { background: var(--navy); color: var(--accent); }
