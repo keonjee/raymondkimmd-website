@@ -1191,3 +1191,7 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .cond > a.cond-link ~ a { position: relative; z-index: 1; }
 .cond:has(.cond-link):hover h4 { color: var(--gold-dark); }
 .cond:has(.cond-link):hover > a.cond-link:first-of-type { text-decoration: underline; }
+/* Two photos side by side in a guide */
+.fig-duo .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.fig-duo img { display: block; width: 100%; height: auto; border-radius: 6px; }
+@media (max-width: 560px) { .fig-duo .duo { grid-template-columns: 1fr; } }

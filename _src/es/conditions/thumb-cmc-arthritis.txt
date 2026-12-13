@@ -15,8 +15,15 @@ La articulación carpometacarpiana (CMC) está en la base del pulgar, donde se u
 Es más común en mujeres mayores de 50 años, y la genética influye. Las lesiones previas y los ligamentos flojos también pueden contribuir.
 ## Opciones de tratamiento
 ### Tratamiento sin cirugía
-Muchos pacientes están bien durante años con una férula para el pulgar, medicamentos antiinflamatorios, terapia de mano y herramientas que facilitan el agarre. Una inyección de esteroide puede aliviar el dolor durante semanas o meses.
+El Dr. Kim normalmente empieza con tratamiento sin cirugía, y muchos pacientes están bien así durante años.
+- **Terapia de mano y cambios en sus actividades:** un terapeuta de mano puede enseñarle a modificar sus actividades y a usar herramientas que facilitan el agarre, para que la articulación reciba menos presión.
+- **Un soporte para el pulgar:** sostiene la base del pulgar mientras usa la mano.
+- **Medicamentos antiinflamatorios:** pueden ayudar con el dolor si son seguros para usted.
+- **Inyecciones de esteroide:** una inyección puede aliviar el dolor durante semanas o meses. Las inyecciones se pueden repetir varias veces antes de considerar la cirugía.
+[[fig:cmc-braces]]
 ### Tratamiento con cirugía
-Cuando el dolor limita la vida diaria a pesar de estos tratamientos, la cirugía puede ayudar. La operación más común quita el hueso desgastado de la base del pulgar (trapeciectomía), a menudo usando un tendón o una sutura para dar soporte al pulgar. La mayoría de los pacientes obtiene alivio duradero del dolor y buena función.
+El Dr. Kim prefiere aprovechar primero al máximo el tratamiento sin cirugía, aunque eso signifique varias inyecciones. La razón es que la recuperación de la cirugía de artritis CMC del pulgar puede ser bastante larga y requiere mucha terapia de mano.
+Por eso, normalmente espera hasta que usted le diga que está listo para la cirugía.
+Cuando llega ese momento, la operación más común quita el hueso desgastado de la base del pulgar (trapeciectomía), a menudo usando un tendón o una sutura para dar soporte al pulgar. La mayoría de los pacientes obtiene alivio duradero del dolor y buena función.
 ## Qué esperar en su visita
 El Dr. Kim examinará su pulgar y revisará las radiografías. El tratamiento se basa en sus síntomas y sus metas, no solo en cómo se ve la radiografía.
