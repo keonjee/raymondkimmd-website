@@ -36,11 +36,14 @@ OVERLAY = {
     "spica": THUMB + LONG + f'<path d="M64 196 L158 196" {ST}/><path d="M73 240 L149 240" {ST}/>',
     "cmc": THUMB + f'<path d="M56 152 Q111 138 166 152 L166 194 Q165 214 155 224 Q111 232 67 224 Q57 214 56 194 Z" {BR}/>'
            f'<path d="M64 196 L158 196" {ST}/>',
+    "tfcc": f'<path d="M66 206 Q111 198 156 206 L156 246 Q111 254 66 246 Z" {BR}/>'
+            f'<path d="M72 217 L150 217" {ST}/><path d="M72 236 L150 236" {ST}/>',
     "buddy": f'<rect x="110" y="84" width="54" height="16" rx="5" {BR}/><rect x="110" y="104" width="54" height="10" rx="4" fill="#c9a86a" stroke="#0e2a20" stroke-width="2"/>',
 }
 
 PRODUCTS = [  # key, asin, product name (from the listing URL), guide slugs
     ("wrist", "B00YBP7Q3Y", "ProCare Quick-Fit Wrist Support Brace", ["carpal-tunnel"]),
+    ("tfcc", "B0056PQV2K", "WristWidget", ["tfcc-tear"]),  # link from Dr. Kim, 2026-12-13
     ("spica", "B006LN9HUO", "Össur De Quervain's thumb spica brace", ["de-quervain"]),
     ("cmc", "B003DQKAC6", "Comfort Cool Arthritis Thumb Splint", ["thumb-cmc-arthritis"]),
     ("buddy", "B0FCWSXTSV", "Wisesso adjustable finger buddy straps", ["finger-sprain", "hand-finger-fractures"]),
@@ -69,6 +72,8 @@ C = {
         "items": {
             "wrist": ("Wrist brace (cock-up splint)", "Holds the wrist straight and supported.",
                       "Most wrist sprains, and carpal tunnel syndrome."),
+            "tfcc": ("WristWidget (TFCC wrist support)", "A narrow strap that wraps around the wrist and supports it, leaving your hand, thumb, and fingers free.",
+                     "TFCC injuries, which cause pain on the pinky side of the wrist."),
             "spica": ("Forearm-based thumb spica splint", "Supports both the thumb and the wrist, starting on the forearm.",
                       "De Quervain's tenosynovitis, sometimes called “mommy's wrist.” The tendons involved run from the forearm to the thumb, so the splint needs to cover both."),
             "cmc": ("Thumb arthritis splint", "A soft, lower-profile support for the base of the thumb.",
@@ -77,7 +82,7 @@ C = {
                       "Some finger pain and certain stable finger fractures. Use buddy straps only if Dr. Kim has recommended them for you."),
         },
         "for": "Recommended for", "prod": "Product", "conds": "Conditions", "buy": "View on Amazon", "guide": "Condition guide",
-        "guides": {"carpal-tunnel": "Carpal tunnel syndrome", "de-quervain": "De Quervain's tenosynovitis",
+        "guides": {"carpal-tunnel": "Carpal tunnel syndrome", "tfcc-tear": "TFCC tear", "de-quervain": "De Quervain's tenosynovitis",
                    "thumb-cmc-arthritis": "Thumb arthritis", "finger-sprain": "Finger sprains",
                    "hand-finger-fractures": "Hand and finger fractures"},
         "ill": "Illustration",
@@ -105,6 +110,8 @@ C = {
         "items": {
             "wrist": ("Muñequera (férula de muñeca en extensión)", "Mantiene la muñeca recta y con soporte.",
                       "La mayoría de los esguinces de muñeca y el síndrome del túnel carpiano."),
+            "tfcc": ("WristWidget (soporte de muñeca para el TFCC)", "Una banda angosta que rodea la muñeca y le da soporte, y deja libres la mano, el pulgar y los dedos.",
+                     "Lesiones del TFCC (complejo fibrocartilaginoso triangular), que causan dolor en el lado del meñique de la muñeca."),
             "spica": ("Férula de pulgar desde el antebrazo (spica)", "Da soporte al pulgar y a la muñeca, empezando en el antebrazo.",
                       "Tenosinovitis de De Quervain, a veces llamada “muñeca de mamá”. Los tendones afectados van del antebrazo al pulgar, por eso la férula debe cubrir ambos."),
             "cmc": ("Férula para artritis del pulgar", "Un soporte suave y más pequeño para la base del pulgar.",
@@ -113,7 +120,7 @@ C = {
                       "Algunos dolores de dedo y ciertas fracturas estables de dedo. Úselas solo si el Dr. Kim se las ha recomendado."),
         },
         "for": "Recomendada para", "prod": "Producto", "conds": "Condiciones", "buy": "Ver en Amazon", "guide": "Guía de la condición",
-        "guides": {"carpal-tunnel": "Síndrome del túnel carpiano", "de-quervain": "Tenosinovitis de De Quervain",
+        "guides": {"carpal-tunnel": "Síndrome del túnel carpiano", "tfcc-tear": "Rotura del TFCC", "de-quervain": "Tenosinovitis de De Quervain",
                    "thumb-cmc-arthritis": "Artritis del pulgar", "finger-sprain": "Esguinces de dedo",
                    "hand-finger-fractures": "Fracturas de mano y dedos"},
         "ill": "Ilustración",

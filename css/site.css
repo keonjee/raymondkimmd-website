@@ -1222,3 +1222,4 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .braces-hero .wrap { position: relative; z-index: 1; }
 @media (max-width: 900px) { .braces-hero::after { width: 100%; opacity: .16; -webkit-mask-image: none; mask-image: none; } }
 .braces-hero .guide-top a { background: rgba(14, 42, 32, .78); }
+@media (min-width: 981px) { .br-card:last-child:nth-child(odd) { grid-column: 1 / -1; } }
