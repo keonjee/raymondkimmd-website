@@ -1161,3 +1161,7 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .region-head.photo-band .num { color: var(--accent); position: relative; z-index: 1; }
 .region-head.photo-band::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 60%; background: url(/images/sports-hero.jpg) center 55% / cover no-repeat; opacity: .6; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%); mask-image: linear-gradient(to right, transparent 0%, #000 55%); pointer-events: none; }
 @media (max-width: 700px) { .region-head.photo-band { min-height: 130px; padding: 0 20px; } .region-head.photo-band::after { width: 100%; opacity: .3; -webkit-mask-image: none; mask-image: none; } }
+.fv-hero { position: relative; overflow: hidden; }
+.fv-hero::after { content: ""; position: absolute; top: 0; right: 4%; bottom: 0; width: 42%; background: url(/images/first-visit-hero.jpg) center 30% / cover no-repeat; mix-blend-mode: screen; opacity: .5; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 40%, #000 80%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, #000 40%, #000 80%, transparent 100%); pointer-events: none; }
+.fv-hero .wrap { position: relative; z-index: 1; }
+@media (max-width: 900px) { .fv-hero::after { right: 0; width: 100%; opacity: .22; -webkit-mask-image: none; mask-image: none; } }

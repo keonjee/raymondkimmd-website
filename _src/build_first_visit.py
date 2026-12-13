@@ -179,7 +179,7 @@ def build(header, footer, plaus):
         sym = "".join(f"<li>{html.escape(x)}</li>" for x in c["sym"])
         terms = "".join(f'<div class="fv-term"><dt>{html.escape(t)}</dt><dd>{html.escape(d)}</dd></div>' for t, d in c["terms"])
         e = html.escape
-        body = f"""  <section class="page-hero guide-hero">
+        body = f"""  <section class="page-hero guide-hero fv-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{c["eyebrow"]}</p>{bg.lang_switch(lang, alt)}</div>
       <h1>{c["h1"]}</h1>
