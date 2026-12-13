@@ -146,7 +146,7 @@ def build(header, footer, plaus):
             f'<figure class="{cls}"><img src="/images/anatomy/knuckle-bend-{img}.jpg" alt="{e(alt_t)}" width="760" height="780" loading="lazy">'
             f'<figcaption><b>{mark} {e(lab)}</b>{e(txt)}</figcaption></figure>'
             for (cls, img, mark), (lab, txt, alt_t) in zip((("ok", "good", "&#10003;"), ("no", "stiff", "&#10005;")), c["fit_pics"]))
-        body = f"""  <section class="page-hero guide-hero">
+        body = f"""  <section class="page-hero guide-hero braces-hero">
     <div class="wrap">
       <div class="guide-top"><p class="eyebrow">{c["eyebrow"]}</p>{bg.lang_switch(lang, alt)}</div>
       <h1>{c["h1"]}</h1>

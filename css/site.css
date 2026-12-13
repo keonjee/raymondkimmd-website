@@ -1216,3 +1216,9 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .br-fit-pics .no b { color: #c0342b; }
 @media (max-width: 560px) { .br-fit { padding: 18px 16px; } .br-fit-pics { gap: 10px; } .br-fit-pics figcaption { padding: 10px; font-size: 13px; } }
 @media (min-width: 861px) { .br-fit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 32px; align-items: center; } .br-fit h3 { font-size: 26px; } .br-fit-pics { margin-top: 0; max-width: none; } }
+/* Braces page hero photo */
+.braces-hero { position: relative; overflow: hidden; }
+.braces-hero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 55%; background: url(/images/braces-hero.jpg) center 50% / cover no-repeat; mix-blend-mode: luminosity; opacity: .45; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%); mask-image: linear-gradient(to right, transparent 0%, #000 55%); pointer-events: none; }
+.braces-hero .wrap { position: relative; z-index: 1; }
+@media (max-width: 900px) { .braces-hero::after { width: 100%; opacity: .16; -webkit-mask-image: none; mask-image: none; } }
+.braces-hero .guide-top a { background: rgba(14, 42, 32, .78); }
