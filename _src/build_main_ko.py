@@ -393,7 +393,7 @@ PAGE = {
         ('<h3>After Surgery &amp; Self-Care</h3>', '<h3>수술 후 관리</h3>'),
         ('Recovery timelines by procedure, cast and splint care, injections, and returning to work.', '수술별 회복 일정, 깁스와 부목 관리, 주사, 직장 복귀.'),
         ('<span class="num">With photos</span><h3>Home Exercises</h3>', '<span class="num">사진 포함</span><h3>가정 운동</h3>'),
-        ('Step-by-step hand exercises, starting with tendon gliding, plus a printable handout.', '힘줄 활주 운동부터 시작하는 단계별 손 운동과 인쇄용 안내문.'),
+        ('Step-by-step hand exercises, starting with tendon gliding, plus a printable handout.', '손가락 힘줄 운동부터 시작하는 단계별 손 운동과 인쇄용 안내문.'),
         ('<p class="es-line" lang="es"><a href="patient-resources/conditions/index-es.html">Guías de afecciones en español</a> &middot; <a href="patient-resources/recovery/index-es.html">Después de la cirugía y cuidado en casa</a> &middot; <a href="patient-resources/exercises/index-es.html">Ejercicios en casa</a></p>',
          '<p class="es-line"><a href="patient-resources/conditions/index.html" lang="en">Guides in English</a> &middot; <a href="patient-resources/conditions/index-es.html" lang="es">Guías en español</a></p>'),
         ('<h3 class="hub-group">Popular after-surgery guides</h3>', '<h3 class="hub-group">많이 찾는 수술 후 안내</h3>'),
