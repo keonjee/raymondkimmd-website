@@ -1,0 +1,23 @@
+title: Extensor Tendon Repair, Zones VII-VIII: Controlled Passive Motion (Brigham)
+group: tendon
+order: 31
+kind: Post-op
+protocol: Brigham and Women's (2020) Extensor Zones VII-VIII, Controlled Passive Motion
+orthosis: Wrist extensors repaired: dynamic forearm-based, wrist 40 degrees extension, MCPs/PIPs/DIPs at 0 by rubber bands, stop beads allow 30 degrees active MCP flexion. Wrist extensors intact: dynamic double reverse Kleinert extension orthosis with wrist hinge allowing 0-20 degrees flexion, MCPs at 0 by rubber bands, 30 degrees active MCP flexion. Worn 100%
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate (Day 5 - Week 4)
+- Wrist extensors repaired: active hook fist, full fist, and full composite extension within orthosis. In clinic: passive wrist extension from 40 to 20 degrees
+- Wrist extensors intact (reverse Kleinert): active hook fist; active wrist flexion 20 degrees with fingers actively extended; active wrist and MCP flexion to limits of orthosis
+- Week 2: increase MCP flexion 15 degrees per week. If wrist extensors intact, also increase wrist flexion 10 degrees per week
+- Precautions: limit combined wrist and full finger flexion first 4 weeks. No resistive activity 6-8 weeks. Avoid scarring proximal to retinaculum (tendon adherence)
+
+Phase II: Protection (Week 4-5)
+- Fabricate volar forearm-based static orthosis, wrist 0, MCPs 0, PIPs/DIPs free
+- Begin wrist AROM with half fist
+
+Phase III: Intermediate (Week 6-8)
+- Discharge static orthosis if no lag
+- Week 6: PROM, light fine motor activity
+- Week 7: progressive resistive exercise
+- If MCP lag 15 degrees: night forearm-based orthosis. Consider passive intrinsic stretching

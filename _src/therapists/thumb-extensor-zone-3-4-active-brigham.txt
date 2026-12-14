@@ -1,0 +1,25 @@
+title: Thumb Extensor Repair, Zones III-IV: Early Active Motion (Brigham)
+group: tendon
+order: 33
+kind: Post-op
+protocol: Brigham and Women's (2020) Thumb Extensor Zones TIII-TIV, Early Active Motion
+orthosis: Short opponens orthosis, thumb in mid position, IP included. Exercise short opponens limiting IP flexion to 30-40 degrees. If extensor lag at day 5-7, add separate night IP extension orthosis
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+General precautions
+- Precautions: no resistance until 6-8 weeks. Limit active MCP flexion first 4 weeks. No forceful flexion or pinching
+
+Phase I: Immediate (Day 5-7 - Week 2)
+- Active IP flexion to 30-40 degrees in exercise orthosis
+- Active place/hold IP at 0 to hyperextension
+
+Phase II: Protection (Week 2-5)
+- Week 3, no lag: active thumb IP flexion through full range
+- Week 3, no lag, out of orthosis: place/hold thumb in slight radial abduction with MCP and IP at 0
+- Week 3, no lag: active MCP flexion to 25 degrees with IP at 0
+- If lag: continue short opponens with separate IP extension orthosis
+
+Phase III: Intermediate (Week 5-8)
+- Full active MCP and IP flexion, isolated and combined. Fine motor activity
+- Wean orthosis during day for light function; discharge orthosis at week 6
+- Week 6-8: gradual strengthening, progressive resistive exercise

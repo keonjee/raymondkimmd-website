@@ -68,3 +68,15 @@ document.querySelectorAll('.nav a').forEach(function (a) {
     if (nav.classList.contains('open') && btn) btn.click();
   });
 });
+
+// Open collapsible questions on guide pages while printing, then close them again
+(function () {
+  var opened = [];
+  window.addEventListener("beforeprint", function () {
+    document.querySelectorAll(".guide-body details:not([open])").forEach(function (d) { d.open = true; opened.push(d); });
+  });
+  window.addEventListener("afterprint", function () {
+    opened.forEach(function (d) { d.open = false; });
+    opened = [];
+  });
+})();

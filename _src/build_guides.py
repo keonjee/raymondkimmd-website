@@ -154,6 +154,42 @@ def photos(name, lang):
     return f'<div class="ex-steps">{"".join(cards)}</div>'
 
 
+# Small photos shown under one step: (file, width, height, {lang: (caption, alt text)})
+STEP_PHOTOS = {
+    "tfr-massage": [
+        ("tfr-massage-1.jpg", 508, 375, {"en": ("Start near the fingertip", "Thumb and fingers of the other hand holding the finger near its tip, palm up"),
+                                         "es": ("Empiece cerca de la punta", "El pulgar y los dedos de la otra mano sujetan el dedo cerca de la punta, con la palma hacia arriba"),
+                                         "ko": ("손가락 끝 가까이에서 시작", "손바닥을 위로 한 채 반대쪽 손으로 손가락 끝 가까이를 잡은 모습")}),
+        ("tfr-massage-2.jpg", 451, 339, {"en": ("Move toward the wrist", "The other hand has moved down the finger toward the palm"),
+                                         "es": ("Avance hacia la muñeca", "La otra mano ha avanzado por el dedo hacia la palma"),
+                                         "ko": ("손목 방향으로 이동", "반대쪽 손이 손가락을 따라 손바닥 쪽으로 내려온 모습")}),
+    ],
+    "tfr-hook-fist": [
+        ("tfr-hook.jpg", 404, 310, {"en": ("Hook", "The other hand bending the middle and end joints of the finger into a hook"),
+                                    "es": ("Gancho", "La otra mano dobla las articulaciones media y de la punta del dedo en forma de gancho"),
+                                    "ko": ("갈고리 모양", "반대쪽 손으로 손가락의 가운데 관절과 끝마디 관절을 갈고리 모양으로 구부린 모습")}),
+        ("tfr-full-fist.jpg", 386, 276, {"en": ("Full fist", "The other hand bending the finger all the way down toward the palm"),
+                                         "es": ("Puño completo", "La otra mano dobla el dedo por completo hacia la palma"),
+                                         "ko": ("주먹 쥐기", "반대쪽 손으로 손가락을 손바닥 쪽으로 끝까지 구부린 모습")}),
+    ],
+    "tfr-straighten": [
+        ("tfr-straighten-1.jpg", 378, 258, {"en": ("From above", "Hand palm down with the fingertips resting on the edge of a book, seen from above"),
+                                            "es": ("Desde arriba", "Mano con la palma hacia abajo y las puntas de los dedos apoyadas en el borde de un libro, vista desde arriba"),
+                                            "ko": ("위에서 본 모습", "손바닥을 아래로 하고 손가락 끝을 책 가장자리에 올린 손을 위에서 본 모습")}),
+        ("tfr-straighten-2.jpg", 358, 244, {"en": ("From the side", "Fingertips resting on a book with the fingers straight, seen from the side"),
+                                            "es": ("De lado", "Puntas de los dedos apoyadas en un libro con los dedos estirados, vistas de lado"),
+                                            "ko": ("옆에서 본 모습", "손가락을 편 채 손가락 끝을 책 위에 올린 모습을 옆에서 본 사진")}),
+    ],
+}
+
+
+def step_photos(name, lang):
+    # Loaded right away, not lazily, so they are there when the page is printed
+    figs = "".join(f'<figure><img src="/images/exercises/{f}" alt="{html.escape(t[lang][1])}" width="{w}" height="{h}">'
+                   f'<figcaption>{html.escape(t[lang][0])}</figcaption></figure>' for f, w, h, t in STEP_PHOTOS[name])
+    return f'<div class="step-photos">{figs}</div>'
+
+
 GROUP_ORDER = ["Fractures", "Sports Injuries & Ligaments", "Nerve Compression", "Arthritis", "Tendons & Cysts"]
 
 
@@ -212,9 +248,15 @@ def render_body(body, lang="en"):
         m = re.fullmatch(r"\[\[photos:([a-z-]+)\]\]", line.strip())
         if m:
             out.append(photos(m.group(1), lang)); continue
+        m = re.fullmatch(r"\[\[steps:([a-z-]+)\]\]", line.strip())
+        if m:
+            out.append(step_photos(m.group(1), lang)); continue
         m = re.fullmatch(r"\[\[pdf:([a-z0-9-]+\.pdf)\]\]", line.strip())
         if m:
             out.append(f'<p class="ex-print"><a class="textlink" href="/images/exercises/{m.group(1)}" target="_blank" rel="noopener">{T[lang]["print"]} &rarr;</a></p>'); continue
+        if line.startswith("?? "):  # collapsible question: "?? Question | Answer"
+            q, a = line[3:].split(" | ", 1)
+            out.append(f"<details><summary>{inline(q)}</summary><p>{inline(a)}</p></details>"); continue
         if line.startswith("### "):
             out.append(f"<h3>{inline(line[4:])}</h3>")
         elif line.startswith("## "):

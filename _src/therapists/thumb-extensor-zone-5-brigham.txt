@@ -1,0 +1,26 @@
+title: Thumb Extensor Repair, Zone V: Controlled Passive Motion (Brigham)
+group: tendon
+order: 35
+kind: Post-op
+protocol: Brigham and Women's (2020) Thumb Extensor Zone TV, Controlled Passive Motion
+orthosis: EPL: dynamic dorsal forearm-based, wrist 0, thumb MCP 0 (not hyperextended), radial abduction, IP at 0 by rubber band with stop bead allowing 60 degrees active IP flexion. APL/EPB: dynamic dorsal forearm-based, wrist 20 degrees extension without radial deviation, thumb mid position, IP at 0 by rubber band allowing 60 degrees flexion. Worn 100%
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+General precautions
+- Precautions: avoid combined wrist and thumb flexion first 4 weeks. No active gripping
+- Avoid scarring proximal to retinaculum (tendon adherence)
+
+Phase I: Immediate (Day 5 - Week 5)
+- Active IP flexion to 60 degrees within orthosis
+- In clinic, orthosis off: passive maximal wrist extension with IP at 0; thumb MCP passively flexed 30 degrees and extended
+- In clinic: passive wrist motion from full extension to 15 degrees flexion with thumb CMC, MCP, IP at 0
+- Week 3: each thumb joint actively flexed 10 degrees with wrist passively extended and adjacent thumb joints at 0. Passive wrist flexion from full extension to 25 degrees
+- Week 4: progress passive wrist and thumb motion by 10 degrees
+- Week 5: begin active thumb opposition
+
+Phase II: Protection (Week 5-6)
+- Continue active opposition. Light fine motor activity
+- Week 6: discharge orthosis if no lag. Active opposition to base of small finger
+
+Phase III: Intermediate (Week 7+)
+- Week 7-8: PROM, pinching and gripping with light resistance

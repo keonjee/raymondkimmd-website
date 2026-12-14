@@ -1,0 +1,27 @@
+title: Extensor Tendon Repair, Zones V-VI, All EDC Repaired: Controlled Passive Motion (Brigham)
+group: tendon
+order: 30
+kind: Post-op
+protocol: Brigham and Women's (2020) Extensor Zones V-VI, Controlled Passive Motion (all EDC repaired)
+orthosis: (1) Night: forearm-based static, wrist 30 degrees extension, MCPs 0-20 degrees flexion, PIPs 0. (2) Day: forearm-based dynamic extension, wrist 0, MCPs held at 0 by rubber bands; stop beads allow 30-35 degrees active MCP flexion index/long, 40-45 degrees ring/small
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate (Day 5 - Week 4)
+- Within dynamic orthosis: active MCP flexion with PIPs/DIPs extended, extension via rubber band recoil
+- Within dynamic orthosis: active MCP extension with PIPs/DIPs in hook position
+- In clinic, orthosis off: wrist and IPs held at 0, passive MCP flexion to 45 degrees
+- In clinic: passive wrist motion from full extension to 0 with all finger joints at 0
+- In clinic: wrist and MCPs held at 0, active PIP flexion to 60 degrees
+- Week 3: allow 60 degrees active MCP flexion in dynamic orthosis
+- Week 4: allow 75 degrees active MCP flexion in dynamic orthosis
+- Precautions: limit active MCP flexion first 4 weeks. No resistive activity 6-8 weeks. No wrist/finger flexion when molding orthoses
+
+Phase II: Protection (Week 4-5)
+- Adjust static forearm orthosis to wrist 20 degrees extension. Discharge dynamic orthosis end of week 4
+- Active full fist and composite wrist flexion with fist
+
+Phase III: Intermediate (Week 6-8)
+- Discharge static orthosis if no lag
+- Week 6: PROM, light fine motor activity
+- Week 7: progressive resistive exercise
+- If MCP lag 15 degrees: night forearm-based orthosis for 2-4 weeks. Consider passive intrinsic stretching

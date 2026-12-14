@@ -1,0 +1,27 @@
+title: Extensor Tendon Repair, Zones III-IV: Short Arc of Motion (Brigham)
+group: tendon
+order: 26
+kind: Post-op
+protocol: Brigham and Women's (2020) Short Arc of Motion (Extensor Zones III-IV)
+orthosis: Resting hand-based volar orthosis, MCP 30 degrees flexion, PIP and DIP 0, worn 100% except exercise. Two SAM exercise orthoses: central slip #1 PIP 30 degrees, DIP free; #2 PIP 0, DIP free. Central slip + lateral band #1 PIP 30, DIP 25 degrees; #2 PIP 0, DIP 25 degrees
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Requirement: PIP joint passively extends fully
+
+Phase I: Immediate (Day 3 - Week 4)
+- Central slip: MCP in slight flexion. Active PIP and DIP flexion within exercise orthosis #1, then active extension to 0
+- Central slip: active DIP flexion within exercise orthosis #2, then active extension to 0
+- Lateral band repair: wrist in 30 degrees flexion, MCP slight flexion; same exercises within lateral band orthoses
+- Week 3: if no lag, adjust orthosis #1 to PIP 40 degrees flexion
+- By end of week 4: if no lag, progress orthosis #1 PIP flexion 10 degrees per week up to 60-70 degrees
+- If PIP lag develops, limit IP flexion
+- Precautions: limit active PIP flexion first 4 weeks. No forceful flexion or gripping. Avoid MCP and DIP hyperextension
+
+Phase II: Protection (Week 4-6)
+- Discharge hand-based orthosis. Finger-based volar extension orthosis (PIP 0 for central slip; PIP and DIP 0 for central slip + lateral band) when not exercising
+- Week 5: wean from orthosis during day for light function (typing, writing, dressing, eating)
+- If PIP lag: reverse blocking with active PIP extension; PIP/DIP 0 orthosis during sleep
+
+Phase III: Intermediate (Week 6-8)
+- Discharge all orthoses
+- Begin progressive resistive exercise and PROM

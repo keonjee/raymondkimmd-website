@@ -1,0 +1,27 @@
+title: Mallet Finger, Zones I-II (Brigham)
+group: tendon
+order: 20
+kind: Post-op or nonoperative
+protocol: Brigham and Women's (2020) Mallet Finger (Extensor Zones I-II)
+orthosis: DIP extension orthosis or circumferential cast, PIP free. Tendinous: DIP 0-10 degrees hyperextension. Bony: DIP 0. Worn 100%
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate (Day 1 - Week 6-8)
+- Orthosis 100%: operative 6 weeks, nonoperative bony 6 weeks, nonoperative tendinous 6-8 weeks
+- Active PIP flexion of affected finger with adjacent fingers held in extension
+- Daily skin checks with DIP held extended; consider taping DIP in extension
+- If swan-neck develops: reduce passively, dorsal block orthosis with PIP at 30 degrees flexion
+- Precautions: DIP fully extended 100% of the time, including during orthosis/cast checks
+
+Phase II: Protective (Week 6 bony / Week 8 tendinous)
+- Convert cast to orthosis
+- Remove orthosis for exercise: gentle active DIP extension and flexion, starting at 10 degrees flexion, progress 10 degrees per week
+- Tendinous: orthosis 100% except exercise and hygiene
+- Bony: orthosis for strenuous activity and sleep for 2-4 weeks
+- Week 8: light activity without orthosis if no extensor lag
+- If DIP extensor lag 10 degrees or more: resume orthosis 100% for 2-4 weeks and reassess
+
+Phase III: Intermediate (Week 10)
+- Discharge daytime orthosis; continue at night for 2 weeks
+- Fine motor activity. Increase flexion gradually while maintaining DIP extension
+- Consider occupational and sport demands for return to activity

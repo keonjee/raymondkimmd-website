@@ -11,9 +11,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 GROUPS = [("tendon", "Tendon"), ("fracture", "Fracture and Joint Injury"), ("nerve", "Nerve"),
           ("arthritis", "Thumb and Finger Arthritis"), ("ligament", "Ligament and TFCC"),
           ("wrist", "Wrist Reconstruction"), ("soft", "Trigger Finger, De Quervain and Soft Tissue"), ("elbow", "Elbow")]
-# UVA-based protocols first, then our other protocols for procedures UVA does not cover.
+# UVA-based protocols first, then Brigham and Women's (some are a second version of a UVA procedure), then the rest.
 SETS = [("core", "UVA-Based Protocols", "Adapted from the UVA Health rehabilitation guidelines."),
-        ("more", "Other Protocols", "For conditions and procedures not covered above, grouped by source.")]
+        ("brigham", "Brigham and Women's Protocols", "Adapted from Brigham and Women's Hospital rehabilitation protocols. Some procedures also have a UVA-based version: follow the one named on the prescription."),
+        ("more", "Other Protocols", "Grouped by source. A few procedures also have a version above: follow the one named on the prescription.")]
 # Other Protocols are grouped by where they come from (start of the protocol line). Anything else is "Other".
 SOURCES = [("Brigham and Women's", "Brigham and Women's"), ("Cincinnati", "Cincinnati"), ("", "Other")]
 
@@ -22,6 +23,10 @@ def source(m):
     if m.get("source", "").startswith("uva-"):
         return ""
     return next(label for start, label in SOURCES if m["protocol"].startswith(start))
+
+
+def set_of(m):
+    return {"": "core", "Brigham and Women's": "brigham"}.get(source(m), "more")
 
 
 esc = lambda s: html.escape(s, quote=False)
@@ -76,12 +81,12 @@ def groups(items, sid):
     blocks = []
     region = [k for k, _ in GROUPS]
     items = sorted(items, key=lambda i: (region.index(i[2]["group"]), i[0]))
-    heads = [label for _, label in GROUPS] if sid == "core" else [x[1] for x in SOURCES]
+    heads = [label for _, label in GROUPS] if sid != "more" else [x[1] for x in SOURCES]
     for label in heads:
         rows = []
         for _, slug, m, body in items:
             src = source(m)
-            if (src or dict(GROUPS)[m["group"]]) != label:
+            if (src if sid == "more" else dict(GROUPS)[m["group"]]) != label:
                 continue
             tag = esc(m["kind"]) + (f' <span class="pt-src">{esc(src)}</span>' if src else "")
             rows.append(f'''<details class="pt" id="{slug}">
@@ -108,7 +113,7 @@ def build(header, footer, plaus):
     items.sort()
     blocks, jump = [], []
     for sid, stitle, sub in SETS:
-        mine = [i for i in items if i[2].get("source", "").startswith("uva-") == (sid == "core")]
+        mine = [i for i in items if set_of(i[2]) == sid]
         jump.append(f'<a href="#{sid}">{stitle} ({len(mine)})</a>')
         blocks.append(f'<div class="pt-set" id="{sid}" data-set="{sid}"><h2>{stitle}</h2><p>{sub}</p></div>')
         blocks.extend(groups(mine, sid))

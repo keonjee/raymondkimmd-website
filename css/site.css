@@ -465,6 +465,10 @@ h2 em { color: var(--gold-dark); }
 .guide-body p, .guide-body li { font-size: 17px; line-height: 1.7; color: var(--ink); }
 .guide-body ul { padding-left: 22px; margin: 8px 0 16px; }
 .guide-body li { margin-bottom: 6px; }
+.step-photos { display: flex; gap: 14px; margin: 4px 0 20px 22px; break-inside: avoid; }
+.step-photos figure { margin: 0; flex: 0 1 230px; min-width: 0; }
+.step-photos img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }
+.step-photos figcaption { margin-top: 6px; font-size: 14px; line-height: 1.4; color: var(--muted); }
 .guide-body li::marker { color: var(--gold-dark); }
 .guide-note { margin-top: 40px; padding: 16px 20px; background: var(--cream); border-left: 3px solid var(--accent); font-size: 14px !important; color: var(--muted) !important; }
 .guide-side { position: sticky; top: 110px; display: flex; flex-direction: column; gap: 20px; }

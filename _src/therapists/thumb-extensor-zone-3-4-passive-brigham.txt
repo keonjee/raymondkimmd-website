@@ -1,0 +1,21 @@
+title: Thumb Extensor Repair, Zones III-IV: Controlled Passive Motion (Brigham)
+group: tendon
+order: 34
+kind: Post-op
+protocol: Brigham and Women's (2020) Thumb Extensor Zones TIII-TIV, Controlled Passive Motion
+orthosis: Forearm-based static or dynamic (per prescription) orthosis, wrist 30 degrees extension, thumb MCP at 0 (not hyperextended), slight abduction
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate (Day 5-7 - Week 2)
+- Active IP flexion to 30-40 degrees, passive extension to 0
+- Precautions: no active extension. No gripping or pinching in orthosis
+
+Phase II: Protection (Week 2-4)
+- Increase active flexion as tolerated
+- Week 3: place/hold MCP and IP at 0 with thumb in slight radial abduction
+- Week 4: begin active extension
+
+Phase III: Intermediate (Week 5-8)
+- Week 5-6: full active flexion, isolated and combined
+- Week 6: discharge orthosis
+- Week 7-8: progressive resistive exercise

@@ -1,0 +1,34 @@
+title: Extensor Tendon Repair, Zones IV-VII: Immediate Controlled Active Motion, Yoke (Brigham)
+group: tendon
+order: 29
+kind: Post-op
+protocol: Brigham and Women's (2020) Extensor Zones IV-VII, Immediate Controlled Active Motion (ICAM)
+orthosis: ICAM: wrist orthosis (20 degrees extension zones IV-VI; 0 for zone VII) plus yoke orthosis holding repaired MCP 15-20 degrees more extended than adjacent MCPs. Zones VIII-IX: static volar wrist orthosis at 0, no yoke
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+General precautions
+- ICAM not appropriate if EDC, EIP, and EDM all repaired (use controlled passive motion protocol)
+- Precautions: no active wrist extension (except the wrist exercises below) or resistive use of the hand. No resistance for 6-8 weeks. No wrist or finger flexion when molding orthoses
+- Full fisting may stress repair. Fingers relaxed during wrist exercise
+
+Phase I: Immediate (Day 3 - Week 3)
+- Both orthoses full time. Adjust as edema resolves
+- Zones V-VI: active MCP flexion with IPs extended, then active MCP extension with IPs in hook, within both orthoses
+- Active composite flexion and extension with orthoses on. Passive PIP extension, active DIP blocking
+- Zone VII: remove wrist orthosis for exercise only. Active wrist flexion 20 degrees and place/hold wrist extension 20 degrees with fingers relaxed in yoke
+- If lag (zones IV-VI): place/hold extension in both orthoses
+- End of week 3, no lag: remove wrist orthosis for wrist AROM with fingers relaxed in yoke. Discontinue wrist orthosis once wrist active ext/flex reaches 25/25 degrees, except moderate-heavy activity
+- End of week 3, zone VII no lag: active wrist flexion/extension 40/40 degrees with fingers relaxed, out of yoke; place/hold wrist extension 40 degrees with fingers in yoke. If lag: stay at 20 degrees, fingers in yoke
+
+Phase II: Protection (Week 4-6)
+- Yoke 100%. Yoke and wrist orthosis for moderate-heavy activity
+- If no lag: composite wrist flexion with fisting and composite wrist/digit extension
+- Achieve full composite wrist and finger motion before removing yoke
+- Light ADLs, progress to IADLs. Avoid EDC scar adhesions
+
+Phase III: Intermediate (Week 6-7)
+- Discharge wrist and yoke orthoses. Buddy loop during activities, wean as tolerated
+
+Zones VIII-IX (distal forearm / muscle belly)
+- AROM at 3 weeks, AAROM at 4 weeks, PROM at 5 weeks, PREs at 6 weeks
+- No resistance for 6 weeks. Goal: avoid inter-tendinous adhesions

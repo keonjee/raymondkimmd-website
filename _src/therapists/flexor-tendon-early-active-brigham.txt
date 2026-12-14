@@ -1,0 +1,41 @@
+title: Flexor Tendon Repair, Zones I-V: Early Active Motion (Brigham)
+group: tendon
+order: 10
+kind: Post-op
+protocol: Brigham and Women's (2020) Flexor Tendon Repair Zones I-V, Early Active Motion
+orthosis: Dorsal forearm-based blocking orthosis. Zones I-III: wrist 20 degrees extension, MCPs 30-40 degrees flexion, IPs 0. Zones IV-V: wrist 0, MCPs 60-75 degrees flexion, IPs 0. Pulley ring if pulley repaired
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+General precautions (all phases)
+- Precautions: avoid place and hold (the repaired tendon can buckle against the pulley)
+- If the surgeon defers early active motion, use Modified Duran
+- Repair weakest post-op day 5-21
+- Zones IV-V with median/ulnar nerve repair: no passive wrist extension beyond 0 until 6 weeks
+- Consider nicotine, steroid use, diabetes, patient reliability
+
+Phase I: Immediate (Day 3 - Week 2)
+- Passive DIP flexion, active extension to orthosis
+- Passive PIP flexion, active extension to orthosis
+- Passively block MCPs in 60-80 degrees flexion, active PIP/DIP extension to 0 within orthosis
+- Passive wrist flexion, active wrist extension to orthosis
+- Day 4-5: after passive warm-up, active flexion to 25% of fist, active extension to orthosis
+
+Phase II: Protective (Week 2-4)
+- Active flexion to 50% of fist (week 2-3), then 75% of fist (week 3-4)
+- Week 3: out of orthosis in clinic for light fine motor activity
+- Week 4: convert to hand-based orthosis
+- Week 4: tendon gliding and isolated FDS gliding with wrist 0-20 degrees, wrist tenodesis. Light fine motor at home
+
+Phase III: Intermediate (Week 4-6)
+- Wean orthosis during day; discharge by week 6
+- Tendon gliding with wrist extended 20-30 degrees
+- Week 5: DIP and PIP blocking. Avoid blocking the small finger (rupture risk)
+- Week 6: progress functional activities
+- Week 6: if IPs stiff in flexion, volar night orthosis (hand-based zone II, forearm-based zone III)
+- Precautions: no composite wrist extension beyond 30 degrees with full finger extension until 6 weeks. Weight lifting restriction
+
+Phase IV: Minimal protection (Week 6-12)
+- Discharge night orthosis when active digital extension reaches 0
+- Week 8: light graded strengthening, resisted isolated DIP/PIP flexion
+- Precautions: no resisted grip or pinch until 8 weeks
+- Progress to unrestricted work and sport with MD clearance

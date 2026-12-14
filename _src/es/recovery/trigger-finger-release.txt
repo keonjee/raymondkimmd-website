@@ -6,9 +6,10 @@ related: c:trigger-finger, r:home-hand-care
 ## Qué se hizo
 Se abrió la parte apretada del túnel del tendón (la polea A1) en la palma para que el tendón se deslice sin trabarse.
 ## Los primeros días
-- Mantenga el vendaje limpio y seco, y cúbralo para bañarse.
-- El vendaje generalmente se quita después de 2 a 3 días. Luego use una curita sencilla sobre la incisión.
-- Después de quitar el vendaje, puede dejar que el agua corra sobre la incisión, pero no la sumerja hasta que haya sanado.
+- Deje puesto el vendaje durante 5 días después de la cirugía. Manténgalo limpio y seco, y cúbralo para bañarse.
+- Después de 5 días, quítese el vendaje y póngase una curita. Si hay tiritas blancas de cinta adhesiva (steri-strips) sobre la incisión, déjelas en su lugar.
+- Una vez que se quite el vendaje, la incisión se puede mojar en la ducha. No sumerja la mano en agua (lavar platos, piscina, jacuzzi) hasta después de su primera visita.
+- No se ponga pomadas, lociones ni cremas en la incisión hasta que se lo indiquemos en su primera visita o después.
 ## Dolor e hinchazón
 - Mantenga la mano elevada por encima del nivel del corazón todo lo que pueda durante los primeros días, incluso apoyada sobre almohadas por la noche.
 - El hielo puede ayudar: coloque una bolsa de hielo sobre el vendaje durante 20 minutos a la vez, varias veces al día, sin mojar el vendaje. Nunca ponga el hielo directamente sobre la piel y tenga mucho cuidado mientras el brazo siga adormecido, ya que es posible que no sienta si se enfría demasiado.
@@ -17,9 +18,18 @@ Se abrió la parte apretada del túnel del tendón (la polea A1) en la palma par
 
 ## Actividad
 - Empiece a doblar y estirar el dedo de inmediato. Cierre el puño por completo y abra la mano por completo varias veces cada hora. Esta es la parte más importante de su recuperación.
-- Use la mano para actividades ligeras. Evite agarrar con fuerza durante 2 a 3 semanas.
+- Use la mano para actividades ligeras, como escribir en el teclado. Evite agarrar con fuerza, levantar cosas y hacer trabajo pesado con esa mano durante unas 2 semanas.
+## Masaje y estiramientos
+Es normal que el dedo se hinche un poco después de esta cirugía. Para los estiramientos de gancho y puño, mantenga relajada la mano operada y deje que la otra mano haga el trabajo.
+- **Masaje del dedo:** a partir de 5 días después de la cirugía, masajee el dedo en dirección a la muñeca para ayudar a bajar la hinchazón. Hágalo durante 5 minutos, 3 veces al día.
+[[steps:tfr-massage]]
+- **Gancho y luego puño completo:** con la otra mano, doble el dedo en forma de gancho y manténgalo así 30 segundos o más. Luego dóblelo hasta formar un puño completo y manténgalo así 30 segundos o más. Haga los dos estiramientos 8 veces al día.
+[[steps:tfr-hook-fist]]
+- **Si el dedo no se estira por completo:** apoye la punta del dedo sobre un libro para que el dedo se estire. Mantenga la posición 30 segundos o más, 8 veces al día.
+[[steps:tfr-straighten]]
+- **Estiramiento en la pared:** apoye la mano plana en una pared con el codo estirado. Mantenga la posición 30 segundos o más, 5 veces al día. Para estirar más, despegue la palma de la pared sin levantar los dedos y mantenga la posición 30 segundos más.
 ## Etapas de la recuperación
-- **Alrededor de 2 semanas:** visita de control y retiro de puntos si es necesario.
+- **Entre 10 y 14 días:** primera visita, en la que revisamos la incisión y retiramos los puntos si los hay.
 - **3 semanas:** empiece a masajear suavemente la cicatriz.
 - Es común que el dedo tenga algo de hinchazón y rigidez durante varias semanas, sobre todo en el nudillo del medio. Si el dedo sigue rígido, la terapia de mano puede ayudar.
 ## Cuándo llamar a la oficina
@@ -29,3 +39,13 @@ Se abrió la parte apretada del túnel del tendón (la polea A1) en la palma par
 - Dedos fríos, pálidos, azulados o con adormecimiento nuevo
 - Un vendaje o una férula que se siente demasiado apretado, o que se moja o se deshace
 **Emergencia:** si tiene dolor de pecho, dificultad para respirar o un sangrado que no se detiene con presión firme, llame al 911 o vaya a la sala de emergencias más cercana. Si tiene una preocupación urgente y no puede comunicarse con la oficina, vaya a la sala de emergencias.
+## Preguntas frecuentes
+?? ¿Cuándo puedo volver al trabajo? | En cuanto se sienta cómodo, si es trabajo de escritorio o actividades en las que no tenga que levantar cosas pesadas. No haga trabajo pesado con la mano operada durante unas 2 semanas.
+?? ¿Cuándo puedo quitarme el vendaje? | Después de 5 días. Si hay tiritas blancas de cinta adhesiva (steri-strips), déjelas en su lugar y póngase una curita.
+?? ¿Cuándo puedo ducharme o lavarme las manos? | Puede ducharse desde el primer día si mantiene el vendaje cubierto y seco. Una vez que se quite el vendaje después de 5 días, la incisión se puede mojar en la ducha o en el lavamanos. No sumerja la mano en agua (lavar platos, piscina, jacuzzi) hasta después de su primera visita.
+?? ¿Cuándo puedo manejar? | Cuando ya no esté tomando analgésicos opioides y pueda agarrar el volante de forma segura.
+?? ¿Qué puedo tomar para el dolor? | El ibuprofeno o el Tylenol suele ser suficiente. No tome ibuprofeno ni medicamentos similares (AINE) si un médico le ha dicho que los evite.
+?? ¿Debo mover el dedo? | Sí. Cierre el puño con suavidad y estire los dedos por completo, desde el primer día. Empiece el masaje del dedo 5 días después de la cirugía.
+?? ¿Es normal la hinchazón o la rigidez? | Sí, es normal que el dedo se hinche después de esta cirugía. Llámenos si la hinchazón o el dolor empeora después de haber empezado a mejorar.
+?? ¿Cuándo me quitan los puntos? | En su primera visita, entre 10 y 14 días después de la cirugía.
+?? ¿Cómo se verá la cicatriz? | Al principio puede verse un poco levantada. Con el tiempo se aplanará, y se notará y molestará menos en los próximos 6 meses a un año.

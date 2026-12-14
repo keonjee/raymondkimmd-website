@@ -6,9 +6,9 @@ protocol: Adapted from UVA Health rehabilitation guidelines
 source: uva-Trigger-finger-release.pdf
 ---
 Phase I: Post-op (Week 1-2)
-- Precautions: keep postoperative dressing 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Precautions: keep postoperative dressing on 5 days, then band-aid over incision (per Dr. Kim). No lifting, pushing, pulling or forceful gripping
 - Orthosis: none
-- Keep dressing clean and dry. Elevate. NWB surgical arm
+- Keep postoperative dressing clean and dry. Elevate. NWB surgical arm
 - Finger tendon glides (AROM/AAROM), finger ABD/ADD
 - AROM wrist 4-way, forearm rotation and elbow
 - AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
