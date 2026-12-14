@@ -1313,3 +1313,21 @@ details.pt { padding: 0; scroll-margin-top: 110px; }
 .therapy-hero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 64%; background: url(/images/therapy-hero.jpg) center 45% / cover no-repeat; mix-blend-mode: luminosity; opacity: .5; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%); mask-image: linear-gradient(to right, transparent 0%, #000 55%); pointer-events: none; }
 .therapy-hero .wrap { position: relative; z-index: 1; }
 @media (max-width: 900px) { .therapy-hero::after { width: 100%; opacity: .16; -webkit-mask-image: none; mask-image: none; } }
+
+/* Patient Resources: hand therapists near the offices */
+.ht-list { margin-top: 48px; scroll-margin-top: 110px; }
+.ht-list > h3 { margin: 0 0 8px; font-size: 28px; }
+.ht-intro { max-width: 720px; margin: 0 0 8px; }
+.ht-boro { margin: 28px 0 12px; font: 600 13px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-dark); }
+.ht-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 16px; }
+.ht-card { display: flex; flex-direction: column; padding: 18px 20px 16px; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--navy-3); border-radius: 10px; font-size: 15px; line-height: 1.5; }
+.ht-card p { margin: 0 0 8px; }
+.ht-card .ht-area { margin: 0 0 4px; font-size: 13px; font-weight: 600; color: var(--gold-dark); }
+.ht-card h4 { margin: 0 0 2px; font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.2; color: var(--navy); }
+.ht-card h4 small { font: 400 13px/1.2 var(--sans); color: var(--muted); white-space: nowrap; }
+.ht-card .ht-clinic { color: var(--muted); font-size: 14px; }
+.ht-card p a { text-decoration: underline; text-underline-offset: 2px; }
+.ht-sub { font-size: 14px; color: var(--muted); }
+.ht-sub b { color: var(--navy); }
+.ht-call { margin-top: auto; padding-top: 8px; font-size: 17px; font-weight: 600; color: var(--navy); }
+.ht-list .cht-note { margin-top: 22px !important; }
