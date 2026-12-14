@@ -144,7 +144,7 @@ PAGE = {
         ('<span>Bachelor of Science</span><span>Master of Science</span>', '<span>학사 (BS)</span><span>석사 (MS)</span>'),
         ('<b>01</b> / Patient Stories', '<b>01</b> / 환자 후기'),
         ('<h2>What patients <em>are saying</em></h2>', '<h2>환자분들의 <em>이야기</em></h2>'),
-        ('<small>7 Google reviews</small>', '<small>Google 후기 7개</small>'),
+        ('<small>6 Google reviews</small>', '<small>Google 후기 6개</small>'),
         ('<small>11 verified reviews</small>', '<small>인증된 후기 11개</small>'),
         ('<small>6 reviews</small>', '<small>후기 6개</small>'),
         ('<blockquote>', '<blockquote lang="en">'),
