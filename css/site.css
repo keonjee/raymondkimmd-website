@@ -511,6 +511,7 @@ h2 em { color: var(--gold-dark); }
 .guide-fig figcaption { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 14.5px; line-height: 1.6; color: var(--muted); }
 .fig-wide .fig-panel { flex-basis: 100%; max-width: 480px; }
 .fig-art img { display: block; width: 100%; height: auto; margin: 0 auto; }
+.fig-art-tall img { max-width: 440px; }
 @media (max-width: 560px) { .fig-panel { flex-basis: 100%; } }
 
 /* Note request worksheet */
@@ -570,6 +571,10 @@ h2 em { color: var(--gold-dark); }
 .nr-title { margin: 0 0 8px; }
 .nr-lede { font-size: 17px; line-height: 1.6; color: var(--ink); margin: 0 0 20px; }
 .cht-find { margin-top: 22px; padding: 20px 22px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.therapy-cols { grid-template-columns: 3fr 2fr; gap: 28px; }
+#therapy .intro { margin-bottom: 28px; }
+@media (max-width: 900px) { .therapy-cols { grid-template-columns: 1fr; gap: 20px; } }
+.therapy-cols .cht-find, .therapy-cols .pt-link { margin-top: 0; }
 .cht-find h3 { margin: 0 0 6px; font-size: 22px; }
 .cht-find p { margin: 0 0 14px; }
 .cht-find .btn { background: var(--navy); color: #fff; }

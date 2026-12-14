@@ -20,6 +20,8 @@ LABELS = {
         "cmc_jar_alt": "Hands opening a jar while wearing a thumb brace that supports the base of the thumb.",
         "cmc_brace_alt": "A soft black thumb brace that wraps around the wrist and the base of the thumb, leaving the thumb tip and fingers free.",
         "cmc_cap": "Two types of thumb braces. Both support the joint at the base of the thumb and leave your fingers free, so you can keep using your hand for everyday tasks like opening a jar.",
+        "bx_alt": "Illustration of a closed fist seen from the small finger side, with the bones drawn in. The break in the neck of the fifth metacarpal, just below the small finger knuckle, is shown in red.",
+        "bx_cap": "A boxer&rsquo;s fracture is a break in the neck of the fifth metacarpal, just below the knuckle of the small finger. The break is shown in red.",
         "ct_alt": "Illustration of the palm of a right hand showing the median nerve passing under the transverse carpal ligament at the wrist, with a cross-section of the carpal tunnel showing the nerve above the finger tendons.",
         "ct_palm": "Palm view", "ct_cross": "Cross-section of the wrist",
         "ct_numb": "Numbness and|tingling (shaded)", "ct_nerve": "Median|nerve", "ct_lig": "Transverse carpal|ligament (roof)",
@@ -51,6 +53,8 @@ LABELS = {
         "cmc_jar_alt": "Manos que abren un frasco usando un soporte que sostiene la base del pulgar.",
         "cmc_brace_alt": "Soporte blando negro que rodea la muñeca y la base del pulgar, y deja libres la punta del pulgar y los dedos.",
         "cmc_cap": "Dos tipos de soportes para el pulgar. Ambos sostienen la articulación de la base del pulgar y dejan libres los dedos, para que pueda seguir usando la mano en tareas diarias como abrir un frasco.",
+        "bx_alt": "Ilustración de un puño cerrado visto desde el lado del dedo meñique, con los huesos dibujados. La fractura del cuello del quinto metacarpiano, justo debajo del nudillo del meñique, se muestra en rojo.",
+        "bx_cap": "La fractura del boxeador es una fractura del cuello del quinto metacarpiano, justo debajo del nudillo del dedo meñique. La fractura se muestra en rojo.",
         "ct_alt": "Ilustración de la palma de una mano derecha que muestra el nervio mediano pasando bajo el ligamento carpiano transverso en la muñeca, con un corte transversal del túnel carpiano donde se ve el nervio sobre los tendones de los dedos.",
         "ct_palm": "Vista de la palma", "ct_cross": "Corte transversal de la muñeca",
         "ct_numb": "Adormecimiento y|hormigueo (sombreado)", "ct_nerve": "Nervio|mediano", "ct_lig": "Ligamento carpiano|transverso (techo)",
@@ -82,6 +86,8 @@ LABELS = {
         "cmc_jar_alt": "엄지 뿌리를 받쳐 주는 보조기를 착용하고 병뚜껑을 여는 손.",
         "cmc_brace_alt": "손목과 엄지 뿌리를 감싸고 엄지 끝과 손가락은 자유로운 검은색 부드러운 보조기.",
         "cmc_cap": "엄지 보조기 두 종류입니다. 둘 다 엄지 뿌리 관절을 받쳐 주면서 손가락은 자유롭게 움직일 수 있어, 병뚜껑을 여는 것 같은 일상 동작을 그대로 할 수 있습니다.",
+        "bx_alt": "주먹 쥔 손을 새끼손가락 쪽에서 본 그림으로, 뼈가 함께 그려져 있습니다. 새끼손가락의 큰 마디 바로 아래, 다섯째 중수골 목 부분의 골절이 빨간색으로 표시되어 있습니다.",
+        "bx_cap": "복서 골절은 다섯째 중수골의 목 부분, 즉 새끼손가락의 큰 마디 바로 아래가 부러진 것입니다. 부러진 곳은 빨간색으로 표시했습니다.",
         "ct_alt": "오른손 손바닥 그림. 정중신경이 손목의 횡수근인대 아래를 지나가는 모습과, 손가락 힘줄 위에 정중신경이 있는 손목터널 단면을 보여 줍니다.",
         "ct_palm": "손바닥 쪽", "ct_cross": "손목 단면",
         "ct_numb": "저림과 찌릿함|(색칠된 부위)", "ct_nerve": "정중신경", "ct_lig": "횡수근인대|(터널의 천장)",
@@ -409,6 +415,11 @@ def fig_carpal_tunnel_art(L, uid):
             f'width="1600" height="1200" loading="lazy"><figcaption>{L["ct_cap"]}</figcaption></figure>')
 
 
+def fig_boxers(L, uid):
+    return (f'<figure class="guide-fig fig-art fig-art-tall"><img src="/images/anatomy/boxers-fracture.jpg" alt="{L["bx_alt"]}" '
+            f'width="1000" height="1217" loading="lazy"><figcaption>{L["bx_cap"]}</figcaption></figure>')
+
+
 def fig_cmc_braces(L, uid):
     imgs = "".join(f'<img src="/images/anatomy/thumb-cmc-{n}.jpg" alt="{L["cmc_" + n + "_alt"]}" width="1000" height="750" loading="lazy">'
                    for n in ("jar", "brace"))
@@ -420,7 +431,7 @@ def fig_cmc_xray(L, uid):
             f'width="580" height="660"><figcaption>{L["cmc_xray_cap"]}</figcaption></figure>')
 
 
-FIGS = {"cmc-xray": fig_cmc_xray, "cmc-braces": fig_cmc_braces, "carpal-tunnel": fig_carpal_tunnel_art, "carpal-tunnel-drawing": fig_carpal_tunnel, "distal-radius": fig_distal_radius, "hand-fractures": fig_hand, "scaphoid": fig_scaphoid,
+FIGS = {"cmc-xray": fig_cmc_xray, "cmc-braces": fig_cmc_braces, "carpal-tunnel": fig_carpal_tunnel_art, "boxers-fracture": fig_boxers, "carpal-tunnel-drawing": fig_carpal_tunnel, "distal-radius": fig_distal_radius, "hand-fractures": fig_hand, "scaphoid": fig_scaphoid,
         "mallet": fig_mallet, "tfcc": fig_tfcc, "thumb-ucl": fig_ucl}
 
 

@@ -5,6 +5,7 @@ related: c:metacarpal-fracture, c:hand-finger-fractures, r:hand-fracture-fixatio
 ---
 ## ¿Qué es la fractura del boxeador?
 La fractura del boxeador es una fractura del cuello del quinto metacarpiano, el hueso de la palma que se une al dedo meñique. La fractura está justo debajo del nudillo. Recibe su nombre porque a menudo ocurre al golpear algo duro con el puño cerrado, pero también puede producirse por caídas, deportes y accidentes de trabajo. Es una de las fracturas de la mano más comunes que tratamos.
+[[fig:boxers-fracture]]
 ## Síntomas comunes
 - Dolor e hinchazón en el lado del meñique de la mano
 - Moretones que pueden extenderse a los dedos meñique y anular

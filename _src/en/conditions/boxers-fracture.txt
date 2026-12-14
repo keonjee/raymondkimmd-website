@@ -5,6 +5,7 @@ related: c:metacarpal-fracture, c:hand-finger-fractures, r:hand-fracture-fixatio
 ---
 ## What is a boxer's fracture?
 A boxer's fracture is a break in the neck of the fifth metacarpal, the bone in the palm that connects to the small (pinky) finger. The break is just below the knuckle. It gets its name because it often happens when a closed fist hits something hard, but falls, sports, and work injuries cause it too. It is one of the most common hand fractures we treat.
+[[fig:boxers-fracture]]
 ## Common symptoms
 - Pain and swelling on the pinky side of the hand
 - Bruising that can spread into the small and ring fingers
