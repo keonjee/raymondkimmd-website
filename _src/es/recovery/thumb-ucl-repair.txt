@@ -2,6 +2,7 @@ title: Después de la reparación del pulgar del esquiador (ligamento colateral 
 summary: Proteger el ligamento reparado del pulgar y volver al deporte.
 group: surgery
 related: c:thumb-ucl-injury, r:cast-splint-care
+search: ligamento del pulgar, esguince del pulgar, pulgar del esquiador
 ---
 ## Qué se hizo
 El ligamento colateral cubital roto en la base del pulgar se volvió a fijar al hueso, generalmente con un pequeño anclaje. En algunos casos se usó un injerto de tendón para reconstruir el ligamento.

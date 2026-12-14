@@ -2,6 +2,7 @@ title: Preparing for Hand Surgery
 summary: What to do in the days before surgery and on the day itself.
 group: selfcare
 related: r:cast-splint-care, r:returning-to-work
+search: before surgery, pre-op, fasting, eating, anesthesia, medications
 ---
 ## Before your surgery
 - Tell us about all of your medicines, especially blood thinners, diabetes medicines, and weight-loss injections. You will get specific instructions on which to stop and when.

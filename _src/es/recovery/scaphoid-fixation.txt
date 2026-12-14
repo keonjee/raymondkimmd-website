@@ -2,6 +2,7 @@ title: Después de la cirugía de fractura del escafoides
 summary: Proteger la fijación con tornillo mientras el hueso sana.
 group: surgery
 related: c:scaphoid-fracture, r:cast-splint-care
+search: muñeca rota, escafoides, tornillo
 ---
 ## Qué se hizo
 Se colocó un tornillo a través de la fractura del escafoides para mantener el hueso unido mientras sana. El tornillo se queda de forma permanente.

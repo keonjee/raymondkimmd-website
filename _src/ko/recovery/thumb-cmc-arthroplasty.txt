@@ -2,6 +2,7 @@ title: 엄지 관절염 수술 후 관리 (CMC 관절성형술)
 summary: 부목을 하는 기간, 재활치료, 손힘이 회복되는 과정을 안내합니다.
 group: surgery
 related: c:thumb-cmc-arthritis, r:cast-splint-care, r:home-hand-care
+search: 엄지 관절염, 엄지 통증, 관절염
 ---
 ## 어떤 수술을 받으셨나요?
 엄지 뿌리 쪽의 닳은 관절을 제거하고, 회복하는 동안 엄지가 흔들리지 않도록 받쳐 주는 수술입니다. 엄지를 받칠 때는 힘줄이나 봉합사를 쓰는 경우가 많습니다.

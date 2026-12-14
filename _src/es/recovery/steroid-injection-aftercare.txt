@@ -2,6 +2,7 @@ title: Después de una inyección de esteroide
 summary: Qué esperar después de una inyección de cortisona en la mano o la muñeca.
 group: selfcare
 related: c:trigger-finger, c:carpal-tunnel, c:thumb-cmc-arthritis
+search: cortisona, inyección, infiltración
 ---
 ## Qué se hizo
 Se inyectó una pequeña cantidad de esteroide (cortisona), por lo general mezclada con un anestésico, para reducir la inflamación en la vaina de un tendón, en una articulación o en el túnel carpiano.

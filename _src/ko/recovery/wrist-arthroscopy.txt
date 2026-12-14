@@ -2,6 +2,7 @@ title: 손목 관절경 수술 후 관리 (TFCC 수술 포함)
 summary: 인대나 TFCC 파열로 손목 관절경 수술을 받은 뒤의 회복 과정을 안내합니다.
 group: surgery
 related: c:tfcc-tear, c:wrist-ligament-injury, r:home-hand-care
+search: 손목 관절경, 삼각섬유연골, 손목 인대
 ---
 ## 어떤 수술을 받으셨나요?
 피부를 아주 작게 절개하고 손목 안에 작은 카메라를 넣어서 하는 수술입니다. 손목 안의 상태에 따라 찢어진 조직을 다듬거나(변연절제술) 봉합합니다.

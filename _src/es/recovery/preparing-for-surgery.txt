@@ -2,6 +2,7 @@ title: Cómo prepararse para una cirugía de mano
 summary: Qué hacer en los días antes de la cirugía y el mismo día.
 group: selfcare
 related: r:cast-splint-care, r:returning-to-work
+search: antes de la cirugía, ayuno, anestesia, medicamentos
 ---
 ## Antes de su cirugía
 - Infórmenos sobre todos sus medicamentos, en especial anticoagulantes, medicamentos para la diabetes e inyecciones para bajar de peso. Recibirá instrucciones específicas sobre cuáles suspender y cuándo.

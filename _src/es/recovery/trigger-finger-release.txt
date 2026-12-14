@@ -2,6 +2,7 @@ title: Después de la liberación del dedo en gatillo
 summary: Cuidado de la herida, mover el dedo de inmediato y regreso al uso normal.
 group: surgery
 related: c:trigger-finger, r:home-hand-care
+search: pulgar en gatillo, dedo trabado, chasquido, polea A1
 ---
 ## Qué se hizo
 Se abrió la parte apretada del túnel del tendón (la polea A1) en la palma para que el tendón se deslice sin trabarse.

@@ -2,6 +2,7 @@ title: 주상골 골절 수술 후 관리
 summary: 뼈가 붙을 때까지 손목을 보호하는 방법과 회복 과정을 안내합니다.
 group: surgery
 related: c:scaphoid-fracture, r:cast-splint-care
+search: 주상골, 손목 골절, 나사
 ---
 ## 어떤 수술을 받으셨나요?
 부러진 주상골에 나사를 넣어, 뼈가 붙을 때까지 단단히 잡아 주는 수술입니다. 나사는 빼지 않고 평생 그대로 둡니다.

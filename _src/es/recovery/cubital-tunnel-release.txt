@@ -2,6 +2,7 @@ title: Después de la liberación del túnel cubital
 summary: Cuidado del codo, movimiento suave y qué esperar mientras el nervio cubital se recupera.
 group: surgery
 related: c:cubital-tunnel, r:returning-to-work, r:home-hand-care
+search: túnel cubital, nervio cubital, codo, meñique dormido, adormecimiento, hormigueo
 ---
 ## Qué se hizo
 Se liberó el tejido apretado que cubre el nervio cubital en el codo para quitar la presión sobre el nervio. En algunos casos, el nervio también se movió hacia el frente del codo para que no se estire al doblar el brazo.

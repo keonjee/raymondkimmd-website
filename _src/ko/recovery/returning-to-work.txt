@@ -2,6 +2,7 @@ title: 직장 복귀와 운전
 summary: 직장, 운전, 일상 활동을 언제 다시 시작할 수 있는지 안내합니다.
 group: selfcare
 related: r:home-hand-care, r:preparing-for-surgery
+search: 직장, 운전, 업무 복귀, 소견서
 ---
 ## 직장 복귀
 복귀 시기는 수술 종류와 하시는 일에 따라 다릅니다. 일반적으로는 다음과 같습니다.

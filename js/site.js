@@ -30,7 +30,7 @@ document.querySelectorAll('[data-year]').forEach(function (el) {
       var inRegion = region === 'all' || sec.dataset.region === region;
       var shownHere = 0;
       sec.querySelectorAll('.cond').forEach(function (c) {
-        var hit = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
+        var hit = !q || c.textContent.toLowerCase().indexOf(q) !== -1 || plainText(c.dataset.terms || '').indexOf(plainText(q) || q) !== -1;
         c.style.display = inRegion && hit ? '' : 'none';
         if (inRegion && hit) shownHere++;
       });
@@ -79,4 +79,36 @@ document.querySelectorAll('.nav a').forEach(function (a) {
     opened.forEach(function (d) { d.open = false; });
     opened = [];
   });
+})();
+
+// Plain form for searching: lower case, no accents, apostrophes or punctuation
+function plainText(t) {
+  return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').replace(/['\u2018\u2019]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+
+// After Surgery & Self-Care: find a guide by title, summary or everyday words (data-terms)
+(function () {
+  var q = document.getElementById('hub-q');
+  if (!q) return;
+  var none = document.getElementById('hub-none');
+  var cards = Array.prototype.map.call(document.querySelectorAll('.hub .res'), function (c) {
+    return { el: c, text: plainText(c.textContent + ' ' + (c.dataset.terms || '')) };
+  });
+  function apply() {
+    var words = plainText(q.value).split(' ').filter(Boolean);
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = words.every(function (w) { return c.text.indexOf(w) !== -1; });
+      c.el.hidden = !hit;
+      if (hit) shown++;
+    });
+    document.querySelectorAll('.hub .res-grid').forEach(function (g) {
+      var any = !!g.querySelector('.res:not([hidden])');
+      g.hidden = !any;
+      g.previousElementSibling.hidden = !any;
+    });
+    none.hidden = shown > 0;
+  }
+  q.addEventListener('input', apply);
+  apply();
 })();

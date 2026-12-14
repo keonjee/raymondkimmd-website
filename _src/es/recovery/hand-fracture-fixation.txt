@@ -2,6 +2,7 @@ title: Después de la cirugía de fractura de la mano o de un dedo
 summary: Cuidado de la férula, movimiento temprano y terapia después de clavos, tornillos o una placa en la mano.
 group: surgery
 related: c:metacarpal-fracture, c:boxers-fracture, c:hand-finger-fractures, r:cast-splint-care, r:home-hand-care
+search: mano rota, dedo roto, metacarpiano, falange, fractura del boxeador, clavos, tornillos, placa
 ---
 ## Qué se hizo
 El metacarpiano o el hueso del dedo fracturado se alineó y se fijó con clavos, tornillos o una placa pequeña.

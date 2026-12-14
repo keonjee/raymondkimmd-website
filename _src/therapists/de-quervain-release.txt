@@ -6,9 +6,9 @@ protocol: Adapted from UVA Health rehabilitation guidelines
 source: uva-deQuarvain_s-release.pdf
 ---
 Phase I: Post-op splint (Week 1-2)
-- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
-- Orthosis: postoperative thumb spica splint
-- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Precautions: postoperative splint or soft dressing is case by case. Keep it on until Dr. Kim says to remove it. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative thumb spica splint or soft dressing, per Dr. Kim
+- Keep splint or dressing clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
 - Finger tendon glides (AROM/AAROM), finger ABD/ADD
 - AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
 - AROM elbow

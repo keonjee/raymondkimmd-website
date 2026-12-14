@@ -19,6 +19,7 @@ import html
 import json, os, re, glob, datetime, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import figures
+import card_art
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "_src")
@@ -191,6 +192,13 @@ def step_photos(name, lang):
                    f'<figcaption>{html.escape(t[lang][0])}</figcaption></figure>' for f, w, h, t in STEP_PHOTOS[name])
     return f'<div class="step-photos">{figs}</div>'
 
+
+# Search box on the After Surgery hub: (label, example text, message when nothing matches)
+HUB_SEARCH = {
+    "en": ("Find your guide", "Try broken wrist or mommy wrist", "No guide matches that search. Try another word, or call the office at (718) 208-1440."),
+    "es": ("Busque su guía", "Por ejemplo: muñeca rota", "Ninguna guía coincide con su búsqueda. Pruebe otra palabra o llame a la oficina al (718) 208-1440."),
+    "ko": ("안내문 찾기", "예: 손목 골절, 건초염", "검색 결과가 없습니다. 다른 단어로 찾아보시거나 (718) 208-1440으로 오피스에 전화하세요."),
+}
 
 GROUP_ORDER = ["Fractures", "Sports Injuries & Ligaments", "Nerve Compression", "Arthritis", "Tendons & Cysts"]
 
@@ -437,6 +445,10 @@ def build():
             # hub page
             canon, alt = url(sec, "", lang), url(sec, "", other)
             def card(slug, meta):
+                if sec == "recovery":  # colour picture on top, plus everyday search words (English ones work in every language)
+                    words = ", ".join(dict.fromkeys(filter(None, (meta.get("search"), data["en"][sec][slug][0].get("search"), data["en"][sec][slug][0]["title"]))))
+                    return (f'<a class="res has-art" href="{url(sec, slug, lang)}" data-terms="{html.escape(words, quote=True)}">{card_art.render(slug)}'
+                            f'<h3>{inline(meta["title"])}</h3><p>{inline(meta["summary"])}</p><span class="more">{L["read"]} &rarr;</span></a>')
                 return f'<a class="res" href="{url(sec, slug, lang)}"><h3>{inline(meta["title"])}</h3><p>{inline(meta["summary"])}</p><span class="more">{L["read"]} &rarr;</span></a>'
             blocks = []
             if sec == "conditions":
@@ -450,6 +462,9 @@ def build():
                 blocks.append(f'<div class="res-grid">{"".join(card(s_, m) for s_, (m, _) in items.items())}</div>')
             else:
                 title, intro = L["rec_hub"], L["rec_intro"]
+                lab, hint, none = HUB_SEARCH[lang]
+                blocks.append(f'<label class="hub-search" for="hub-q">{lab}<input id="hub-q" type="search" placeholder="{hint}" autocomplete="off"></label>\n'
+                              f'<p id="hub-none" role="status" hidden>{none}</p>')
                 for g, label in (("surgery", L["surgery"]), ("selfcare", L["selfcare"])):
                     cards = [card(s, m) for s, (m, _) in items.items() if m.get("group") == g]
                     if cards:

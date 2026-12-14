@@ -2,6 +2,7 @@ title: 스테로이드 주사 후 관리
 summary: 손이나 손목에 스테로이드(코르티손) 주사를 맞은 뒤 알아 두실 점을 안내합니다.
 group: selfcare
 related: c:trigger-finger, c:carpal-tunnel, c:thumb-cmc-arthritis
+search: 스테로이드 주사, 주사
 ---
 ## 어떤 주사를 맞으셨나요?
 힘줄을 싸는 막, 관절, 또는 손목터널의 염증을 줄이기 위해 소량의 스테로이드(코르티손)를 주사했습니다. 보통 국소 마취제를 섞어서 놓습니다.

@@ -2,6 +2,7 @@ title: 손목 골절 수술 후 관리 (원위 요골 금속판)
 summary: 부목 관리, 부기 줄이기, 재활치료, 물건을 들 수 있는 시기를 안내합니다.
 group: surgery
 related: c:distal-radius-fracture, r:cast-splint-care, r:home-hand-care, e:tendon-gliding
+search: 손목 골절, 원위 요골, 금속판, 나사
 ---
 ## 어떤 수술을 받으셨나요?
 부러진 요골을 제자리로 맞추고, 손목의 손바닥 쪽에 금속판과 나사를 대어 고정하는 수술입니다. 금속판은 보통 평생 그대로 두며, 제거해야 하는 경우는 드뭅니다.

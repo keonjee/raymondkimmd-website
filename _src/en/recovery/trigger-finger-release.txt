@@ -2,6 +2,7 @@ title: After Trigger Finger Release
 summary: Wound care, moving the finger right away, and return to normal use.
 group: surgery
 related: c:trigger-finger, r:home-hand-care
+search: trigger thumb, locking finger, stuck finger, clicking, catching, snapping, stenosing tenosynovitis, A1 pulley
 ---
 ## What was done
 The tight part of the tendon tunnel (the A1 pulley) in your palm was opened so the tendon can glide without catching.

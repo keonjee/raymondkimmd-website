@@ -2,6 +2,7 @@ title: 결절종 제거 수술 후 관리
 summary: 붕대 관리, 손목 운동, 수술 후 회복 과정을 안내합니다.
 group: surgery
 related: c:ganglion-cyst, r:home-hand-care
+search: 결절종, 물혹, 혹
 ---
 ## 어떤 수술을 받으셨나요?
 결절종(물혹)과 함께, 물혹이 관절이나 힘줄을 싸는 막과 이어져 있던 뿌리 부분까지 제거하는 수술입니다.

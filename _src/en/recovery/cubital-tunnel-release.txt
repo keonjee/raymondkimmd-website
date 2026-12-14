@@ -2,6 +2,7 @@ title: After Cubital Tunnel Release
 summary: Elbow care, gentle motion, and what to expect as the ulnar nerve recovers.
 group: surgery
 related: c:cubital-tunnel, r:returning-to-work, r:home-hand-care
+search: cubital tunnel syndrome, ulnar nerve, funny bone, elbow, numb pinky, small finger, numbness, tingling, pinched nerve
 ---
 ## What was done
 The tight tissue over the ulnar nerve at the elbow was released to take pressure off the nerve. In some cases, the nerve was also moved to the front of the elbow so it is not stretched when you bend your arm.

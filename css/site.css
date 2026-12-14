@@ -1297,3 +1297,13 @@ details.pt { padding: 0; scroll-margin-top: 110px; }
   .pt-phase li.warn, .pt-phase li.orth { margin: 4px 0 4px -14px; padding: 3px 8px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .pt-body .pt-foot { margin: 8px 0 0; font-size: 8.5pt; max-width: none; }
 }
+
+/* After Surgery & Self-Care hub: search box and picture cards */
+.hub-search { display: block; max-width: 560px; margin-bottom: 44px; font-size: 15px; font-weight: 600; color: var(--navy); }
+.hub-search input { display: block; width: 100%; margin-top: 8px; padding: 14px 16px; font: 400 17px/1.3 var(--sans); color: var(--ink); border: 1px solid #b9ad92; border-radius: 8px; background: #fff; }
+.hub-search input:focus { outline: 3px solid var(--accent); outline-offset: 1px; border-color: var(--navy); }
+.hub #hub-none + .hub-group { margin-top: 0; }
+.hub [hidden] { display: none; }
+.res.has-art { padding: 0 26px 26px; border-radius: 12px; overflow: hidden; }
+.res-art { display: block; height: 150px; margin: 0 -26px 14px; }
+.res-art svg { display: block; width: 100%; height: 100%; }

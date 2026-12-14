@@ -2,6 +2,7 @@ title: After Wrist Arthroscopy (Including TFCC Surgery)
 summary: Recovery after camera-assisted wrist surgery for ligament or TFCC tears.
 group: surgery
 related: c:tfcc-tear, c:wrist-ligament-injury, r:home-hand-care
+search: TFCC, wrist ligament, scapholunate, scope, keyhole, wrist sprain
 ---
 ## What was done
 A small camera was placed into your wrist through tiny incisions. Depending on what was found, torn tissue may have been cleaned up (debrided) or repaired.

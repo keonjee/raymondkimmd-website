@@ -2,6 +2,7 @@ title: After a Steroid Injection
 summary: What to expect after a cortisone shot in the hand or wrist.
 group: selfcare
 related: c:trigger-finger, c:carpal-tunnel, c:thumb-cmc-arthritis
+search: cortisone shot, cortisone, steroid shot, injection, flare
 ---
 ## What was done
 A small amount of steroid (cortisone), usually mixed with a numbing medicine, was injected to reduce inflammation in a tendon sheath, joint, or the carpal tunnel.

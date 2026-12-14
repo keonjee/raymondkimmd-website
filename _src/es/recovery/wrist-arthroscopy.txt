@@ -2,6 +2,7 @@ title: Después de la artroscopia de muñeca (incluida la cirugía del CFCT)
 summary: Recuperación después de una cirugía de muñeca con cámara por roturas de ligamentos o del CFCT.
 group: surgery
 related: c:tfcc-tear, c:wrist-ligament-injury, r:home-hand-care
+search: TFCC, ligamento de la muñeca, artroscopia, esguince de muñeca
 ---
 ## Qué se hizo
 Se introdujo una cámara pequeña en la muñeca por incisiones diminutas. Según lo que se encontró, el tejido roto se pudo limpiar (desbridar) o reparar.

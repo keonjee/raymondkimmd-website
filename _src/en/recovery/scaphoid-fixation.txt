@@ -2,6 +2,7 @@ title: After Scaphoid Fracture Surgery
 summary: Protecting the screw fixation while the bone heals.
 group: surgery
 related: c:scaphoid-fracture, r:cast-splint-care
+search: broken wrist, wrist fracture, navicular, screw, nonunion
 ---
 ## What was done
 A screw was placed across your scaphoid fracture to hold the bone together while it heals. The screw stays in place permanently.

@@ -2,6 +2,7 @@ title: Después de la extirpación de un quiste ganglionar
 summary: Cuidado del vendaje, movimiento y qué esperar después de la cirugía del quiste.
 group: surgery
 related: c:ganglion-cyst, r:home-hand-care
+search: bulto, bolita, quiste, ganglión
 ---
 ## Qué se hizo
 Se extirparon el quiste y su tallo, que lo une a la articulación o al revestimiento del tendón.

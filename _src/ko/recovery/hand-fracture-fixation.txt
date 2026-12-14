@@ -2,6 +2,7 @@ title: 손·손가락 골절 수술 후 관리
 summary: 핀, 나사, 금속판으로 고정한 뒤의 부목 관리, 손가락 운동, 재활치료를 안내합니다.
 group: surgery
 related: c:metacarpal-fracture, c:boxers-fracture, c:hand-finger-fractures, r:cast-splint-care, r:home-hand-care
+search: 손 골절, 손가락 골절, 중수골, 지골, 복서 골절, 핀, 나사, 금속판
 ---
 ## 어떤 수술을 받으셨나요?
 부러진 손허리뼈(중수골)나 손가락뼈를 제자리로 맞추고 핀, 나사, 또는 작은 금속판으로 고정하는 수술입니다.
