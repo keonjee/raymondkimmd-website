@@ -1,0 +1,21 @@
+title: Camitz Transfer (Palmaris Longus to APB)
+group: nerve
+order: 16
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Camitz Opponensplasty
+orthosis: Fabrication of custom static wrist and thumb orthosis: wrist 20 degrees flexion, thumb in wide palmar abduction directly under the index finger; designed to allow removal for AROM at 3 weeks. Worn during hand use at 4 weeks; discontinue at 5 weeks
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Day 10-14 - Week 3
+- Remove bulky dressing; light compression, finger socks or Coban
+- Fabricate orthosis
+
+Phase II: Week 3-5
+- Week 3: scar mobilization (massage, Rolyan 50/50, elastomer, Otoform K)
+- Week 3: AROM thumb flexion, extension, abduction, adduction, opposition to each digit, with Camitz activation; remove orthosis for wrist AROM
+- Week 4: light prehensile activities emphasizing wide palmar abduction, orthosis on
+
+Phase III: Week 5+
+- Discontinue orthosis
+- Progressive strengthening (foam ball, putty)
+- Emphasize prehension throughout. Goal is palmar abduction; opposition/pronation typically not achieved

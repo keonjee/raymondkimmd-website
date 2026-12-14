@@ -1,0 +1,24 @@
+title: Medial Epicondylectomy
+group: elbow
+order: 21
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Medial Epicondylectomy
+orthosis: Fabrication of custom long arm orthosis, worn between exercises and at night. Remove for short daytime periods from 3 weeks; continue at night. Discontinue at 6 weeks
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Week 1-3
+- Remove dressings; compressive dressings for edema
+- Fabricate long arm orthosis
+- AROM shoulder, elbow, forearm, wrist, 10 minutes 6 times daily
+- Elbow ROM with forearm pronated and wrist flexed; wrist ROM with elbow flexed (protects flexor-pronator mass)
+- Scar massage, silicone sheeting 12 hours daily. Desensitization. Cold pack after exercise
+
+Phase II: Week 3-6
+- Unrestricted AROM elbow, forearm, wrist, progressing gradually into lengthened position
+- Short daytime periods out of orthosis; night orthosis continues
+- Scar and edema management. Thermal modalities
+
+Phase III: Week 6+
+- PROM as needed for full ROM. Discontinue orthosis
+- Light strengthening: putty 5 minutes, wrist and elbow curls, forearm rotation 1-2 lbs, 1-2 times daily; start mid-range, avoid painful arcs
+- Week 9 to 6 months: increase intensity, add rotator cuff strengthening

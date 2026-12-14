@@ -1,0 +1,18 @@
+title: Cubital Tunnel Syndrome
+group: nerve
+order: 15
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Cubital Tunnel Syndrome, Conservative
+orthosis: Fabrication of custom static night orthosis or pillow splint holding elbow at 30-45 degrees flexion, about 6 weeks. Padded elbow sleeve (Heelbo) during the day
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Treatment
+- Ulnar nerve gliding exercises 3-4 times daily
+- Padded elbow sleeve during day
+- Night orthosis about 6 weeks
+
+Patient education / precautions
+- Avoid resting elbow on table, desk, car window
+- Avoid holding phone to ear with elbow bent
+- Avoid sustained elbow flexion and sleeping with elbow fully bent
+- Vary repetitive activities. Avoid vibration tools

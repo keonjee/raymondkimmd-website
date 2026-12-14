@@ -11,6 +11,19 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 GROUPS = [("tendon", "Tendon"), ("fracture", "Fracture and Joint Injury"), ("nerve", "Nerve"),
           ("arthritis", "Thumb and Finger Arthritis"), ("ligament", "Ligament and TFCC"),
           ("wrist", "Wrist Reconstruction"), ("soft", "Trigger Finger, De Quervain and Soft Tissue"), ("elbow", "Elbow")]
+# UVA-based protocols first, then our other protocols for procedures UVA does not cover.
+SETS = [("core", "UVA-Based Protocols", "Adapted from the UVA Health rehabilitation guidelines."),
+        ("more", "Other Protocols", "For conditions and procedures not covered above, grouped by source.")]
+# Other Protocols are grouped by where they come from (start of the protocol line). Anything else is "Other".
+SOURCES = [("Brigham and Women's", "Brigham and Women's"), ("Cincinnati", "Cincinnati"), ("", "Other")]
+
+
+def source(m):
+    if m.get("source", "").startswith("uva-"):
+        return ""
+    return next(label for start, label in SOURCES if m["protocol"].startswith(start))
+
+
 esc = lambda s: html.escape(s, quote=False)
 
 
@@ -40,10 +53,10 @@ def phases(body):
                 raise ValueError(l)
         m = re.match(r"(Phase [IVX]+): (.*)$", head)
         kicker, rest = (m.group(1), m.group(2)) if m else ("", head)
-        t = re.match(r"(.*?) ?\(((?:Day|Week|Month)[^()]*)\)$", rest)
+        t = re.match(r"(.*?) ?\(((?:Day|[Ww]eek|Month)[^()]*)\)$", rest)
         when = ""
         if t:
-            rest, when = t.groups()
+            rest, when = t.group(1), t.group(2)[0].upper() + t.group(2)[1:]
         elif re.match(r"(Day|Week)s? ", rest):
             rest, when = "", rest
         lis = "".join(li(i) for i in items)
@@ -59,20 +72,20 @@ def facts(m):
     return '<dl class="pt-facts">' + "".join(f"<div><dt>{k}</dt><dd>{esc(rng(v))}</dd></div>" for k, v in rows if v) + "</dl>"
 
 
-def build(header, footer, plaus):
-    items = []
-    for f in glob.glob(os.path.join(HERE, "therapists", "*.txt")):
-        meta, body = parse(f)
-        items.append((int(meta["order"]), os.path.basename(f)[:-4], meta, body))
-    items.sort()
+def groups(items, sid):
     blocks = []
-    for key, label in GROUPS:
+    region = [k for k, _ in GROUPS]
+    items = sorted(items, key=lambda i: (region.index(i[2]["group"]), i[0]))
+    heads = [label for _, label in GROUPS] if sid == "core" else [x[1] for x in SOURCES]
+    for label in heads:
         rows = []
         for _, slug, m, body in items:
-            if m["group"] != key:
+            src = source(m)
+            if (src or dict(GROUPS)[m["group"]]) != label:
                 continue
+            tag = esc(m["kind"]) + (f' <span class="pt-src">{esc(src)}</span>' if src else "")
             rows.append(f'''<details class="pt" id="{slug}">
-<summary><span>{esc(rng(m["title"]))}<small>{esc(m["kind"])}</small></span></summary>
+<summary><span>{esc(rng(m["title"]))}<small>{tag}</small></span></summary>
 <div class="pt-body">
 <div class="pt-letter"><img src="/images/northwell-lenox-hill-logo.jpg" alt="Northwell Lenox Hill Hospital" width="1869" height="900" loading="lazy"><p>Raymond Kim, MD | Orthopaedic Hand and Upper Extremity Surgery<br>Appointments (718) 208-1440 | Fax (646) 362-3000</p></div>
 <h3 class="pt-print-title">{esc(rng(m["title"]))}</h3>
@@ -82,7 +95,23 @@ def build(header, footer, plaus):
 <button type="button" class="btn btn-outline pt-print">Print this protocol</button>
 </div>
 </details>''')
-        blocks.append(f'<div class="pt-group"><h2 class="hub-group">{label}</h2>{"".join(rows)}</div>')
+        if rows:
+            blocks.append(f'<div class="pt-group" data-set="{sid}"><h3 class="hub-group">{esc(label)}</h3>{"".join(rows)}</div>')
+    return blocks
+
+
+def build(header, footer, plaus):
+    items = []
+    for f in glob.glob(os.path.join(HERE, "therapists", "*.txt")):
+        meta, body = parse(f)
+        items.append((int(meta["order"]), os.path.basename(f)[:-4], meta, body))
+    items.sort()
+    blocks, jump = [], []
+    for sid, stitle, sub in SETS:
+        mine = [i for i in items if i[2].get("source", "").startswith("uva-") == (sid == "core")]
+        jump.append(f'<a href="#{sid}">{stitle} ({len(mine)})</a>')
+        blocks.append(f'<div class="pt-set" id="{sid}" data-set="{sid}"><h2>{stitle}</h2><p>{sub}</p></div>')
+        blocks.extend(groups(mine, sid))
     body_html = f'''  <section class="page-hero guide-hero">
     <div class="wrap">
       <p class="eyebrow">For Therapists</p>
@@ -104,6 +133,7 @@ def build(header, footer, plaus):
     <div class="wrap pt-wrap">
       <p class="pt-note"><strong>Follow the patient&rsquo;s signed prescription first.</strong> If it differs from the protocol here, follow the prescription or call (718) 208-1440. Dr. Kim may change the timeline for an individual repair or fracture.</p>
       <label class="pt-search" for="pt-q">Find a protocol<input id="pt-q" type="search" placeholder="Try flexor, mallet, distal radius" autocomplete="off"></label>
+      <p class="pt-jump">{"".join(jump)}</p>
       {"".join(blocks)}
       <p id="pt-none" hidden>No protocol matches that search. Call (718) 208-1440 and we will help.</p>
     </div>
@@ -116,7 +146,7 @@ def build(header, footer, plaus):
     h = re.sub(r'<link rel="canonical"[^>]*>\n', "", h)
     h = re.sub(r'<div class="lang-pick">.*?</div>', lambda m: lang_pick("/therapists/", "/patients-ko.html#therapy", "en"), h, count=1, flags=re.S)
     h = h.replace('<meta name="theme-color"', '<meta name="robots" content="noindex, nofollow, noarchive">\n<meta name="theme-color"', 1)
-    h = h.replace("</body>", '<script src="/js/therapists.js"></script>\n</body>', 1)
+    h = h.replace("</body>", '<script src="/js/therapists.js?v=2"></script>\n</body>', 1)
     out = os.path.join(ROOT, "therapists", "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(h)

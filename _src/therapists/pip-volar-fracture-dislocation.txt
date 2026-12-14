@@ -1,0 +1,26 @@
+title: PIP Volar Fracture-Dislocation
+group: fracture
+order: 27
+kind: Per prescription
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) PIP Volar Fracture-Dislocation
+orthosis: Fabrication of custom dorsal finger gutter orthosis with PIP at neutral. Continuous to 4 weeks, then between exercises and all night. Discontinue daytime at 6 weeks; discontinue night at 8-10 weeks if no extensor lag
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Week 0-3
+- Remove bulky dressing, wound care. Edema control
+- PIP extension gutter
+- A/PROM MP and DIP
+
+Phase II: Week 4-6
+- Check fracture status with MD
+- AROM PIP
+- Orthosis between exercises and all night
+
+Phase III: Week 6-8
+- Discontinue daytime orthosis; continue at night. Buddy tape if needed
+- Light strengthening (cotton balls, rice)
+- Precautions: watch for extensor lag
+
+Phase IV: Week 8-10
+- Dynamic PIP/DIP flexion orthosis, only if no extensor lag
+- Discontinue night orthosis if no extensor lag

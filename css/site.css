@@ -1232,11 +1232,17 @@ html[lang="ko"] main h1 em, html[lang="ko"] main h2 em { font-style: normal; }
 .pt-note { margin: 0 0 26px; padding: 16px 20px; background: #f8efd9; border-left: 4px solid var(--gold); border-radius: 6px; }
 .pt-search { display: block; margin-bottom: 40px; font-size: 14px; font-weight: 600; color: var(--navy); }
 .pt-search input { display: block; width: 100%; margin-top: 8px; padding: 13px 14px; font: 400 17px/1.3 var(--sans); border: 1px solid #cfc6b1; border-radius: 8px; background: #fff; }
+.pt-jump { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 0 0 34px; }
+.pt-set { margin: 0 0 26px; padding-top: 26px; border-top: 3px solid var(--navy-3); scroll-margin-top: 90px; }
+.pt-set h2 { margin: 0 0 6px; }
+.pt-set p { margin: 0; }
+.pt-set[hidden] { display: none; }
 .pt-group { margin-bottom: 44px; }
 .pt-group .hub-group { margin: 0 0 6px; }
 details.pt { padding: 0; scroll-margin-top: 110px; }
 .pt summary { padding: 18px 0; align-items: center; line-height: 1.25; }
-.pt summary small { display: block; margin-top: 4px; font: 500 13px/1.3 var(--sans); color: var(--gold-dark); }
+.pt summary small { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 4px; font: 500 13px/1.3 var(--sans); color: var(--gold-dark); }
+.pt-src { padding: 2px 9px; border-radius: 10px; background: #eef3ea; color: var(--navy-3); }
 .pt-body { padding: 4px 0 30px; }
 .pt-letter, .pt-print-title { display: none; }
 .pt-facts { margin: 0 0 24px; background: var(--cream); border-radius: 8px; padding: 6px 20px; }

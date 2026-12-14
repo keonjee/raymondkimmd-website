@@ -18,6 +18,7 @@
   }
   function unlock() {
     gate.hidden = true; content.hidden = false;
+    content.querySelectorAll(".pt-letter img").forEach(function (i) { i.loading = "eager"; });
     try { sessionStorage.setItem("rk-pt", "1"); } catch (e) { }
     openTarget(target);
   }
@@ -48,6 +49,7 @@
       if (!d.hidden) any = true;
     });
     content.querySelectorAll(".pt-group").forEach(function (g) { g.hidden = !g.querySelector(".pt:not([hidden])"); });
+    content.querySelectorAll(".pt-set").forEach(function (s) { s.hidden = !content.querySelector('.pt-group[data-set="' + s.id + '"]:not([hidden])'); });
     document.getElementById("pt-none").hidden = any;
   });
 
@@ -55,7 +57,13 @@
     if (!e.target.classList.contains("pt-print")) return;
     var d = e.target.closest(".pt");
     items.forEach(function (x) { x.classList.toggle("printing", x === d); });
-    var img = d.querySelector("img");
-    (img.decode ? img.decode().catch(function () { }) : Promise.resolve()).then(function () { window.print(); });
+    // The letterhead is hidden on screen, so a lazy image would never load: load it now, and never wait long for it.
+    var img = d.querySelector("img"), done = false;
+    function go() { if (!done) { done = true; window.print(); } }
+    img.loading = "eager";
+    if (img.complete && img.naturalWidth) { go(); return; }
+    img.addEventListener("load", go);
+    img.addEventListener("error", go);
+    setTimeout(go, 1500);
   });
 })();

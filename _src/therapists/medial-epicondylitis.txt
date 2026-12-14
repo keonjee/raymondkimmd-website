@@ -1,0 +1,22 @@
+title: Medial Epicondylitis (Golfer's Elbow)
+group: elbow
+order: 23
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Medial Epicondylitis, Conservative
+orthosis: Consider fabrication of custom wrist immobilization orthosis, wrist neutral to 15 degrees flexion, worn at all times except bathing and HEP. Counterforce brace during functional use once flexor-pronator mass is non-tender
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Week 0-3
+- Goal: decrease pain, identify causative activities and modify them
+- Moist heat to proximal forearm 10 minutes 3 times daily and before HEP
+- Massage medial elbow and flexor-pronator mass 3-4 times daily, 10 minutes
+- AROM stretching unless it worsens pain
+
+Phase II: Week 3-6
+- AROM stretching wrist and forearm all planes
+- When pain is eliminated or very low: eccentric wrist flexion strengthening
+
+Phase III: Week 6+
+- PROM stretching wrist and forearm all planes
+- Progress strengthening as pain allows, short arc to full arc
+- BTE for return to work

@@ -6,6 +6,7 @@ protocol: Adapted from UVA Health rehabilitation guidelines
 source: uva-Extensor-Tendon-Repair-Zone-III-Early-Short-Arc-Motion.pdf
 ---
 Before starting
+- Only for central slip repair without lateral band involvement
 - Confirm with the surgeon that early short arc motion is prescribed
 - Not for patients starting therapy on or after post-op day 7 (use Delayed Mobilization)
 - Do not start with marked edema or stiffness

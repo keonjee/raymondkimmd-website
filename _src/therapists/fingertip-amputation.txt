@@ -1,0 +1,26 @@
+title: Fingertip or Partial Finger Amputation
+group: soft
+order: 14
+kind: Post-op
+protocol: Partial Finger Removal
+orthosis: Padded alumafoam finger splint crossing only the most distal remaining joint of the involved digit, applied with dry dressings at first visit. Remove for therapy exercises. Discontinue at 1-2 weeks and transition to soft tip protector; wean tip protector by 3-4 weeks
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Day 3-5
+- Remove surgical dressings, apply padded alumafoam splint (distal joint only) and new dry dressings
+- AROM/AAROM/PROM of the fingers and joints adjacent to the surgery site
+- Flexor and extensor tendon gliding
+- Wrist/forearm motion unrestricted
+- Edema control: Coban with dry surgical dressings
+- Instruct patient in desensitization techniques to prevent tip hypersensitivity
+
+Phase II: Week 1-2
+- Continue AROM/AAROM/PROM of the fingers
+- Discontinue splint, transition to soft tip protector
+- Once tip is dry, transition to Coban or silicone digit cap per therapist
+- Continue desensitization
+
+Phase III: Week 2-6
+- Wean soft tip protector by week 3-4
+- Begin grip strengthening with putty at week 3
+- Transition to independent HEP by week 6

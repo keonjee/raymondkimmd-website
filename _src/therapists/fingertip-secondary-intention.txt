@@ -1,0 +1,31 @@
+title: Fingertip Injury Healing by Secondary Intention
+group: soft
+order: 15
+kind: Post-op
+protocol: Fingertip Secondary Intention Healing (adapted in part from published semi-occlusive dressing studies)
+orthosis: Padded alumafoam or thermoplastic fingertip protector over the semi-occlusive dressing, crossing only the most distal remaining joint of the involved digit. Remove for therapy exercises. Transition to soft tip protector or silicone digit cap once wound has epithelialized
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Open wound (Day 3-5 until epithelialized, typically 3-5 weeks)
+- Semi-occlusive film dressing (Tegaderm / OPSITE / IV3000) over the tip, changed about weekly or sooner if leaking or dislodged
+- Exudate and odor under the film are expected; do not remove film for this alone
+- Fabricate fingertip protector at first visit, worn over dressing
+- AROM/AAROM/PROM of the fingers and joints adjacent to the wound; DIP AROM as tolerated
+- Flexor and extensor tendon gliding
+- Wrist/forearm motion unrestricted
+- Edema control: elevation, Coban to digit proximal to dressing
+- Light functional use with protector on
+- Precautions: keep dressing sealed; notify office for spreading erythema, purulence, fever, or increasing pain
+
+Phase II: Wound closed (epithelialized, typically week 3-5)
+- Discontinue film dressing
+- Transition to Coban or silicone digit cap per therapist; soft tip protector as needed, wean over 1-2 weeks
+- Desensitization program (graded textures, tapping, vibration)
+- Scar / pulp massage once skin is durable
+- Begin grip/pinch strengthening with putty
+- Continue AROM/AAROM/PROM to the fingers
+
+Phase III: Return to function (week 6-8)
+- Wean tip protector fully
+- Progress strengthening and functional use
+- Transition to independent HEP by week 8

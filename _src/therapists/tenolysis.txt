@@ -1,0 +1,24 @@
+title: Tendon Tenolysis
+group: tendon
+order: 34
+kind: Post-op
+protocol: Tendon Tenolysis
+orthosis: Only if a capsulotomy was done. MCP capsulotomy: hand-based safe position orthosis, MCPs at 70 degrees flexion, worn between therapy sessions. PIP capsulotomy: finger gutter, PIP in extension. Wean at week 4-6. Dynamic or progressive splinting and taping at any time per therapist
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate motion (Day 1-3 to Week 2)
+- AROM/AAROM/PROM of fingers and joints adjacent to the tenolysis
+- Flexor and extensor tendon gliding
+- Forearm motion unrestricted
+- Edema: Coban, digit sleeves, ACE wrap
+- Precautions: 2 lb lifting limit. No radial or ulnar deviation at joints that had a capsulotomy
+
+Phase II: Light resistance (Week 2-4)
+- Orthosis, if used, outside of exercises or for sleep
+- Continue Phase I exercises. Add gentle resistance
+- Continue edema control
+
+Phase III: Strengthening (Week 4-6)
+- Wean orthosis
+- Gentle finger strengthening with putty
+- Week 6: activity as tolerated, transition to HEP

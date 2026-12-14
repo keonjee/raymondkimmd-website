@@ -1,0 +1,22 @@
+title: Boutonniere, Chronic (Over 3 Weeks)
+group: tendon
+order: 29
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Boutonniere Deformity, Chronic
+orthosis: Serial static PIP extension orthoses or casts until full passive PIP extension. Then fabrication of custom clamshell PIP extension orthosis or cylinder cast with PIP at 0, worn continuously 8 weeks; then gutter/cast between exercises and at night; discontinue at 10-12 weeks
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+Pre-phase: serial static splinting to achieve full passive PIP extension
+
+Phase I: Immobilization (Week 0-8)
+- Clamshell orthosis or cylinder cast, PIP at 0, continuous
+- A/PROM MP and DIP only (keeps lateral bands dorsal to PIP axis)
+
+Phase II: Week 8-10
+- Week 8: AROM and gentle PROM PIP 6 times daily. Continue isolated DIP active and passive stretching
+- Orthosis/cast between exercises and at night
+- Week 9: taping or dynamic flexion orthosis as needed. If extensor lag increases beyond 20 degrees, reduce or stop
+
+Phase III: Week 10-12
+- Discontinue extension orthosis. Monitor PIP extension
+- Dynamic flexion orthosis as needed for full flexion

@@ -1,0 +1,31 @@
+title: Thumb Extensor Injury or Repair, Zones I-II (Mallet Thumb)
+group: tendon
+order: 32
+kind: Post-op or nonoperative
+protocol: Brigham and Women's Thumb Extensor Zones TI-TII
+orthosis: Zone TI: thumb IP orthosis, IP 0-15 degrees hyperextension (0 for bony mallet). Zone TII: short opponens with MCP and IP at 0, thumb radial abduction. Operative: 100% for 5-6 weeks. Nonoperative: 100% for 8 weeks
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+General precautions
+- No resistance for 8 weeks. No gripping or pinching in orthosis
+- Zone TI: no IP ROM for 6 weeks (bony) to 8 weeks (tendinous). IP stays extended during orthosis/cast checks
+- Tendon may adhere to bone and dorsal capsule in TI-TII
+
+Phase I: Immediate (Day 1 - Week 6-8)
+- Zone TI: no thumb IP motion
+- Zone TII: week 3, remove orthosis for AROM 25-30 degrees short arc to IP and MCP; week 4, 35-40 degrees flexion with isolated active extension/flexion
+- Daily skin checks with IP held extended
+- If swan-neck develops, reduce passively; dorsal block orthosis with MCP at 30 degrees flexion
+- Check orthosis fit every 1-2 weeks
+
+Phase II: Protection (Week 6-8)
+- Zone TI: remove orthosis for exercise only, otherwise 100%
+- Zone TI bony: gentle active IP flexion to 10 degrees; place/hold thumb extension; increase 10 degrees per week if IP maintains 0 actively
+- Zone TI tendinous: same progression starting week 8
+- Zone TII: discharge orthosis; progress AROM slowly
+
+Phase III: Intermediate (Week 8-12)
+- Zone TI: wean orthosis during day; continue at night for 4 weeks
+- Fine motor activity and AROM program
+- Week 8: start light pinching and grasping
+- Light function: typing, writing, dressing, eating. Consider occupational and sport demands

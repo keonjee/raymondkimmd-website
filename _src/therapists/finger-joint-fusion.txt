@@ -2,7 +2,7 @@ title: Finger Joint Fusion (DIP, PIP, MCP)
 group: arthritis
 order: 15
 kind: Post-op
-protocol: Shihabi Finger Joint Fusion
+protocol: Finger Joint Fusion
 orthosis: DIP fusion: DIP gutter spanning P2 and P3, PIP free. PIP fusion: hand-based volar orthosis spanning PIP and MCP, DIP free; at week 4 may cut down to finger-based spanning PIP only. MCP fusion: hand-based volar orthosis spanning MCPs, PIP and DIP free. Thumb MCP fusion: hand-based thumb spica, CMC in palmar abduction and opposition, IP free
 frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
 ---

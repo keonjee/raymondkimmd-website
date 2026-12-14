@@ -1,0 +1,25 @@
+title: Nail Bed Repair or Fingertip Crush Injury
+group: soft
+order: 16
+kind: Post-op
+protocol: Nail Bed Repair / Fingertip Crush Injury
+orthosis: Padded alumafoam splint crossing only the most distal joint, off for exercises. Change to soft tip protector at week 1-2, wean by week 3-4
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Protection (Day 3-5)
+- Remove surgical dressings. Apply splint and new dry dressings
+- AROM/AAROM/PROM of fingers and joints adjacent to the surgery site
+- Flexor and extensor tendon gliding
+- Wrist and forearm motion unrestricted
+- Edema: Coban with dry dressings
+- Teach desensitization as soon as the soft tissue allows
+
+Phase II: Motion (Week 1-2)
+- Discontinue splint, transition to soft tip protector
+- Once the tip is dry, Coban for light protection
+- Continue AROM/AAROM/PROM of fingers and desensitization
+
+Phase III: Strengthening (Week 2-6)
+- Wean tip protector by week 3-4
+- Week 3: grip strengthening with putty
+- Week 6: transition to HEP

@@ -1,0 +1,35 @@
+title: Elbow Fracture ORIF (Radial Head or Olecranon)
+group: elbow
+order: 20
+kind: Post-op
+protocol: Brigham and Women's Elbow ORIF (Radial Head / Olecranon)
+orthosis: Custom posterior elbow orthosis, elbow 90 degrees flexion, forearm neutral, wrist support for comfort, or hinged elbow brace or sling only (per prescription)
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate post-op (Week 1-2)
+- Fabricate orthosis at first OT visit (day 2-3)
+- AROM shoulder, wrist, hand
+- Elbow/forearm AROM flexion/extension and pronation/supination within stable arc; gravity assist as needed
+- Stabilize shoulder so motion occurs through the elbow. Elbows stiffen quickly: confirm correct HEP early
+- Edema: compression sleeve/glove, cold/heat, elevation above heart
+- Precautions: NWB involved extremity. No lifting, pushing, pulling
+
+Phase II: Protection (Week 2-6)
+- Weeks 2-3: A/AAROM elbow and forearm. Orthosis at all times except hygiene and HEP. Light ADLs with orthosis on
+- Week 4: begin PROM elbow and forearm
+- Week 4: out of orthosis at home; continue in crowds and at night
+- Light functional activities out of orthosis at 3-4 weeks (dressing, bathing, grooming)
+- Scar management once incision healed (massage, scar pad)
+- Precautions: NWB involved extremity. No heavy lifting; light lifting limit per prescription
+
+Phase III: Intermediate (Week 6-12)
+- Discontinue orthosis by week 6
+- Static progressive orthosis: not indicated or OK to fabricate for stiffness (per prescription)
+- Progress PROM. Joint mobilization humeroulnar, humeroradial, and PRUJ as indicated
+- Progressive resistive exercise elbow starting week 6-8
+- Weight bearing: tabletop/counter, progress to wall push-ups, quadruped, modified push-ups
+- Functional outcome measure (QuickDASH)
+
+Phase IV: Advanced strengthening (Week 12-20)
+- Formal therapy typically complete by week 8-12; transition to independent HEP
+- Work conditioning/hardening or return-to-sport progression as needed

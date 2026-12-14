@@ -1,0 +1,19 @@
+title: Carpal Tunnel Syndrome
+group: nerve
+order: 14
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Carpal Tunnel Syndrome, Conservative
+orthosis: Prefabricated wrist cock-up orthosis at 0-10 degrees extension, full time for 3 weeks, then night only for 3 more weeks. Check fit and size
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Initial visit
+- Anatomy education and handouts
+- Orthosis fit and wear schedule
+- Tendon and nerve gliding exercises (six pack handout)
+
+Precautions / activity modification
+- Avoid repetitive wrist flexion/extension, repetitive grip and pinch
+- Avoid restrictive objects around wrist and repetitive pressure over carpal tunnel
+
+Note
+- MD may consider steroid injection if no relief after 4-6 weeks of orthosis program

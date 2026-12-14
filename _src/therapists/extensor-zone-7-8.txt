@@ -1,0 +1,29 @@
+title: Extensor Tendon Repair, Zones VII-VIII
+group: tendon
+order: 31
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Extensor Zones VII-VIII Repair
+orthosis: Fabrication of custom forearm-based orthosis: wrist 40 degrees extension, MPs 10-15 degrees flexion, IPs fully extended, continuous. At 2 weeks, modify to MP flexion block (MPs 10-15 degrees flexion, IPs free), well-rounded padded distal edge. At 6 weeks if no lag, convert to wrist cock-up at 30 degrees extension; wean from 8 weeks
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immobilization (Week 0-2)
+- Light compressive dressing. Forearm-based orthosis continuously
+
+Phase II: Week 2-4
+- Modify orthosis to MP flexion block, IPs free
+- Sutures out; scar massage 6-8 times daily. Edema control
+- Gentle active IP flexion in orthosis 6 times daily; active assist with other hand if needed
+
+Phase III: Week 4-6
+- Week 4: active wrist and digit flexion hourly; intrinsic minus and intrinsic plus exercises
+- Orthosis between exercises and at night. Scar massage. Buddy straps as needed
+- Scar adhesion: daytime dynamic extension orthosis with resting pan
+- FES for tendon excursion as needed
+
+Phase IV: Week 6-10
+- Week 6: passive wrist and digit flexion. Watch for extensor lag; if lag, decrease passive flexion
+- Gentle flexion taping or dynamic flexion orthosis
+- No lag: convert to wrist cock-up at 30 degrees extension
+- Week 7: dynamic extension orthosis if needed
+- Week 8: gentle progressive strengthening; gradually decrease wrist cock-up
+- Week 10: normal use of hand

@@ -1,0 +1,23 @@
+title: Proximal Phalanx Fracture, Closed Treatment
+group: fracture
+order: 23
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Proximal Phalanx Fracture, Closed Treatment
+orthosis: Fabrication of custom forearm-based safe position orthosis including involved and adjacent digits, worn at all times except bathing. Wean at 6 weeks, continue in public 1-2 more weeks. Night extension orthosis if extension deficits
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+Considerations
+- Base and head/neck fractures heal faster than midshaft and may mobilize earlier, per MD
+
+Phase I: Week 0-3
+- Safe position orthosis at all times except bathing
+- Gentle AROM IPs with P1 supported
+- Edema: light compression sleeve, finger sleeves, Coban
+
+Phase II: Week 3-6
+- AROM all digits 6-8 times daily, 10 minutes: FDS/FDP blocking, reverse blocking, composite AROM
+- Week 6: wean orthosis; continue in public 1-2 weeks. Buddy straps. Night extension orthosis if extension deficits
+
+Phase III: Week 8-12
+- Week 8: if healed and MD approves, putty strengthening, PROM, progress to BTE/work simulator
+- Week 10-12: resume normal activities

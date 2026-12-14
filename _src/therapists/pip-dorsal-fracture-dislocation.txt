@@ -1,0 +1,22 @@
+title: PIP Dorsal Fracture-Dislocation, Stable
+group: fracture
+order: 26
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) PIP Dorsal Fracture-Dislocation, Stable
+orthosis: Per MD: buddy taping proximal and distal to joint or figure-of-8 orthosis with PIP in 10-30 degrees flexion for daytime plus custom dorsal finger gutter for night in same PIP flexion (per prescription). Reduce dorsal gutter flexion 10 degrees per week from week 3 to full extension by week 6. Discontinue figure-of-8 at 6 weeks; night orthosis as needed
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Week 0-3
+- Edema: Coban, edema sleeve
+- Orthosis per MD
+- A/PROM within confines of orthosis hourly
+
+Phase II: Week 3-6
+- Continue edema control
+- Serially decrease dorsal gutter flexion 10 degrees per week; full extension by week 6
+- PROM and AROM hourly
+
+Phase III: Week 6+
+- Discontinue daytime figure-of-8. Night orthosis as needed to maintain extension
+- Strengthening. Buddy tape for activity
+- Dynamic extension orthosis with MD approval if PIP contracture persists

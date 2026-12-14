@@ -1,0 +1,26 @@
+title: Lateral Epicondylitis (Tennis Elbow)
+group: elbow
+order: 22
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Lateral Epicondylitis, Conservative
+orthosis: Wrist orthosis to rest wrist extensors, day and night or night only (per prescription) per MD. Counterforce brace once pain is not reported
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Evaluation
+- AROM elbow, forearm, wrist. Pain at rest and with activity. Grip and pinch strength. DASH
+
+Patient education
+- Anatomy and overuse mechanism. Identify and modify overuse in ADLs, work, recreation
+- Lift and carry palm up rather than palm down
+- Sleep with wrist neutral, avoid fetal arm position
+
+HEP
+- Heat and massage to elbow and forearm
+- ROM shoulder, elbow, forearm, wrist, digits
+- Passive stretch wrist and digit extensors with elbow extended. Rest the extremity
+
+Therapy (1-2 times weekly as needed)
+- Moist heat, massage of extensor muscles and lateral epicondyle, HEP review
+- Ultrasound for pain and tissue flexibility. Iontophoresis with dexamethasone if pain constant
+- Counterforce brace once pain-free
+- Eccentric strengthening with MD approval once pain resolved, for return to work

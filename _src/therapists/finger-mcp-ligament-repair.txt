@@ -1,0 +1,29 @@
+title: Finger MCP Ligament Repair or Reconstruction
+group: ligament
+order: 20
+kind: Post-op
+protocol: Finger MCP Ligament Repair/Reconstruction
+orthosis: Removable short arm volar finger gutter: wrist 10 degrees extension, MCP 10 degrees flexion, P1 blocked, IPs free. Blocking flare on the side of the phalanx opposite the repair (ulnar flare for a radial collateral repair). Wean from week 6, goal to stop daytime use by week 8
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Protection (Week 2-3)
+- Fabricate orthosis
+- HEP: finger IP motion
+- Edema modalities per therapist
+- Precautions: 2 lb lifting limit. No pinching or gripping
+
+Phase II: Motion (Week 3-6)
+- Formal therapy starts at week 3
+- Orthosis off for therapy and home exercises, on otherwise
+- AROM/AAROM MCP, flexion and extension only
+- AROM/AAROM/PROM wrist and IPs, flexion and extension only
+- Precautions: no radial or ulnar deviation. 2 lb lifting limit until week 6
+
+Phase III: Strengthening (Week 6-12)
+- Wean orthosis. May buddy tape to the finger on the side of the repair
+- Add PROM to AROM/AAROM of fingers and wrist
+- Week 6: putty strengthening, advance gradually
+- Week 8: if index finger, gentle progressive pinch strengthening
+- Week 10: HEP, or work conditioning as needed
+- No restrictions after week 12
+- Precautions: 5 lb lifting limit from week 6, 15 lb from week 8

@@ -1,0 +1,22 @@
+title: Extensor Tendon Repair, Zone II
+group: tendon
+order: 30
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Extensor Zone II Repair
+orthosis: Fabrication of custom finger gutter orthosis with PIP/DIP at 0 extension (day 3-5). At 2 weeks, fabricate exercise orthosis allowing 20 degrees PIP flexion only; advance to 30 degrees at week 3 and 40 degrees at week 4. Discharge at 6 weeks; night orthosis as needed for lag
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Day 3-5 - Week 2
+- Fabricate finger gutter orthosis, PIP/DIP at 0
+- Edema control: Coban or digital sleeve. Scar massage after suture removal
+
+Phase II: Week 2-6
+- Week 2: exercise orthosis allowing 20 degrees PIP flexion; HEP 4 times daily
+- Week 3: exercise orthosis to 30 degrees PIP flexion
+- Week 4: exercise orthosis to 40 degrees PIP flexion
+- Monitor for extension lag; if lag, discontinue exercises
+- Continue edema control and scar massage
+
+Phase III: Week 6-8
+- Week 6: discharge orthosis; night orthosis as needed for lag. AROM including tendon glides
+- Week 8: strengthening; PROM if needed

@@ -1,0 +1,28 @@
+title: CMC Fracture-Dislocation, Reduction and Pinning
+group: fracture
+order: 30
+kind: Post-op
+protocol: CMC Fracture/Dislocation Reduction and Pinning
+orthosis: Short arm cast for the first 6 weeks, then removable short arm wrist brace for 2 more weeks. Wean daytime use by week 8. Brace for heavy activity as needed up to week 12
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immobilization (Week 0-6)
+- Short arm cast. Home motion program
+- Formal therapy starts at week 4 if finger stiffness is a problem, week 6 if not
+
+Phase II: Motion (Week 6-8)
+- Discontinue cast, transition to removable wrist brace
+- AROM/AAROM of fingers and wrist
+- Edema control per therapist
+- Precautions: 5 lb lifting limit
+
+Phase III: Strengthening (Week 8-12)
+- Wean brace
+- Add PROM to AROM/AAROM of thumb and wrist
+- Putty strengthening, advance gradually
+- Goal: finish formal therapy by week 10 unless work conditioning is needed
+- Precautions: 15 lb lifting limit
+
+Phase IV: Return to activity (Week 12+)
+- HEP, or work conditioning as needed
+- No restrictions after week 12

@@ -1,0 +1,26 @@
+title: Hemi-Hamate Arthroplasty (PIP)
+group: fracture
+order: 28
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Hemi-Hamate Arthroplasty
+orthosis: Fabrication of custom dorsal blocking gutter orthosis (PIP and DIP) with PIP in 20-30 degrees flexion and DIP full extension, continuous wear; OR figure-of-8 orthosis allowing full flexion and blocking PIP extension at 20-30 degrees. Discontinue at 4-5 weeks; then static progressive night extension orthosis until about 12 weeks
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Week 1-3 (start 7-10 days post-op)
+- Remove bulky dressing, wound care. Light compression (finger sleeves, glove, Coban)
+- Fabricate dorsal blocking or figure-of-8 orthosis
+- A/PROM into flexion within orthosis. If dorsal gutter, remove hourly and exercise without extending PIP past the block
+- Blocking exercises, emphasis on DIP
+
+Phase II: Week 3-5
+- Suture removal around 3 weeks (delayed due to immediate motion)
+- Reverse blocking within confines of orthosis (exercise orthosis may help protect extension)
+- Scar management when appropriate
+- NMES to enhance FDS/FDP excursion as needed
+- Week 4-5: discontinue figure-of-8/dorsal blocking orthosis. Buddy straps full time with edema sleeves. Begin static progressive night extension orthosis
+- Week 4-5: continue A/PROM, aggressive scar management, gentle passive extension in clinic
+
+Phase III: Week 6-8
+- Week 6-7: grade I-II strengthening. Passive extension added to HEP. DIP clips (elastic glove stretching) 4-5 times daily. Ultrasound for volar adhesions as needed
+- Week 7-8: progressive strengthening. Dynamic PIP extension orthosis if needed
+- Night extension orthosis until about 12 weeks
