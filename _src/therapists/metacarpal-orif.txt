@@ -1,0 +1,25 @@
+title: Metacarpal Fracture ORIF
+group: fracture
+order: 20
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Metacarpal Fracture ORIF
+orthosis: Fabrication of custom forearm-based safe position orthosis: wrist 15 degrees extension, MPs 50-70 degrees flexion; IPs free if no PIP extensor lag. Between exercises and at night; wean from 4-6 weeks, discontinue by 6-8 weeks
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Day 2-14
+- Dressing removal, incision care. Scar massage with antibiotic ointment, then lotion once closed
+- Edema: elastic stockinette, Coban, Isotoner glove. Elevation, thermal modalities
+- Fabricate safe position orthosis
+- AROM 10-minute sessions every 1-2 hours: isolated MP flexion with IPs extended, composite flexion/extension, isolated EDC/EIP/EDQM, differential tendon glides
+- Gentle PROM as swelling and pain improve
+
+Phase II: Day 10-14 - Week 4
+- Scar control within 48 hours of suture removal (silicone gel, elastomer, Otoform)
+- Dynamic flexion orthosis or taping for MP/IP flexion
+- Precautions: monitor MP extensor lag; if over 15 degrees, minimize or stop passive and dynamic flexion
+- Ultrasound for tissue elasticity and tendon excursion
+
+Phase III: Week 4-8
+- Gradually reduce orthosis wear, discontinue by 6-8 weeks
+- Light daily activities. Light putty strengthening
+- Week 6-8: all activities except possibly heavy lifting/contact sports. BTE, free weights, HEP

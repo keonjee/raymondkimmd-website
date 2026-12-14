@@ -1,0 +1,22 @@
+title: Metacarpal Fracture, Closed Treatment
+group: fracture
+order: 22
+kind: Nonoperative
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Metacarpal Fracture, Closed Treatment
+orthosis: Fabrication of custom orthosis or cast: MPs 50-70 degrees flexion, wrist 15 degrees extension, IPs neutral if included; bivalve option for added fracture support. Discontinue at 5-8 weeks when healed
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Week 1-3
+- Edema control: elastic stockinette, Coban, ice, elevation
+- Orthosis or cast
+- AROM uninvolved joints
+
+Phase II: Week 2-5 (stable fracture)
+- Continue edema control
+- AROM MP flexion/extension, composite and isolated EDC
+- AROM wrist flexion/extension. PROM IPs for intrinsic stretch
+
+Phase III: Week 5-8 (healed fracture)
+- Discontinue orthosis
+- Gentle PROM with MD approval. Tendon glides. Increase ADL use
+- Week 8: progressive resistive exercise; resume sport/job-specific activity

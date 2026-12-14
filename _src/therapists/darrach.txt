@@ -1,0 +1,29 @@
+title: Darrach Procedure (Distal Ulna Resection)
+group: wrist
+order: 12
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Wrist-Darrach-procedure.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar wrist or long arm splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow if free of the splint
+
+Phase II: Protected rotation (Week 2-8)
+- Precautions: no passive forearm rotation, and pronation only to midrange, until week 6. No lifting or gripping. No resistance until after week 8
+- Orthosis: cast until week 3-4 per surgeon, then wrist orthosis in neutral, full time except hygiene and ROM, until week 8
+- AROM fingers and elbow. Light dexterity with the forearm neutral until week 6
+- Week 4: midrange AROM wrist flexion/extension. AROM forearm from full supination to midrange pronation
+- Week 6: progress forearm and wrist motion as tolerated
+- Scar management
+
+Phase III: Strengthening (Week 8-12)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: wean by day. Night wear until week 10-12
+- Week 8: gentle PROM wrist and forearm to functional motion
+- Week 10: progressive strengthening wrist, forearm and grip
+- Forearm stretches. Dexterity. Progress ADLs, pain as the guide

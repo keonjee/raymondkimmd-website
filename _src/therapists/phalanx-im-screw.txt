@@ -1,0 +1,23 @@
+title: Phalanx Fracture, Intramedullary Screw
+group: fracture
+order: 24
+kind: Post-op
+protocol: Cincinnati (Beacon Orthopaedics) Phalanx Fracture, Intramedullary Headless Screw
+orthosis: Fabrication of custom 3/4 circumferential (taco/clamshell) finger orthosis with PIP and DIP in full extension, MCP free. Between exercises and at night; discontinue at 4 weeks if fracture healed
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Day 3-5 - Week 2
+- Remove bulky dressing; light compressive dressing for edema
+- Fabricate taco/clamshell orthosis
+- Full MCP ROM immediately
+- Gentle AROM all joints out of orthosis 4 times daily
+
+Phase II: Week 2-4
+- Gentle PROM all joints. Gentle blocking exercises
+- Orthosis between exercises and at night
+- Scar and soft tissue mobilization
+
+Phase III: Week 4-6
+- Week 4: discontinue orthosis if fracture healed
+- Buddy tape weeks 4-6 for gripping/lifting
+- Week 6: begin and progress strengthening

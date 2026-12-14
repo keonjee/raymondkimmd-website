@@ -1,0 +1,21 @@
+title: Digital Nerve Repair
+group: nerve
+order: 13
+kind: Post-op
+protocol: Shihabi Digital Nerve Repair
+orthosis: Short arm dorsal blocking orthosis, worn full time: wrist neutral, MCPs of injured fingers 50 degrees flexion, IPs in extension. From week 3, increase MCP extension 15 degrees weekly. May convert to hand-based at week 4
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Protection (Week 2-4)
+- Fabricate dorsal blocking orthosis, worn full time
+- Active flexion and extension within the orthosis, plus passive flexion
+- HEP: AROM and AAROM hourly within the orthosis
+- Edema control per therapist
+
+Phase II: Motion and strengthening (Week 4-8)
+- Discontinue dorsal blocking orthosis
+- Manual desensitization and sensory re-education as needed
+- Begin passive extension; continue AROM/AAROM fingers
+- Finger extension orthosis if extension lag or flexion contracture
+- Week 6: gentle strengthening
+- Week 6-8: transition to HEP

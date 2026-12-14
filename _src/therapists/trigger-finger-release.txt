@@ -1,0 +1,29 @@
+title: Trigger Finger Release
+group: soft
+order: 10
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Trigger-finger-release.pdf
+---
+Phase I: Post-op (Week 1-2)
+- Precautions: keep postoperative dressing 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: none
+- Keep dressing clean and dry. Elevate. NWB surgical arm
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM wrist 4-way, forearm rotation and elbow
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Motion (Week 2-6)
+- Precautions: no resistance until week 4-6, by soft tissue healing
+- Orthosis: none unless PIP flexion contracture. If contracture: static extension at night, or dynamic PIP extension. Padded or compression glove for comfort or swelling
+- Joint blocking of the involved finger. Tendon glides, place and hold for active lag. Finger ABD/ADD
+- Thumb: FPL glides with blocking, abduction, opposition to each fingertip
+- Dexterity. Scar management, desensitization
+- Teach grip and hand positions that help prevent triggering in other fingers
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: avoid irritating the soft tissues with strengthening and ADLs
+- Orthosis: continue as above if contracture persists. Padded glove for weight bearing, anti-vibration gloves for power tools
+- Gentle strengthening as tolerated
+- If end-range flexion is short: active hook fist, and reverse blocking for PIP extension
+- Progress ADLs, pain as the guide

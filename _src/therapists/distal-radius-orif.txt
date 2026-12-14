@@ -1,0 +1,35 @@
+title: Distal Radius Fracture ORIF
+group: fracture
+order: 10
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Distal-radius-ORIF.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar wrist or Muenster splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM thumb IP/MCP and elbow if free of the splint
+
+Phase II: Early motion (Week 2-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No resistance until week 6
+- Orthosis: wrist orthosis full time including sleep. Off for hygiene and exercises
+- Finger tendon glides, finger ABD/ADD. Place and hold for any active lag
+- FPL glides: thumb blocking with active IP flexion/extension
+- AROM wrist 4-way and forearm rotation. After week 4: add gentle AAROM (gravity or light assist)
+- AROM elbow and shoulder. Light dexterity. Compression and scar management
+
+Phase III: Strengthening (Week 6-8)
+- Precautions: intra-articular fractures: no weight bearing until at least week 10-12 and cleared by surgeon. No forceful wrist manipulation. Avoid EDC substitution for wrist extension
+- Orthosis: week 6, off for light seated ADLs. Week 8, wean as tolerated, night wear as needed
+- Long, low-load stretch for wrist and forearm deficits
+- Isolated wrist extension strengthening, submaximal wrist isometrics, then PREs wrist and forearm
+- Week 8: light proximal strengthening
+- Hold resistance if there is delayed soreness, or swelling with loss of motion
+
+Phase IV: Return to activity (Week 8-12)
+- Precautions: weight bearing as in Phase III. Avoid pain with strengthening and ADLs
+- Orthosis: discontinue as tolerated. Night wear or compression for comfort
+- Return to all ADLs. Heavy lifting or construction work only when cleared by surgeon

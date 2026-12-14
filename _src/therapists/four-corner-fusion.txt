@@ -1,0 +1,27 @@
+title: Partial Wrist Fusion (4-Corner)
+group: wrist
+order: 10
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Wrist-Partial-Fusion-4-corner.pdf
+---
+Phase I: Post-op splint (Week 0-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar wrist splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow
+
+Phase II: Immobilization (Week 2 to 10-12, until the surgeon confirms fusion on X-ray)
+- Precautions: wrist immobilized. No lifting or forceful gripping. No resistance until the surgeon confirms fusion
+- Orthosis: short arm cast. Per surgeon, may change to a custom or semi-custom wrist orthosis, full time except hygiene and skin care
+- Continue Phase I exercises. Add PROM fingers, into stiffness but not pain
+- Light hand use in the cast or orthosis. Scar management if removable
+
+Phase III: Motion and strengthening (Week 10-12 to 16)
+- Precautions: no weight bearing until cleared by surgeon. Stay in a pain-free, functional range. Lasting loss of motion is expected
+- Orthosis: wean as tolerated. May keep at night
+- AROM wrist 4-way and forearm rotation. Two weeks later: may add pain-free PROM
+- Pain-free progressive strengthening wrist and forearm. Forearm stretches
+- Teach: increase load gradually. Activity tolerance may take several months to more than a year

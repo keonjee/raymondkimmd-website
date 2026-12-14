@@ -1,0 +1,29 @@
+title: Radial Head Replacement
+group: elbow
+order: 12
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Radial-head-replacement.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative posterior long arm splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Protected motion (Week 2-6)
+- Precautions: follow collateral ligament limits below. No lifting or forceful gripping. No resisted elbow strengthening until week 6
+- Orthosis: hinged elbow brace full time except hygiene. May block the last 30-60 degrees of extension per surgeon, opening 15 degrees weekly or 10 every 5 days
+- LCL repair, 3-4 weeks: brace in pronation, rotation from full pronation to neutral, elbow motion in pronation
+- MCL repair, 3-4 weeks: brace in supination, rotation from full supination to neutral, elbow motion in supination
+- LCL and MCL repair, 3-4 weeks: brace in neutral, midrange rotation only, elbow motion in neutral
+- AROM/AAROM elbow in the position above. AROM wrist 4-way. Dexterity
+- Week 4: progress elbow motion and forearm rotation to full. Light grip
+- Upper quarter ROM. Scar management
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: NWB until week 12 unless the surgeon says otherwise. No heavy compression or distraction (bench press, pull-ups, push-ups) until 6 months
+- Orthosis: wean when the surgeon allows, usually week 6-8
+- Week 6-8: wrist and elbow isometrics or light dumbbells (1-5 lb). Add PROM elbow and forearm
+- Week 8-12: resume all ADLs. No lifting over 15 lb unless cleared

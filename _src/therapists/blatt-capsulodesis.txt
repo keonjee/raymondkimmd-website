@@ -1,0 +1,27 @@
+title: Dorsal (Blatt) Capsulodesis
+group: ligament
+order: 11
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Blatt_s-Capsulodesis.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar wrist or long arm splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow within the splint
+
+Phase II: Cast (Week 2-6)
+- Precautions: wrist immobilized. No resistance, sustained grip, weight bearing or distraction until after week 12
+- Orthosis: short arm wrist or thumb spica cast until week 6-8 per surgeon
+- Continue Phase I exercises. Thumb IP flexion/extension. Light dexterity
+
+Phase III: Wrist motion (Week 6-12)
+- Precautions: no lifting or forceful gripping. No resistance, sustained grip, weight bearing or distraction until after week 12, except the light strengthening below
+- Orthosis: wrist orthosis full time except hygiene and ROM. Week 8: off for light seated activity. Week 10: wean, but keep for demanding activity until after week 12
+- Week 6-8: midrange AROM wrist 4-way, AROM forearm rotation, dexterity in the orthosis
+- Week 8-10: gentle AAROM to functional motion. Light putty grip, under 10 lb
+- Week 10: progressive wrist strengthening up to 5 lb
+- Week 12: gradually progress ADLs

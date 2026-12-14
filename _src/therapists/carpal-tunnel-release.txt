@@ -1,0 +1,29 @@
+title: Carpal Tunnel Release
+group: nerve
+order: 10
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Carpal-tunnel-release.pdf
+---
+Phase I: Post-op (Week 1-2)
+- Precautions: keep postoperative splint, if used, 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: none, or postoperative volar wrist splint, per surgeon
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- No splint: gentle short arc AROM wrist and forearm. AROM elbow
+
+Phase II: Motion and nerve glides (Week 2-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No resistance until week 4-6, by soft tissue healing. No instrument-assisted scar work over the carpal tunnel
+- Orthosis: none. Padded or compression glove for comfort or swelling
+- Finger tendon glides, FPL glides. Thumb abduction and opposition to each fingertip
+- AROM wrist 4-way and forearm rotation. Dexterity
+- Median nerve glides. Soft tissue mobilization along the nerve
+- Scar management, desensitization. Teach positions that compress or stretch the nerve
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: avoid pain with strengthening and ADLs. Continue nerve glides
+- Orthosis: none. Padded glove for weight bearing, anti-vibration gloves for power tools
+- Upper quarter flexibility and progressive strengthening. Posture and movement retraining
+- Median nerve glides, dexterity if needed. Scar and myofascial mobilization
+- Progress ADLs, pain as the guide

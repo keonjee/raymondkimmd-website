@@ -1,0 +1,28 @@
+title: TFCC Peripheral Repair
+group: ligament
+order: 12
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-TFCC-Peripheral-Repair.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative long arm or volar wrist splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow within the splint
+
+Phase II: Protection (Week 2-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No strengthening until week 8-10
+- Orthosis: wrist orthosis, Muenster orthosis or cast per surgeon. Full time, off for hygiene if removable
+- Continue Phase I exercises. Light dexterity
+- Week 4, only if the surgeon confirms a small repair with a stable DRUJ: gentle short arc AROM wrist 4-way and forearm rotation out of the orthosis
+- Scar management if the orthosis is removable
+
+Phase III: Motion and strengthening (Week 6-12)
+- Precautions: NWB until week 12 unless the surgeon says otherwise. Avoid pain with strengthening
+- Orthosis: wean when the surgeon allows (usually week 6-8), light seated activity first. Keep for demanding activity and at night until week 8-10. Then soft support as needed
+- AROM wrist 4-way and forearm rotation. Add AAROM and PROM wrist as tolerated. Dexterity
+- Week 8-10: wrist isometrics, then isotonics. Light putty grip, under 10 lb
+- Scar management

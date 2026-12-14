@@ -1,0 +1,22 @@
+title: Dorsal Wrist Ganglion Excision
+group: soft
+order: 13
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Dorsal Wrist Ganglion Excision
+orthosis: Wrist immobilization orthosis only if moderate to severe pain at first post-op visit and ordered by MD: not needed or fabricate custom wrist immobilization orthosis for between exercises and night (per prescription). Decrease as tolerated from 10-14 days; discontinue at 3-4 weeks
+frequency: 2 to 3 times a week up to 4 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Day 3-7
+- Remove dressings; non-adhesive dressing with Band-Aid; Tubigrip or Isotoner as needed
+- Wrist orthosis if indicated
+- AROM wrist and hand, 10-15 reps, 4-6 times daily
+
+Phase II: Day 10-14
+- Sutures out. Scar massage and management
+- Decrease orthosis as tolerated. Continue HEP
+- Ultrasound for tissue elasticity as needed
+
+Phase III: Week 3-4
+- Gentle PROM as needed
+- Progress to strengthening
+- Discontinue orthosis

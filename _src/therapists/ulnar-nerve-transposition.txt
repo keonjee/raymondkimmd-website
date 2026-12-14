@@ -1,0 +1,30 @@
+title: Cubital Tunnel Release with Anterior Subcutaneous Transposition
+group: nerve
+order: 11
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Cubital-tunnel-release-anterior-subcutaneous-transposition.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative elbow splint, wrist may be included
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- Gentle short arc AROM wrist if free of the splint
+
+Phase II: Motion and nerve glides (Week 2-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No resistance until week 6
+- Orthosis: none. Padded elbow sleeve or compression as needed
+- Tendon glides with emphasis on intrinsic flexion. Finger ABD/ADD. Thumb ROM and opposition
+- AROM elbow, forearm, wrist 4-way, shoulder and neck. Dexterity
+- Ulnar nerve glides. Soft tissue mobilization along the nerve
+- Scar management, desensitization. Teach positions that compress or stretch the nerve
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: avoid pain with strengthening and ADLs. Continue nerve glides
+- Orthosis: none. Padded elbow sleeve as needed
+- Intrinsic strengthening. Scapular and rotator cuff strengthening
+- Upper quarter flexibility and progressive strengthening. Posture and movement retraining
+- Ulnar nerve glides, dexterity if needed. Scar and myofascial mobilization
+- Progress ADLs, pain as the guide

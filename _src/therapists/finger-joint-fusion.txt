@@ -1,0 +1,27 @@
+title: Finger Joint Fusion (DIP, PIP, MCP)
+group: arthritis
+order: 15
+kind: Post-op
+protocol: Shihabi Finger Joint Fusion
+orthosis: DIP fusion: DIP gutter spanning P2 and P3, PIP free. PIP fusion: hand-based volar orthosis spanning PIP and MCP, DIP free; at week 4 may cut down to finger-based spanning PIP only. MCP fusion: hand-based volar orthosis spanning MCPs, PIP and DIP free. Thumb MCP fusion: hand-based thumb spica, CMC in palmar abduction and opposition, IP free
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Protection (Week 2-6)
+- Fabricate removable orthosis for the fused joint
+- Pin site care instruction if K-wires are outside the skin
+- AROM/AAROM/PROM of fingers and joints adjacent to the fusion
+- Flexor and extensor tendon gliding
+- Wrist and forearm motion unrestricted
+- Edema: Coban, digit sleeves, ACE wrap
+- Precautions: 2 lb lifting limit
+
+Phase II: Motion and strengthening (Week 6-10)
+- Orthosis off for therapy and home exercises
+- Gentle finger strengthening with putty
+- Week 8: 5 lb lifting limit. Week 10: 10 lb lifting limit
+- Week 8-10: transition to HEP as symptoms allow
+
+Phase III: Week 10-12+
+- Wean orthosis, goal to discontinue by week 10-12
+- Therapy past week 10 only if work conditioning is needed
+- No restrictions at week 12

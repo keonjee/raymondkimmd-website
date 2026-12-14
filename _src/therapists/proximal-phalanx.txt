@@ -1,0 +1,22 @@
+title: Proximal Phalanx Fracture, ORIF or Pinning
+group: fracture
+order: 23
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Proximal Phalanx Fracture, ORIF or CRPP
+orthosis: Fabrication of custom forearm-based safe position orthosis including involved and adjacent digit, worn at all times except bathing, then between exercises. Wean at 6-8 weeks over 1-2 weeks
+frequency: 2 to 3 times a week up to 12 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Day 1-5
+- Remove bulky dressing. Hand hygiene; pin care with hydrogen peroxide if pinned
+- Fabricate safe position orthosis
+- Edema: light compression sleeve, finger sleeves, Coban (avoid compressing pins)
+
+Phase II: Early motion
+- ORIF (week 1-2): AROM all digits 6-8 times daily, 10 minutes: PIP/DIP blocking, reverse blocking, composite AROM. Scar massage 48 hours after suture removal
+- CRPP (week 3-4, after pin removal): AROM all digits 6-8 times daily, 10 minutes
+- Orthosis between exercise sessions
+
+Phase III: Week 6-12 (with MD approval)
+- Wean orthosis over 1-2 weeks. Buddy straps out of orthosis
+- Putty strengthening, PROM; progress to BTE/work simulator
+- Week 10-12: typically resume normal activities

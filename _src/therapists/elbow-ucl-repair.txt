@@ -1,0 +1,29 @@
+title: Elbow UCL Repair, Non-Athlete
+group: elbow
+order: 18
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Elbow-UCL-repair-non-athlete.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No valgus stress. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative splint, elbow and wrist
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Protected motion (Week 2-6)
+- Precautions: no valgus stress. No lifting or pushing. No resistance that stresses the UCL until after week 6
+- Orthosis: hinged elbow brace full time including sleep, off for hygiene and supervised therapy. Week 2, 30-100 degrees. Week 4, 10-120. Week 6, open. (15 degree hinges: extension to 15 at week 4)
+- Grip strengthening to tolerance. AROM wrist 4-way and forearm rotation
+- AROM/AAROM elbow within the brace, long low-load stretch if short. Week 4: full ROM as tolerated in clinic
+- AROM shoulder in the brace. Scapular retraction
+- Week 4: isometrics for wrist, shoulder (flexion, extension, ABD), and biceps and triceps at 90 degrees
+- Scar management
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: wean brace as tolerated or per surgeon
+- Grip. Wrist curls, biceps and triceps from 1 lb
+- Shoulder from gravity to 1 lb: full can, prone row, prone horizontal ABD, prone extension. IR/ER without medial elbow pain
+- Progress ADLs, pain as the guide. Scar management

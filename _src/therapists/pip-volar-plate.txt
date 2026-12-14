@@ -1,0 +1,23 @@
+title: PIP Volar Plate Injury, Stable
+group: fracture
+order: 25
+kind: Nonoperative
+protocol: Saitta and Wolf, Stable PIP Volar Plate / Dorsal Injury (Hand Clin 2018)
+orthosis: Buddy taping to adjacent digit
+frequency: 2 to 3 times a week up to 4 or 6 (per prescription) weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Rest (Day 0-3)
+- Brief immobilization for soft tissue rest only, no more than 3-7 days total
+- Supportive taping for edema
+
+Phase II: Early mobilization (Day 3 - Week 2)
+- Buddy tape to adjacent digit x 2 weeks
+- Progressive AROM PIP and DIP, early mobilization for cartilage health
+- Edema control
+- Precautions: no passive PIP hyperextension. Avoid prolonged immobilization in flexion (flexion contracture, pseudo-boutonniere). Do not position PIP in hyperextension (volar plate attenuation, swan neck)
+
+Phase III: Progression (Week 2+)
+- Discontinue buddy taping
+- Continue progressive AROM, address any residual PIP flexion contracture
+- Monitor for swan neck or pseudo-boutonniere posture
+- Notify office if PIP instability or redislocation on exam (may need figure-of-8 extension block orthosis)

@@ -1,0 +1,24 @@
+title: Boutonniere, Closed (Extensor Zone III)
+group: tendon
+order: 27
+kind: Nonoperative
+protocol: Brigham and Women's Boutonniere Finger (Extensor Zone III), Immobilization
+orthosis: PIP extension orthosis or circumferential cast, PIP 0, DIP free (DIP at 0 if lateral bands involved). Worn 100%
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate (Day 1 - Week 6)
+- Orthosis 100% for 6 weeks
+- Active DIP flexion of affected finger (if lateral bands not involved)
+- Daily skin checks with PIP held extended
+- Week 2: if DIP hyperextension present, reduce passively
+- Precautions: PIP fully extended 100% of the time, including during orthosis/cast checks
+
+Phase II: Protective (Week 6-10)
+- Convert cast to orthosis with PIP at 0 if cast used
+- Remove orthosis for exercise: gentle active PIP flexion to 30 degrees, progress 10 degrees per week
+- Week 7: reduce orthosis wear gradually as PIP 0 extension is maintained. Light activity without orthosis if no lag
+- If PIP extensor lag 10 degrees or more: resume orthosis 100% for 2-4 weeks and reassess
+
+Phase III: Intermediate (Week 10)
+- Discharge orthosis
+- Consider occupational and sport demands for return to activity

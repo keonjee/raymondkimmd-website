@@ -1,0 +1,28 @@
+title: Total Wrist Arthroplasty
+group: wrist
+order: 13
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Wrist-Total-Arthroplasty.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar wrist splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow
+
+Phase II: Protected motion (Week 2-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No resistance or passive wrist motion until after week 8
+- Orthosis: rigid wrist orthosis, custom or semi-custom
+- PROM and place and hold for fingers
+- Start AROM wrist 4-way and forearm rotation
+- Light 2-handed tasks, dexterity, light pain-free use in the orthosis. Scar management
+
+Phase III: Strengthening (Week 7-12)
+- Precautions: no resistance or passive motion until after week 8. Lifelong: no heavy manual work, repeated forceful activity (hammering) or contact sports
+- Orthosis: wean as tolerated. Long term, use as needed for sleep and activity
+- Motion goals: extension 40 degrees, flexion 20, radial deviation 10, ulnar deviation 15
+- Week 8: may add gentle PROM. Pain-free progressive strengthening wrist and forearm
+- Week 12: progress activity within lifelong limits. Activity tolerance may take several months to more than a year

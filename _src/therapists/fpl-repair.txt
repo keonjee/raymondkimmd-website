@@ -1,0 +1,37 @@
+title: FPL Repair: Early Active Place and Hold
+group: tendon
+order: 13
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Flexor-Pollicis-Longus-FPL-Repair-Early-Active-Place-and-Hold-Motion.pdf
+---
+Before starting
+- Do not start if marked edema or stiffness increases the work of flexion
+
+Phase I: Post-op splint (Day 0-5)
+- Precautions: keep postoperative splint 3-5 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative thumb spica, IP in extension
+- Active finger flexion/extension as the splint allows. Finger ABD/ADD
+- Keep splint clean and dry. Elevate. Sling only when out in the community
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Place and hold (Day 3-9 to Week 4)
+- Precautions: avoid end-range thumb extension. No lifting or gripping. No resistance until week 8-10
+- Orthosis: custom dorsal block, full time including sleep. Wrist neutral to 20 degrees flexion, thumb MCP 15 degrees flexion, IP 30 degrees flexion. Off for exercises and hygiene
+- HEP every 1-2 waking hours. Always start with slow PROM until loose: thumb MCP and IP flexion, extension only to the orthosis limit
+- Place and hold, orthosis off: relax wrist into flexion and let the thumb extend. With the other hand, bring the thumb into flexion while actively extending the wrist to 30-45 degrees. Hold actively, still supported, for 10 counts, 10 reps
+- Scar management after suture removal
+
+Phase III: Active tenodesis (Week 4-6)
+- Precautions: protect repair with orthosis. No lifting or gripping. No resistance until week 8-10
+- Orthosis: continue dorsal block full time except hygiene and exercises
+- Active tenodesis: wrist flexion with thumb extension, then wrist extension to 45 degrees with easy active thumb flexion started from the IP. Limit MCP motion to 30-40 degrees
+- Gentle active thumb extension to the point of stiffness, wrist in slight flexion
+- AROM wrist to full, thumb relaxed
+- Week 5: gradually combine thumb CMC, MCP and IP extension
+
+Phase IV: Loading (Week 6-12)
+- Precautions: increase daily use gradually. No resistance until week 9
+- Orthosis: discontinue
+- Joint blocking. Dexterity
+- Week 9: start resistance and build gradually by soft tissue response

@@ -1,0 +1,33 @@
+title: Extensor Tendon Repair, Zone III (Central Slip): Early Short Arc Motion
+group: tendon
+order: 21
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Extensor-Tendon-Repair-Zone-III-Early-Short-Arc-Motion.pdf
+---
+Before starting
+- Confirm with the surgeon that early short arc motion is prescribed
+- Not for patients starting therapy on or after post-op day 7 (use Delayed Mobilization)
+- Do not start with marked edema or stiffness
+
+Phase I: Post-op splint (Day 0-7)
+- Precautions: keep postoperative splint 3-7 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative finger splint, PIP in extension
+- AROM/AAROM of fingers outside the splint. AROM wrist and forearm if free. AROM elbow
+- Keep splint clean and dry. Elevate. NWB surgical arm
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Short arc motion (Day 5-7 to Week 6)
+- Precautions: PIP fully extended between sessions without fail. No PIP flexion past the weekly limit. Progress only if active extension lag is under 5 degrees
+- Orthosis: custom finger orthosis, PIP full extension, DIP free, full time except skin care, scar care and exercises. Remold until full extension is reached
+- Template for active PIP flexion limit: day 5-7, 30 degrees. Week 2, 45. Week 3, 60. Week 4, 75. Week 5, 90. Week 6, as tolerated
+- Short arc motion: wrist 30 degrees flexion, MCP extended, active PIP flexion to template, then active extension. More effort on extension than flexion
+- AROM/PROM DIP of the involved finger and all other fingers
+- Light hand use, no tight fist. Scar management
+
+Phase III: Restore flexion (Week 6-10)
+- Precautions: watch for lag. Progress only if lag is under 10 degrees. No lifting or forceful gripping
+- Orthosis: wean by day at week 6-8 per surgeon if no lag. Night wear until week 10
+- Progress active PIP flexion. Full active PIP extension with MCP at 45 degrees flexion (reverse blocking)
+- Week 7: passive PIP flexion and composite flexion
+- Light hand use, no tight fist. Scar management

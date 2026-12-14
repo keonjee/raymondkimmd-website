@@ -1,0 +1,31 @@
+title: Medial Epicondyle (Golfer's Elbow) Debridement with Tendon Repair
+group: elbow
+order: 17
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Medial-Epicondyle-Golfers-Elbow-Debridement-with-tendon-repair.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative posterior long arm splint, elbow and wrist
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase I, continued: Elbow motion (Week 2-4)
+- Precautions: no lifting, pushing, pulling or forceful gripping
+- Orthosis: wrist orthosis in neutral, full time except hygiene. Elbow compression as needed
+- AROM elbow. Continue finger and shoulder motion
+
+Phase II: Wrist motion (Week 4-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No resistance until after week 6
+- Orthosis: same, off for hygiene and wrist AROM
+- AROM wrist 4-way, forearm rotation, fingers and thumb. Ulnar nerve glides
+- Gravity-resisted scapular stabilization. Scar management
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: wean, consider night wear
+- Progressive wrist, forearm and grip strengthening. Forearm stretches
+- Scapular and rotator cuff strengthening. Ulnar nerve glides. Scar management
+- Low-level return to sport as symptoms allow

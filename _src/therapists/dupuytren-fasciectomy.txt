@@ -1,0 +1,27 @@
+title: Dupuytren Fasciectomy (Subtotal Palmar)
+group: soft
+order: 12
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Dupuytren_s-Subtotal-Palmar-Fasciectomy.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar splint, involved fingers in extension
+- AROM/AAROM of finger and thumb joints free of the splint. AROM elbow
+- Keep splint clean and dry. Elevate. Sling only when out in the community
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Motion and wound care (Week 2-4)
+- Precautions: protect wounds. No vigorous use or weight bearing until the wound is well healed
+- Orthosis: involved fingers in extension at night, without tension on open wounds
+- Wound care for areas healing by secondary intention. Compression for edema
+- Active joint blocking: DIP, and hook flexion
+- Tendon glides (tabletop, hook, straight, composite), emphasis on hook. Place and hold
+- Gentle PROM into full flexion and extension. Prayer stretch. Finger ABD/ADD
+- AROM wrist, forearm, elbow, shoulder. Dexterity. Scar management once healed
+
+Phase III: Strengthening (Week 4-8)
+- Precautions: no shear or pressure on open areas. Avoid pain with strengthening
+- Orthosis: night extension for 2-3 months after surgery. PIP contracture under 35 degrees with healed wounds: may use dynamic PIP extension
+- Continue ROM. Progressive resisted grip and pinch. Dexterity. Scar management

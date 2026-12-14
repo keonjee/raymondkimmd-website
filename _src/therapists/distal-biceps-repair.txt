@@ -1,0 +1,31 @@
+title: Distal Biceps Repair
+group: elbow
+order: 10
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Distal-Biceps-repair.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative posterior long arm splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Protected motion (Week 2-6)
+- Precautions: avoid repeated active elbow flexion. Lift nothing heavier than a cell phone. No resistance until after week 6
+- Orthosis: hinged elbow brace full time including sleep, off for hygiene and supervised therapy. Extension block: week 2, 75 degrees. Week 3, 60. Week 4, 45. Week 5, 30. Week 6, open. (10 degree hinges: start at 70 at week 2, open 10 every 5 days)
+- AAROM elbow flexion. Gravity-assisted and active extension to the brace limit
+- Elbow at 90 degrees: assisted forearm rotation, passive supination, active pronation
+- AROM wrist 4-way. AROM/AAROM shoulder. Scar management
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: stop brace per surgeon, usually week 6-8
+- Week 6: elbow flexion against gravity in supination, neutral and pronation
+- Week 8: elbow and wrist resistance, 1-3 lb
+- Week 10: over 3 lb, only when there is no delayed soreness
+- Flexibility, scapular and rotator cuff, grip. Nerve glides if lateral antebrachial cutaneous symptoms
+
+Phase IV: Return to activity (Week 12-16)
+- Return to ADLs except heavy lifting. Hold resistance until there is no delayed soreness at the current level

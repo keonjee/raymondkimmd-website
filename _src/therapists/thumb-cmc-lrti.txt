@@ -1,0 +1,31 @@
+title: Thumb CMC Arthroplasty: LRTI
+group: arthritis
+order: 10
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Thumb-CMC-LRTI.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative thumb spica splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow
+
+Phase II: Protected motion (Week 2-10)
+- Precautions: no lifting, pushing, pulling or forceful gripping. Grip and pinch with minimal to no resistance. Orthosis on for functional use
+- Orthosis: cast for 2-3 weeks, or custom short opponens or thumb spica orthosis, per surgeon. Full time except hygiene and exercises. Week 8: off for light self-care, keep for sleep and other use
+- AROM wrist 4-way and forearm rotation. Add gentle AAROM as tolerated. AROM elbow and shoulder
+- Tendon glides. Joint blocking for active thumb MCP and IP motion
+- Thumb retraining in balanced positions (C's and O's). First dorsal interosseous retraining
+- Manual thumb adductor release. Dexterity. Scar management
+- Radial nerve glides and soft tissue work if the superficial radial nerve is irritated
+- Teach joint protection and assistive devices
+
+Phase III: Strengthening (Week 10-12)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: for vigorous activity only, wean as tolerated. May change to a soft CMC support for long-term use as needed
+- AAROM and PROM wrist. Progressive resisted wrist strengthening
+- Balanced pinch and grip with gradual resistance. Dexterity
+- Reinforce joint protection

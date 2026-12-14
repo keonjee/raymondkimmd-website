@@ -1,0 +1,33 @@
+title: Proximal Row Carpectomy
+group: wrist
+order: 11
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Wrist-proximal-row-carpectomy.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar wrist splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow
+
+Phase II: Immobilization (Week 2-4)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No strengthening until week 6
+- Orthosis: short arm cast, or custom wrist orthosis full time including sleep, per surgeon. Off for hygiene only
+- Finger AROM, place and hold for any active lag. Light dexterity in the orthosis
+- Scar management if removable
+
+Phase III: Wrist motion (Week 4-8)
+- Precautions: no weight bearing. No strengthening until week 6. No combined wrist and finger stretching. No forceful wrist manipulation
+- Orthosis: wrist orthosis full time except hygiene and exercises. Week 6: off for light seated ADLs
+- AROM wrist 4-way and forearm rotation. Isolated wrist extension without EDC substitution
+- Gravity-assisted and gentle AAROM wrist when tolerated
+- Week 6, if tolerated: wrist isometrics
+- AROM elbow and shoulder. Dexterity. Scar management
+
+Phase IV: Return to activity (Week 8-12)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: discontinue as tolerated. Night wear or compression for comfort
+- Return to ADLs except heavy lifting. Hold resistance until there is no delayed soreness at the current level

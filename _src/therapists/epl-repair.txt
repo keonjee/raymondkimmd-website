@@ -1,0 +1,27 @@
+title: Extensor Pollicis Longus (EPL) Repair
+group: tendon
+order: 14
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) EPL Repair
+orthosis: Fabrication of custom forearm-based thumb orthosis: wrist 20-30 degrees extension, thumb fully extended. Worn continuously until 4 weeks, then between exercises and at night. Discontinue at 6 weeks if no lag; if IP lag, finger gutter holding IP fully extended between exercises and at night until 8 weeks
+frequency: 2 to 3 times a week up to 10 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immobilization (Day 3-7 - Week 4)
+- Remove bulky dressing, light compressive dressing
+- Fabricate orthosis, worn continuously
+- Week 2: sutures out; scar massage 6-8 times daily. Digit sleeve or Coban for edema
+
+Phase II: Active motion (Week 4-6)
+- Week 4: active flexion wrist and thumb 6 times daily, increasing to hourly after 1 week
+- Orthosis between exercises and at night. Scar massage 6-8 times daily
+- FES to increase tendon excursion as needed
+
+Phase III: Week 6-8
+- Week 6: passive flexion wrist and thumb; continue active flexion
+- Precautions: watch for extensor lag; if lag, decrease frequency of passive flexion
+- Week 6: no lag, discontinue orthosis. IP lag only: IP extension gutter between exercises and at night
+- Week 7: gentle flexion taping or dynamic flexion orthosis for passive flexion
+
+Phase IV: Week 8-10
+- Week 8: gentle progressive strengthening. Discontinue gutter if no lag
+- Week 10: normal use of hand

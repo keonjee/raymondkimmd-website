@@ -1,0 +1,28 @@
+title: Thumb MCP UCL or RCL Repair
+group: ligament
+order: 14
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Thumb-MCP-UCL_RCL-repair.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative thumb spica splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM thumb IP if free of the splint. AROM elbow
+
+Phase II: Protection (Week 2-8)
+- Precautions: no tip pinch or 3-point pinch strengthening until week 8. No lifting, pushing, pulling or forceful gripping
+- Orthosis: week 2-4, thumb spica cast. Week 4-8, custom hand-based thumb spica orthosis
+- Active thumb IP flexion/extension in the cast or orthosis
+- Week 4-6 per surgeon: AROM MCP flexion/extension with the CMC blocked. Unresisted balanced pinch (C shape, light touch to each fingertip). Light dexterity
+- Week 6: may add gentle passive MCP flexion
+- Scar management
+
+Phase III: Strengthening (Week 8-12)
+- Precautions: hold strengthening if soft tissue response is poor. Some lasting MCP stiffness is expected
+- Orthosis: off for light seated ADLs, wean as tolerated. Consider night wear. Neoprene thumb support if needed
+- Progressive grip and pinch strengthening. Dexterity
+- Long, low-load stretch into MCP flexion. Scar management

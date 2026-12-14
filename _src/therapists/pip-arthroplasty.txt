@@ -1,0 +1,26 @@
+title: PIP Joint Arthroplasty
+group: arthritis
+order: 14
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-PIP-joint-arthroplasty.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative finger splint
+- AROM/AAROM of fingers outside the splint. AROM wrist if free. AROM elbow
+- Keep splint clean and dry. Elevate. Sling only when out in the community
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Protected motion (Week 2-6)
+- Precautions: limit PIP flexion to 80-90 degrees. Protect against side-to-side stress. Watch for PIP extension lag. No resistance until after week 8
+- Orthosis: finger orthosis, PIP in full extension with side support, full time except hygiene and ROM. Buddy tape when off. Night: PIP and DIP in extension
+- Tendon glides, joint blocking
+- Intrinsic extension and reverse blocking for PIP extension
+- Full ROM other fingers. Unresisted dexterity. Edema control. Scar management
+
+Phase III: Strengthening (Week 6+)
+- Precautions: PIP flexion usually stays limited to 80-90 degrees. No resistance until after week 8
+- Orthosis: buddy straps for side support. Night PIP and DIP extension
+- May add PROM to reach functional PIP flexion within the limit. Dexterity
+- Week 8: progressive grip strengthening. Scar and edema management

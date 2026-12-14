@@ -1,0 +1,28 @@
+title: Sagittal Band Repair
+group: tendon
+order: 26
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Sagittal-band-repair.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar splint, wrist and hand
+- Active finger IP and thumb motion as the splint allows. AROM elbow
+- Keep splint clean and dry. Elevate. Sling only when out in the community
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Protection (Week 2-8)
+- Precautions: involved MCP stays fully extended, or more extended than its neighbors. No full composite fist of the involved finger. No lifting or gripping. No resistance until after week 6
+- Orthosis: hand-based with MCP blocked in extension, or relative motion orthosis, full time except skin hygiene
+- Hook fist: AROM and place and hold
+- With a relative motion orthosis: composite fist as the orthosis allows, never with it off
+- Dexterity in the orthosis. AROM wrist and forearm
+- Edema glove as needed. Scar management, desensitization
+
+Phase III: Strengthening (Week 8-12)
+- Precautions: no tight composite fist with forearm rotation. Avoid pain with strengthening
+- Orthosis: relative motion may continue until week 8-10 per surgeon, then wean
+- Gradual return of full composite fist (after week 8-10). Dexterity
+- Teach: wider grips on tools, grip tape, padded broom and rake handles, breaks from long gripping
+- Progress ADLs, pain as the guide

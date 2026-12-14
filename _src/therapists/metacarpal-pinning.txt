@@ -1,0 +1,21 @@
+title: Metacarpal Fracture, Percutaneous Pinning
+group: fracture
+order: 21
+kind: Post-op
+protocol: Cincinnati (TriHealth Bethesda Hand Rehab) Metacarpal Fracture, Percutaneous Pinning
+orthosis: Fabrication of custom wrist immobilization orthosis (base and proximal shaft fractures): wrist 15 degrees extension, MPs 50-70 degrees flexion, IPs free. Between exercises and at night; wean from 5-6 weeks, discontinue by 6-8 weeks
+frequency: 2 to 3 times a week up to 8 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Week 2-3
+- Dressing removal. Pin care twice daily (1/2 saline, 1/2 hydrogen peroxide)
+- Edema: elastic stockinette, Coban, Isotoner glove. Elevation, thermal modalities
+- Fabricate orthosis
+- AROM digits 10-minute sessions every 1-2 hours: composite ROM, isolated MP flexion/extension, isolated EDC. PROM IPs as tolerated
+
+Phase II: Week 3-6
+- Week 3-4: pins removed by MD. Scar massage. Light daily activities
+- Week 5-6: if healed per MD, PROM MPs and wrist. Dynamic flexion orthosis or taping. Begin weaning orthosis
+
+Phase III: Week 7-8
+- If healed: strengthening with putty, progress to free weights/work simulator
+- All activities except possibly heavy lifting/contact sports

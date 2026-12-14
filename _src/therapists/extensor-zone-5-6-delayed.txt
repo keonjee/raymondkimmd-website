@@ -1,0 +1,35 @@
+title: Extensor Tendon Repair, Zones V-VI: Delayed Mobilization
+group: tendon
+order: 25
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Extensor-Tendon-Repair-Zones-V-VI-Delayed-Mobilization.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar splint, wrist and fingers extended
+- Gentle active IP motion if IPs are free. AROM elbow
+- Keep splint clean and dry. Elevate. Sling only when out in the community
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Protection (Week 2-4)
+- Precautions: wrist at least 15 degrees extension and involved MCP extended at all times. No lifting or gripping. No resistance until after week 6
+- Orthosis: forearm-based, wrist at least 15 degrees extension, involved MCPs extended, IPs free, full time including sleep. Night attachment holding IPs straight, especially if several fingers are involved
+- AROM and gentle assisted IP motion. Full ROM other fingers. AROM elbow and shoulder
+- Week 3, hook position: lift proximal phalanx gently off the orthosis to glide the repair
+- Week 3, orthosis off: AROM wrist with fingers relaxed, avoid end-range wrist flexion
+- Edema glove or sleeve. Scar management
+
+Phase III: Active motion (Week 4-6)
+- Precautions: no combined wrist and finger flexion until week 5. No lifting or gripping. No resistance until after week 6
+- Orthosis: same, full time except hygiene and exercises
+- AROM wrist and forearm
+- Week 4: isolated MCP flexion, wrist in slight extension
+- Week 5: tendon glides (hook, straight, composite, intrinsic extension), then combined wrist and finger AROM
+- Scar management
+
+Phase IV: Strengthening (Week 6+)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: wean by day, watch for lag. Night wear until week 8
+- Progress AROM, may add AAROM/PROM. Dexterity
+- Week 7: resisted grip. Week 8: may add resistance to the repair

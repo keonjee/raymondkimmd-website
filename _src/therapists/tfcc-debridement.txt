@@ -1,0 +1,25 @@
+title: TFCC Debridement
+group: ligament
+order: 13
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-TFCC-Debridement.pdf
+---
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar wrist splint
+- Keep splint clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
+- Finger tendon glides (AROM/AAROM), finger ABD/ADD
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+- AROM elbow
+
+Phase II: Motion (Week 2-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. No strengthening until week 6
+- Orthosis: wrist orthosis full time except hygiene and exercises. Week 4: off for light self-care and seated activity
+- AROM wrist 4-way and forearm rotation. Add gentle AAROM as tolerated
+- Tendon glides, dexterity. Scar management
+
+Phase III: Strengthening (Week 6-12)
+- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
+- Orthosis: wean. Compression sleeve or wrist wrap for comfort
+- AAROM and PROM wrist. Progressive resisted wrist strengthening. Dexterity. Scar management

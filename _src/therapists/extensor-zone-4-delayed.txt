@@ -1,0 +1,26 @@
+title: Extensor Tendon Repair, Zone IV: Delayed Mobilization
+group: tendon
+order: 23
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Extensor-Tendon-Repair-Zone-IV-Delayed-Mobilization.pdf
+---
+Phase I: Post-op splint (Week 0-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative finger splint, PIP and DIP in extension
+- AROM/AAROM of fingers outside the splint. AROM wrist and forearm if free. AROM elbow
+- Keep splint clean and dry. Elevate. NWB surgical arm
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Immobilization (Week 2-4)
+- Precautions: PIP and DIP extended without fail. No lifting, pushing, pulling or forceful gripping
+- Orthosis: custom finger orthosis, PIP and DIP full extension, full time. Keep both straight during skin and scar care. Remold until full extension is reached
+- AROM/PROM of all other fingers
+- Light hand use, no tight fist. Edema control. Scar management
+
+Phase III: Graded motion (Week 4-10)
+- Precautions: PIP and DIP extended between sessions until daytime weaning. Progress only if lag is under 10 degrees. No tight fist or heavy lifting until week 10
+- Orthosis: full time except exercises. Wean by day at week 6-8 per surgeon. Night wear until week 10
+- Active PIP and DIP arc with MCP at 45 degrees flexion (reverse blocking). Week 4: 0-30 degrees. Week 5: 0-45 degrees. Week 6: as tolerated. More effort on extension than flexion
+- Week 7: gentle passive PIP and composite flexion, dexterity, progressive grip strengthening
+- Scar management

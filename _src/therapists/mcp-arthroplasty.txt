@@ -1,0 +1,31 @@
+title: MCP Joint Arthroplasty
+group: arthritis
+order: 12
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-MCP-joint-arthroplasty.pdf
+---
+When to use
+- No added soft tissue repair to centralize the EDC. If the EDC was centralized, use that protocol
+
+Phase I: Post-op splint (Week 1-2)
+- Precautions: keep postoperative splint 10-14 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative volar splint, wrist and hand
+- AROM/AAROM of finger joints free of the splint. AROM elbow
+- Keep splint clean and dry. Elevate. Sling only when out in the community
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Protected motion (Week 2-6)
+- Precautions: no lifting, pushing, pulling or forceful gripping. Keep the finger protected in the orthosis
+- Orthosis, RA: forearm-based, wrist neutral to slight extension, MCPs at 0, IPs free, no ulnar deviation. Night attachment holding IPs straight, especially if several fingers are involved
+- Orthosis, OA: hand-based, MCPs in extension, IPs free. Week 4-6, if MCP flexion is stiff and lag is under 15 degrees: may remold to MCP 30-45 degrees flexion. Week 4-6: may come off for light ADLs. Keep at night and for vigorous activity. Buddy strap when out of it
+- Orthosis full time including sleep, except hygiene and exercises
+- Several times a day, orthosis off: progressive active MCP flexion, then full active MCP extension to prevent lag
+- Active tendon glides. AROM and assisted IP motion. Full ROM other fingers. Dexterity
+- AROM wrist if it is in the orthosis. Scar management
+
+Phase III: Strengthening (Week 6+)
+- Precautions: no forceful use until week 8. No resistance until after week 8. Goal is pain-free, functional motion
+- Orthosis, RA: wean by day, night wear until week 8. Soft anti-ulnar-deviation support if needed, sometimes long term
+- Orthosis, OA: wean as tolerated
+- Continue ROM. Week 8: grip strengthening. Scar mobilization

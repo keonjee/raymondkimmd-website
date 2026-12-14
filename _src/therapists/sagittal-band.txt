@@ -1,0 +1,21 @@
+title: Sagittal Band Injury, Closed
+group: tendon
+order: 28
+kind: Nonoperative
+protocol: Brigham and Women's Sagittal Band Injury (Extensor Zone V), closed
+orthosis: Yoke (relative motion) orthosis with affected MCP in 0-25 degrees hyperextension relative to uninvolved MCPs, slight deviation toward side of sagittal band injury
+frequency: 2 to 3 times a week up to 6 weeks, wean frequency per discretion of therapist and progress
+---
+Phase I: Immediate (Day 3 - Week 4)
+- Yoke orthosis full time
+- AROM MCP, PIP, DIP in orthosis. PROM PIP and DIP in orthosis
+- Monitor for swan-neck deformity
+- Precautions: avoid MCP flexion of affected finger out of orthosis
+
+Phase II: Protection (Week 4-6)
+- Continue orthosis
+- Gentle AROM with buddy loop to affected digit
+
+Phase III: Intermediate (Week 6)
+- Discharge orthosis. Buddy loop for 1-2 weeks
+- Progressive use of hand for ADLs and IADLs with buddy loop

@@ -1,0 +1,40 @@
+title: Flexor Tendon Repair, Zones I-IV: Early Active Place and Hold
+group: tendon
+order: 11
+kind: Post-op
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Flexor-Tendon-Repairs-Zones-I-IV-Early-Active-Place-and-Hold-Motion.pdf
+---
+Before starting
+- Confirm with the surgeon: at least a 4-strand repair, and place and hold is prescribed
+- Not for patients starting therapy on or after post-op day 10 (use Delayed Mobilization)
+- Do not start if marked edema or stiffness increases the work of flexion
+
+Phase I: Post-op splint (Day 0-5)
+- Precautions: keep postoperative splint 3-5 days. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative dorsal block splint, wrist and hand
+- Keep splint clean and dry. Elevate. Sling only when out in the community
+- AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
+
+Phase II: Place and hold (Day 3-9 to Week 4)
+- Precautions: no active or passive composite finger and wrist extension. No lifting or gripping. No resistance until week 8-10
+- Orthosis: custom dorsal block, full time including sleep. Wrist neutral to 20 degrees extension, MCPs 30-40 degrees flexion, IPs 0. Off for exercises and dressing changes
+- HEP every 1-2 waking hours. Always start with slow PROM (Modified Duran) until loose: isolated DIP, isolated PIP, composite flexion. Zone I: check DIP extension limits with surgeon
+- Place and hold, orthosis off: relax wrist into flexion and let fingers extend. With the other hand, bring fingers into flexion while actively extending the wrist to 30-45 degrees. Hold actively for 10 counts, 10 reps
+- Reverse blocking: MCP held in flexion, active PIP extension to full
+- Active finger ABD/ADD, hold 10 seconds, 10 reps
+- Scar management after suture removal
+
+Phase III: Active tenodesis (Week 4-6)
+- Precautions: protect repair with orthosis. No lifting or gripping. No resistance until week 8-10
+- Orthosis: continue dorsal block full time except hygiene and exercises. Persistent active lag: ask surgeon about weaning at week 5
+- Progress to active tenodesis: wrist flexion with finger extension, then wrist extension to 45 degrees with easy active flexion from the DIPs. Limit MCP motion to 30-40 degrees
+- AROM wrist to full. Gradually add combined MCP and IP extension, then active extrinsic flexor stretch
+- Light unresisted tasks and dexterity in clinic
+- PIP contracture: reverse blocking, intrinsic extension, light manual PIP extension
+
+Phase IV: Loading (Week 6-12)
+- Precautions: increase daily use gradually. No resistance until week 8-10
+- Orthosis: stop protective orthosis. Night composite extension (wrist 10-20 degrees extension, MCPs and IPs straight) if flexors still tight. Relative motion orthosis for lag or PIP contracture
+- Joint blocking. Dexterity
+- Week 8: start resistance and build gradually by soft tissue response

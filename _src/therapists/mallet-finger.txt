@@ -1,0 +1,20 @@
+title: Mallet Finger, Extensor Zones I-II
+group: tendon
+order: 20
+kind: Nonoperative
+protocol: Adapted from UVA Health rehabilitation guidelines
+source: uva-Extensor-Tendon-Mallet-Zone-I-and-II-non-surgical.pdf
+---
+Phase I: Immobilization (Day 1 to Week 6-8)
+- Precautions: DIP stays fully extended at all times, including hygiene and skin checks. No forceful use. No composite or hook fist with the other fingers. Check skin under the orthosis
+- Orthosis: custom finger orthosis, DIP 0 to slight hyperextension, full time. If PIP hyperextends, add dorsal block with PIP 20-30 degrees flexion until it resolves (usually 3-4 weeks)
+- FDS straight fist of the injured finger, other fingers held straight
+- Passive PIP flexion of the injured finger. Passive composite flexion of the others
+- Light hand use that does not need a hook or tight fist
+
+Phase II: Weaning (Week 6-8 to 9-10)
+- Precautions: watch for extensor lag. If lag, back to full-time orthosis for 2 more weeks. No passive DIP flexion
+- Wean week 1: orthosis off only for light AROM. Gentle active composite fist and partial hook fist, intrinsic extension and reverse blocking
+- Wean week 2: 2-3 hours off, then on. Night wear. Add gentle joint blocking
+- Wean week 3: wean during the day as tolerated, then stop at night. Add hook to composite fist over a dowel
+- Progress only if the lag is not increasing
