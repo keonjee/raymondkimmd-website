@@ -5,9 +5,9 @@ kind: Post-op
 protocol: Adapted from UVA Health rehabilitation guidelines
 source: uva-deQuarvain_s-release.pdf
 ---
-Phase I: Post-op splint (Week 1-2)
-- Precautions: postoperative splint or soft dressing is case by case. Keep it on until Dr. Kim says to remove it. No lifting, pushing, pulling or forceful gripping
-- Orthosis: postoperative thumb spica splint or soft dressing, per Dr. Kim
+Phase I: Post-op (Week 1-2)
+- Precautions: patients may have either a splint or a soft dressing, case by case. Keep it on until Dr. Kim says to remove it. No lifting, pushing, pulling or forceful gripping
+- Orthosis: postoperative splint or soft dressing, per Dr. Kim
 - Keep splint or dressing clean and dry. Elevate. NWB surgical arm. Sling only when out in the community
 - Finger tendon glides (AROM/AAROM), finger ABD/ADD
 - AROM/AAROM shoulder, scapular retraction and shoulder circles, unless another shoulder problem prevents it. Stay active through the day
@@ -15,14 +15,12 @@ Phase I: Post-op splint (Week 1-2)
 
 Phase II: Motion (Week 2-6)
 - Precautions: no lifting, pushing, pulling or forceful gripping. No resistance until week 6
-- Orthosis: forearm-based thumb spica, wrist neutral to slight extension, thumb midway between radial and palmar abduction, MCP slight flexion, IP free. Week 4: start weaning if tolerated
 - AROM wrist 4-way (start radial/ulnar deviation on a tabletop for comfort) and forearm rotation
 - Thumb opposition to each fingertip as tolerated. CMC blocked for active thumb MCP and IP motion
 - Radial nerve glides. Dexterity. Scar management
 
 Phase III: Strengthening (Week 6-12)
-- Precautions: wean orthosis gradually. Avoid pain with strengthening and ADLs
-- Orthosis: wean, consider night wear
+- Precautions: avoid pain with strengthening and ADLs
 - Progressive wrist, forearm and grip strengthening without irritating the first dorsal compartment
 - Forearm stretches. Radial nerve glides. Scar and myofascial mobilization
 - Progress ADLs, pain as the guide

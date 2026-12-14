@@ -117,7 +117,7 @@ def build(header, footer, plaus):
         jump.append(f'<a href="#{sid}">{stitle} ({len(mine)})</a>')
         blocks.append(f'<div class="pt-set" id="{sid}" data-set="{sid}"><h2>{stitle}</h2><p>{sub}</p></div>')
         blocks.extend(groups(mine, sid))
-    body_html = f'''  <section class="page-hero guide-hero">
+    body_html = f'''  <section class="page-hero guide-hero therapy-hero">
     <div class="wrap">
       <p class="eyebrow">For Therapists</p>
       <h1>Hand Therapy Protocols</h1>

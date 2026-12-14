@@ -1307,3 +1307,9 @@ details.pt { padding: 0; scroll-margin-top: 110px; }
 .res.has-art { padding: 0 26px 26px; border-radius: 12px; overflow: hidden; }
 .res-art { display: block; height: 150px; margin: 0 -26px 14px; }
 .res-art svg { display: block; width: 100%; height: 100%; }
+
+/* Patient Resources and therapist page banner: hand therapy clinic photo blended into the right side */
+.therapy-hero { position: relative; overflow: hidden; }
+.therapy-hero::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 64%; background: url(/images/therapy-hero.jpg) center 45% / cover no-repeat; mix-blend-mode: luminosity; opacity: .5; -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 55%); mask-image: linear-gradient(to right, transparent 0%, #000 55%); pointer-events: none; }
+.therapy-hero .wrap { position: relative; z-index: 1; }
+@media (max-width: 900px) { .therapy-hero::after { width: 100%; opacity: .16; -webkit-mask-image: none; mask-image: none; } }
