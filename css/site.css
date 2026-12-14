@@ -647,6 +647,10 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
 .fact-2 { display: block; margin-top: 16px; }
 /* Home exercise photo steps */
 .ex-steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; margin: 18px 0 28px; }
+.ex-steps-small { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 14px; }
+.ex-steps-small .ex-step { break-inside: avoid; }
+.ex-steps-small .ex-step figcaption { padding: 10px 11px 12px; font-size: 14px; line-height: 1.45; }
+.ex-steps-small .ex-step figcaption b { font-size: 17px; }
 .ex-step { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .ex-step img { display: block; width: 100%; height: auto; aspect-ratio: 360 / 440; object-fit: cover; }
 .ex-step figcaption { padding: 12px 14px 14px; font-size: 14.5px; line-height: 1.5; color: var(--ink); }

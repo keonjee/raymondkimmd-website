@@ -145,13 +145,15 @@ def xray(name, lang):
             f'</div><p class="gx-note">{note}</p></div>')
 
 
-def photos(name, lang):
+def photos(name, lang, small=False):
+    # small: compact grid for recovery pages, loaded right away so the photos print
+    lazy = '' if small else 'loading="lazy" '
     cards = []
     for i, (f, txt) in enumerate(PHOTOS[name]):
         t, d = txt[lang]
-        cards.append(f'<figure class="ex-step"><img src="/images/exercises/{f}" alt="{html.escape(t)}" loading="lazy" width="360" height="440">'
+        cards.append(f'<figure class="ex-step"><img src="/images/exercises/{f}" alt="{html.escape(t)}" {lazy}width="360" height="440">'
                      f'<figcaption><b>{i + 1}. {t}</b>{html.escape(d)}</figcaption></figure>')
-    return f'<div class="ex-steps">{"".join(cards)}</div>'
+    return f'<div class="ex-steps{" ex-steps-small" if small else ""}">{"".join(cards)}</div>'
 
 
 # Small photos shown under one step: (file, width, height, {lang: (caption, alt text)})
@@ -248,6 +250,9 @@ def render_body(body, lang="en"):
         m = re.fullmatch(r"\[\[photos:([a-z-]+)\]\]", line.strip())
         if m:
             out.append(photos(m.group(1), lang)); continue
+        m = re.fullmatch(r"\[\[photos-small:([a-z-]+)\]\]", line.strip())
+        if m:
+            out.append(photos(m.group(1), lang, small=True)); continue
         m = re.fullmatch(r"\[\[steps:([a-z-]+)\]\]", line.strip())
         if m:
             out.append(step_photos(m.group(1), lang)); continue
