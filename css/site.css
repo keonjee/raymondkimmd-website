@@ -1345,3 +1345,4 @@ details.pt { padding: 0; scroll-margin-top: 110px; }
 @media (max-width: 600px) { .aw-list li { font-size: 13.5px; padding-right: 13px; } .aw-list svg { width: 22px; height: 22px; } }
 @media (min-width: 621px) { .awards { text-align: center; } .aw-list { justify-content: center; } }
 .aw-date { margin: 14px 0 0; font-size: 12px; color: var(--muted); }
+@media (min-width: 1000px) { .aw-list { gap: 6px; } .aw-list li { font-size: 13px; gap: 6px; padding: 4px 10px 4px 4px; white-space: nowrap; } .aw-list svg { width: 22px; height: 22px; } }
