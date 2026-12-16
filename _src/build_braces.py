@@ -147,7 +147,7 @@ def build(header, footer, plaus):
                       f'<div class="br-body"><h3>{e(t)}</h3><p class="bs-p">{e(what)}</p>'
                       f'<p class="br-for"><b>{c["for"]}</b><br>{e(use)}</p>'
                       f'<div class="br-sec"><p class="br-label">{c["prod"]}</p><p class="br-name">{e(name)}</p>'
-                      f'<a class="im-call plausible-event-name=Brace+Click" href="https://www.amazon.com/dp/{asin}" target="_blank" rel="noopener nofollow">{c["buy"]} &#8599;</a></div>'
+                      f'<a class="im-call plausible-event-name=Brace+Click" href="https://www.amazon.com/dp/{asin}" target="_blank" rel="noopener nofollow"><img class="amz-logo" src="/images/logos/amazon.svg" alt="" width="60" height="18">{c["buy"]} &#8599;</a></div>'
                       f'<div class="br-sec"><p class="br-label">{c["conds"]}</p><ul class="br-conds">{links}</ul></div></div></article>')
         fit_pics = "".join(
             f'<figure class="{cls}"><img src="/images/anatomy/knuckle-bend-{img}.jpg" alt="{e(alt_t)}" width="760" height="780" loading="lazy">'

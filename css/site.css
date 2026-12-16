@@ -1333,3 +1333,5 @@ details.pt { padding: 0; scroll-margin-top: 110px; }
 .ht-list .cht-note { margin-top: 22px !important; }
 .ht-card .loc-map { margin: -18px -20px 16px; border: 0; border-bottom: 1px solid var(--line); border-radius: 6px 6px 0 0; }
 .ht-dir { margin-top: 8px; padding: 6px 0; font-size: 15px; font-weight: 600; color: var(--gold-dark); text-decoration: underline; text-underline-offset: 3px; }
+.br-sec .im-call { display: inline-flex; align-items: center; gap: 8px; }
+.amz-logo { width: 60px; height: auto; flex: none; margin-top: 5px; }
