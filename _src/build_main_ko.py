@@ -426,7 +426,7 @@ PAGE = {
         ('Find a CHT at htcc.org &rarr;', 'htcc.org에서 CHT 찾기 (영어) &rarr;'),
         ('<strong>Check your insurance first:</strong> not every therapist accepts every insurance plan. Before your first visit, call your insurance company and the therapy office to confirm the therapist is in your network and that hand therapy is covered.',
          '<strong>먼저 보험을 확인하세요:</strong> 치료사마다 받는 보험이 다릅니다. 첫 방문 전에 보험사와 치료실에 전화해서 치료사가 내 보험 네트워크에 포함되는지, 수부 재활치료가 보험으로 보장되는지 확인하세요.'),
-        ('<h3>Hand therapists in Manhattan and Brooklyn</h3>', '<h3>맨해튼과 브루클린의 수부 재활치료사</h3>'),
+        ('<h3>Occupational/Hand therapists in Manhattan and Brooklyn</h3>', '<h3>맨해튼과 브루클린의 작업치료사/수부 재활치료사</h3>'),
         ('These therapists treat hand patients near our offices. You are free to choose any therapist. Call the clinic to schedule, and bring your therapy prescription and insurance card.', '저희 오피스 근처에서 손 환자를 치료하는 치료사입니다. 원하시는 다른 치료사에게 가셔도 됩니다. 치료실에 전화해서 예약하시고, 재활 처방전과 보험 카드를 가져가세요.'),
         ('<h4 class="ht-boro">Manhattan</h4>', '<h4 class="ht-boro">맨해튼</h4>'),
         ('<h4 class="ht-boro">Brooklyn</h4>', '<h4 class="ht-boro">브루클린</h4>'),
