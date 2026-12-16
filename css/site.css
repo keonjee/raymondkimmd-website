@@ -689,7 +689,7 @@ img[src*="aaos-oite"] { mix-blend-mode: multiply; }
   .brand { margin-right: 10px; min-width: 0; }
   .brand .sub { font-size: 9.5px; letter-spacing: .14em; white-space: nowrap; margin-top: 4px; }
   .menu-toggle { padding: 8px 11px; font-size: 12px; flex-shrink: 0; }
-  .rating-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 32px; }
+  .rating-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 32px; }
   .rating { min-width: 0; padding: 12px 10px; gap: 6px; }
   .rating img { height: 18px; max-width: 100%; object-fit: contain; object-position: left; }
   .rating .r-score { flex-direction: column; align-items: flex-start; gap: 2px; }
@@ -1335,3 +1335,13 @@ details.pt { padding: 0; scroll-margin-top: 110px; }
 .ht-dir { margin-top: 8px; padding: 6px 0; font-size: 15px; font-weight: 600; color: var(--gold-dark); text-decoration: underline; text-underline-offset: 3px; }
 .br-sec .im-call { display: inline-flex; align-items: center; gap: 8px; }
 .amz-logo { width: 60px; height: auto; flex: none; margin-top: 5px; }
+.awards { margin: -22px 0 44px; }
+.aw-h { margin: 0 0 12px; font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.aw-h a { color: var(--gold-dark); text-decoration: none; }
+.aw-h a:hover { text-decoration: underline; }
+.aw-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.aw-list li { display: inline-flex; align-items: center; gap: 9px; padding: 6px 16px 6px 6px; border: 2px solid #8fcfa4; border-radius: 999px; background: #fff; font-size: 14.5px; font-weight: 600; color: var(--navy); }
+.aw-list svg { width: 26px; height: 26px; flex: none; fill: #5bb97e; }
+@media (max-width: 600px) { .aw-list li { font-size: 13.5px; padding-right: 13px; } .aw-list svg { width: 22px; height: 22px; } }
+@media (min-width: 621px) { .awards { text-align: center; } .aw-list { justify-content: center; } }
+.aw-date { margin: 14px 0 0; font-size: 12px; color: var(--muted); }
