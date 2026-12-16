@@ -1346,3 +1346,13 @@ details.pt { padding: 0; scroll-margin-top: 110px; }
 @media (min-width: 621px) { .awards { text-align: center; } .aw-list { justify-content: center; } }
 .aw-date { margin: 14px 0 0; font-size: 12px; color: var(--muted); }
 @media (min-width: 1000px) { .aw-list { gap: 6px; } .aw-list li { font-size: 13px; gap: 6px; padding: 4px 10px 4px 4px; white-space: nowrap; } .aw-list svg { width: 22px; height: 22px; } }
+.appt .ins-list li.ins-logo { align-items: center; }
+.appt .ins-list .ins-logo img { display: block; height: 26px; width: auto; max-width: 150px; object-fit: contain; }
+@media (max-width: 620px) { .appt .ins-list .ins-logo img { height: 22px; max-width: 120px; } }
+.appt .ins-list .ins-logo img[src*="anthem"] { height: 36px; max-width: 170px; }
+.appt .ins-list .ins-logo img[src*="cigna"] { height: 34px; }
+.appt .ins-list .ins-logo img[src*="unitedhealthcare"] { height: 34px; }
+.appt .ins-list .ins-logo img[src*="medicare"] { height: 30px; max-width: 120px; }
+@media (max-width: 620px) { .appt .ins-list .ins-logo img[src*="anthem"] { height: 30px; max-width: 140px; } .appt .ins-list .ins-logo img[src*="cigna"], .appt .ins-list .ins-logo img[src*="unitedhealthcare"] { height: 28px; } .appt .ins-list .ins-logo img[src*="medicare"] { height: 24px; } }
+section.block#reviews { padding-top: 56px; }
+@media (max-width: 860px) { section.block#reviews { padding-top: 44px; } }
